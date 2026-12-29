@@ -1,7 +1,7 @@
 ! Title: 中文区广告拦截合并清单 (CN Ads Merged)
 ! Description: 由 AWAvenue / AdRules / GOODBYEADS / anti-AD / zhiyuan1i / cjxlist / 乘风 合并去重生成，仅供个人使用
-! Version: 20261228-1937
-! TimeUpdated: 2026-12-28T19:37:00+08:00
+! Version: 20261229-1904
+! TimeUpdated: 2026-12-29T19:04:11+08:00
 ! Expires: 1 day
 ! Homepage: local build
 ! License: 各上游按其原始许可证授权，详见下列 Source 行；乘风规则无许可证，仅限个人使用
@@ -19,7 +19,7 @@
 
 [Adblock Plus 2.0]
 
-! ===== 网络请求拦截（185512 条）=====
+! ===== 网络请求拦截（186126 条）=====
 ||ad.
 ||gg.
 ||ads.
@@ -1761,7 +1761,6 @@
 ||trigr.co^
 ||trix.net^
 ||trslw.cn^
-||trx1.lol^
 ||tsk4.com^
 ||tsk5.com^
 ||tsml.fun^
@@ -2229,6 +2228,7 @@
 ||a.n8n7.me^
 ||a.nelo.mx^
 ||a.oney.es^
+||a.ridd.ru^
 ||a.sami.se^
 ||a.sbnw.in^
 ||a.ucoz.ru^
@@ -2571,7 +2571,6 @@
 ||b.whee.ly^
 ||b1img.com^
 ||b3mny.com^
-||b477.life^
 ||b7510.com^
 ||babmc.com^
 ||baigm.com^
@@ -2716,7 +2715,6 @@
 ||cfgr1.com^
 ||cfgr5.com^
 ||cfredh.cn^
-||chi.or.kr^
 ||chmae.com^
 ||chnci.com^
 ||ciimg.com^
@@ -3592,6 +3590,7 @@
 ||looyu.com^
 ||lozna.xyz^
 ||lp.mnp.ca^
+||lpiiqi.cn^
 ||lpqhkj.cn^
 ||lqxzx.com^
 ||lr-in.com^
@@ -3904,6 +3903,7 @@
 ||ohffs.com^
 ||ok365.com^
 ||okead.com^
+||okhan.net^
 ||okkkk.com^
 ||okokw.com^
 ||olcdn.com^
@@ -4274,6 +4274,7 @@
 ||sg123.net^
 ||sgben.com^
 ||sgxkm.com^
+||sh.jd.com^
 ||sha50.com^
 ||shapo.fun^
 ||sharks.vn^
@@ -4459,6 +4460,7 @@
 ||trbas.com^
 ||trc97.com^
 ||tri.media^
+||trip98.at^
 ||trk.i0.cz^
 ||trk4u.com^
 ||trkbc.com^
@@ -7007,6 +7009,7 @@
 ||fenixm.com^
 ||fentop.xyz^
 ||feq853.com^
+||fern46.com^
 ||festyy.com^
 ||fexyop.com^
 ||ff.astv.ru^
@@ -7868,6 +7871,7 @@
 ||ledaren.cn^
 ||ledian.pro^
 ||lee789.com^
+||leeleo.top^
 ||leeyuo.com^
 ||legdeh.fun^
 ||legozu.com^
@@ -9025,6 +9029,7 @@
 ||rfnhwaj.cn^
 ||rfr-69.com^
 ||rfto9i.icu^
+||rheddh.com^
 ||rhinogo.cn^
 ||rigill.com^
 ||ripples.sh^
@@ -9045,7 +9050,6 @@
 ||roiapp.net^
 ||roispy.com^
 ||roksit.net^
-||romulti.me^
 ||ronbbf.xyz^
 ||roots.baby^
 ||roqeke.xyz^
@@ -9273,6 +9277,7 @@
 ||sp.ydr.com^
 ||spdate.com^
 ||spelar.org^
+||splice.wtf^
 ||sportrg.ru^
 ||spottt.com^
 ||sprtnd.com^
@@ -9474,7 +9479,6 @@
 ||tlprlf.xyz^
 ||tltyygb.cn^
 ||tm.msgs.jp^
-||tmcksa.com^
 ||tmlyhh.icu^
 ||tmochyf.cn^
 ||tmpsdp.icu^
@@ -9528,7 +9532,6 @@
 ||trck.house^
 ||trcktr.com^
 ||trecut.com^
-||trek40.com^
 ||treker.fun^
 ||trfmxf.xyz^
 ||trhunt.com^
@@ -10630,6 +10633,7 @@
 ||a.shundo.cc^
 ||a.sodra.com^
 ||a.spush.com^
+||a.tbepc.com^
 ||a.telus.com^
 ||a.thn21.com^
 ||a.topya.com^
@@ -11051,8 +11055,10 @@
 ||agl006.host^
 ||agl008.shop^
 ||agleygd.cfd^
+||agtdinri.in^
 ||aguo.com^$3p
 ||ahalogy.com^
+||ahaphim.com^
 ||ahfqiraq.in^
 ||ahsolqaw.in^
 ||ai.mist.com^
@@ -11357,6 +11363,7 @@
 ||bidcliq.com^
 ||bidclix.com^
 ||bidclix.net^
+||bidfall.com^
 ||bidgear.com^
 ||bidscape.it^
 ||bidster.net^
@@ -11742,7 +11749,6 @@
 ||ctirhpp.com^
 ||ctnsnet.com^
 ||ctquh0q.xyz^
-||cube-60.com^
 ||cube-78.com^
 ||cuberoot.co^
 ||cum.org/bnr^
@@ -11761,6 +11767,7 @@
 ||czernik.org^
 ||czjsxim.com^
 ||d-stats.com^
+||d.14yaa.com^
 ||d.ab126.com^
 ||d.jugnoo.in^
 ||d.kpzip.com^
@@ -12360,6 +12367,7 @@
 ||evnt.iol.it^
 ||evycvuy.icu^
 ||ewtyewj.com^
+||ex.m.jd.com^
 ||ex.tanx.com^
 ||exactag.com^
 ||exchange.bg^
@@ -12583,7 +12591,6 @@
 ||geo.ngtv.io^
 ||geo.xcel.io^
 ||georiot.com^
-||gestroom.it^
 ||get.1tap.io^
 ||get.akim.bo^
 ||get.miso.kr^
@@ -12828,6 +12835,7 @@
 ||hit.skrz.cz^
 ||hit2map.com^
 ||hitcount.dk^
+||hiteast.net^
 ||hitfarm.com^
 ||hitgraph.jp^
 ||hitlate.com^
@@ -13299,6 +13307,7 @@
 ||lg.lotus.vn^
 ||lgecqrb.com^
 ||lgoewtd.icu^
+||lgokkgg.top^
 ||lhkmedia.in^
 ||lhotajl.icu^
 ||liangao.com^
@@ -14157,6 +14166,7 @@
 ||n9s74npl.de^
 ||naanalle.pl^
 ||nabucuo.com^
+||nailcal.com^
 ||nairapp.com^
 ||nameads.com^
 ||namuvpn.com^
@@ -14502,6 +14512,7 @@
 ||pj39330.com^
 ||pjcn.org^$3p
 ||pjsbuhl.icu^
+||pjsn.hi2.ro^
 ||pkeeper3.ru^
 ||pketred.com^
 ||pl.astro.fi^
@@ -14865,6 +14876,7 @@
 ||s.ddstu.com^
 ||s.de123.net^
 ||s.dpcq1.net^
+||s.fapino.cc^
 ||s.gofile.io^
 ||s.grace.com^
 ||s.hyz86.com^
@@ -14966,6 +14978,7 @@
 ||selfpuc.com^
 ||selphiu.com^
 ||semasio.net^
+||senscal.com^
 ||senzari.com^
 ||serv-ac.com^
 ||seskutp.com^
@@ -15003,6 +15016,7 @@
 ||shxubwa.xyz^
 ||sibulla.com^
 ||siccash.com^
+||sickice.com^
 ||signatu.com^
 ||sina.com/rm/
 ||sinawap.com^
@@ -15019,7 +15033,6 @@
 ||skxuueby.cn^
 ||skyglue.com^
 ||skyhanni.me^
-||skyhanni.st^
 ||skypie.info^
 ||slfango.ltd^
 ||slideff.com^
@@ -15071,6 +15084,7 @@
 ||spplamt.xyz^
 ||spro.so.com^
 ||sproose.com^
+||spudgap.com^
 ||spylees.com^
 ||sqevnrb.com^
 ||srmdata.com^
@@ -15328,6 +15342,7 @@
 ||tm1-001.com^
 ||tmadsrv.com^
 ||tmb5trk.com^
+||tmpsend.com^
 ||tmwbszn.icu^
 ||tns-sifo.se^
 ||to.5mins.ai^
@@ -15825,6 +15840,7 @@
 ||xiaohei.com^
 ||xiaohui2.cn^
 ||xihqafom.in^
+||ximobbdz.de^
 ||xindream.cn^
 ||xinleka.com^
 ||xitongku.cc^
@@ -16349,6 +16365,7 @@
 ||4863232c.xyz^
 ||49wanwan.com^
 ||4eclient.com^
+||4eclient.org^
 ||4fvk99z4.xyz^
 ||4jis50fg.xyz^
 ||4k.video/b.js
@@ -17582,6 +17599,7 @@
 ||chinauma.net^
 ||chinayms.com^
 ||chiptune.com^
+||chisel60.com^
 ||chnci.com^$3p
 ||chong-wu.net^
 ||choseing.com^
@@ -17937,6 +17955,7 @@
 ||dkotrack.com^
 ||dl.caavo.com^
 ||dl.dinngo.co^
+||dl.dzqzd.com^
 ||dl.hoes.tube^
 ||dl.klinq.com^
 ||dl.mbsea.com^
@@ -18311,6 +18330,7 @@
 ||fhsy5atr.xyz^
 ||fhu1vzay.xyz^
 ||fibbooze.com^
+||fidsreef.com^
 ||fifa2026.mom^
 ||fiktvlnc.icu^
 ||file.bmob.cn^
@@ -18354,6 +18374,7 @@
 ||footnote.com^
 ||fordjuly.com^
 ||forexclub.ru^
+||forge-88.com^
 ||forgoula.com^
 ||formysql.com^
 ||fowlsgum.com^
@@ -18546,6 +18567,7 @@
 ||gloumsee.net^
 ||glugherg.net^
 ||glxtest.site^
+||glyphsrc.net^
 ||gm.uc003.com^
 ||gmn.gloo.com^
 ||gmossp-sp.jp^
@@ -18971,7 +18993,6 @@
 ||instadia.net^
 ||insurads.com^
 ||intelliad.de^
-||intenthq.com^
 ||intentiq.com^
 ||interadv.net^
 ||interhits.de^
@@ -19192,6 +19213,7 @@
 ||kfnxjtzh.com^
 ||kgelugaz.com^
 ||kheivutb.com^
+||khejaboqt.de^
 ||khgjfm16.com^
 ||khustile.com^
 ||khutedov.com^
@@ -20064,6 +20086,7 @@
 ||ohgomjbaj.de^
 ||ohkdsplu.com^
 ||ohldsplu.com^
+||ohlmmuxcu.in^
 ||ohndsplu.com^
 ||ohrdsplu.com^
 ||oiat.dow.com^
@@ -20292,7 +20315,6 @@
 ||phlmloxf.com^
 ||phognult.com^
 ||phonecup.com^
-||phonemod.net^
 ||phoobsoo.net^
 ||phoorned.com^
 ||phoossax.net^
@@ -20500,6 +20522,7 @@
 ||pxl.knam.pro^
 ||pxp.news/2.js
 ||pxvoyuez.com^
+||pxyvwlyy.com^
 ||pzapi-ij.com^
 ||pzapi-kg.com^
 ||pzapi-nb.com^
@@ -21023,7 +21046,6 @@
 ||sandhowl.com^
 ||sanssnow.com^
 ||sanstidy.com^
-||saomaibt.com^
 ||sapo.*/clk?u=
 ||saptorge.com^
 ||sas15k01.com^
@@ -21065,7 +21087,6 @@
 ||sdkclick.com^
 ||sdklog.uu.cc^
 ||sdkpay.uu.cc^
-||sdnau254.com^
 ||sdxitong.com^
 ||sdzhongke.cn^
 ||se05.biz^$all
@@ -21089,6 +21110,7 @@
 ||sentry.x5.ru^
 ||seocdn.click^
 ||seoparts.net^
+||septaent.com^
 ||sergeisd.cfd^
 ||sersh.com^$3p
 ||serv1for.pro^
@@ -21180,6 +21202,7 @@
 ||skylindo.com^
 ||skymedia7.me^
 ||skyscrpr.com^
+||skytiles.net^
 ||sl.hpplay.cn^
 ||slackpod.com^
 ||slewvr.gp.se^
@@ -21859,6 +21882,7 @@
 ||unioncpm.com^
 ||unionsky2.cn^
 ||unm.emol.com^
+||unogames.fun^
 ||unpycfmo.com^
 ||unuseia.shop^
 ||uotfiotf.com^
@@ -21954,7 +21978,6 @@
 ||veritrol.com^
 ||vertster.com^
 ||verybark.com^
-||veryboys.com^
 ||vexlcier.com^
 ||vexolinu.com^
 ||vfbwcfej.icu^
@@ -23066,7 +23089,6 @@
 ||68td4yete.com^
 ||68tkaiaji.com^
 ||6a4oabslx.com^
-||6ak-tehnik.si^
 ||6aontlsdf.com^
 ||6aqqzbehy.com^
 ||6cmxoje5k.com^
@@ -23133,6 +23155,7 @@
 ||7ryx7ph5y.com^
 ||7s8z7w24u.com^
 ||7tshsz6k1.com^
+||7tze4m2zx.com^
 ||7u7jwonbf.com^
 ||7v53dxikm.com^
 ||7w7kditsz.com^
@@ -24363,6 +24386,7 @@
 ||bol.com/click/
 ||bolayaros.com^
 ||boldbird.info^
+||bolokines.com^
 ||boloptrex.com^
 ||bolt8snap.com^
 ||bon.qq.com/bon
@@ -24558,6 +24582,7 @@
 ||caramel.press^
 ||carbonads.com^
 ||carbonads.net^
+||cardmanor.com^
 ||care5alea.com^
 ||carsarace.com^
 ||cart8draw.com^
@@ -25024,6 +25049,7 @@
 ||d08l9a634.com^
 ||d0i5db8gp.com^
 ||d1129ldr7.com^
+||d1w62cjqn.com^
 ||d24ak3f2b.top^
 ||d24fx92qb.com^
 ||d2c1htpgj.com^
@@ -25281,6 +25307,7 @@
 ||dqgrr623c.com^
 ||dqxwljlck.com^
 ||drab-week.com^
+||draftsbox.com^
 ||dragscag.cyou^
 ||dratexalt.com^
 ||drawers06.com^
@@ -25406,6 +25433,7 @@
 ||eastrk-lg.com^
 ||easy0bark.com^
 ||easycookie.io^
+||easyearth.biz^
 ||easyflirt.com^
 ||easystone.pro^
 ||eaycvhjga.com^
@@ -26250,6 +26278,7 @@
 ||haiyuer.com/uc
 ||haizhangs.com^
 ||hajjesbod.cfd^
+||hakimbabi.com^
 ||half1hell.com^
 ||hall3hook.com^
 ||halocolor.com^
@@ -26381,6 +26410,7 @@
 ||hiwgyedcl.xyz^
 ||hizechizr.com^
 ||hjljjigya.com^
+||hjysvtn.click^
 ||hkcyhatsb.com^
 ||hkplzozwl.com^
 ||hkscldggm.xyz^
@@ -26504,6 +26534,7 @@
 ||ic.snssdk.com^
 ||icas.ikea.com^
 ||icas.ikea.net^
+||icebinder.com^
 ||icetechus.com^
 ||ichfzso7f.com^
 ||ickremand.com^
@@ -26623,7 +26654,6 @@
 ||inhousead.net^
 ||inistrack.net^
 ||inkcoupon.com^
-||inkember2.com^
 ||inklinkor.com^
 ||inmobicdn.com^
 ||inmobicdn.net^
@@ -27125,6 +27155,7 @@
 ||l6906qxga.com^
 ||l6h17ybxe.com^
 ||l7n5uc7at.com^
+||l83ag8vxw.com^
 ||l8opsdgim.com^
 ||l9qxrmda6.com^
 ||la.vietid.net^
@@ -27588,6 +27619,7 @@
 ||masondown.com^
 ||mass1soma.com^
 ||massbrag.care^
+||masticfbi.com^
 ||mastleven.com^
 ||match2one.net^
 ||mateinoma.com^
@@ -28338,6 +28370,7 @@
 ||p5regbg09.com^
 ||p66jed4iv.com^
 ||p6kw8oizo.com^
+||p6p5ux6ki.com^
 ||p74ugyuur.com^
 ||p769.wgal.com^
 ||p77777777.com^
@@ -28552,6 +28585,7 @@
 ||play.spkr.com^
 ||playhaven.com^
 ||plazabots.com^
+||plfestafa.com^
 ||plissetox.com^
 ||plorexdry.com^
 ||pls.ambue.com^
@@ -29113,7 +29147,6 @@
 ||roosteasy.com^
 ||ropsumemu.com^
 ||rose.ixbt.com^
-||roshaders.app^
 ||rot.rusoul.ru^
 ||rotaban.ru^$3p
 ||rote8mino.com^
@@ -29201,6 +29234,7 @@
 ||s.hzht666.com^
 ||s.jlminte.com^
 ||s.leolabs.org^
+||s.link334.com^
 ||s.maipubao.cn^
 ||s.mannes.tech^
 ||s.myvoleo.com^
@@ -29741,6 +29775,7 @@
 ||stat.xywy.com^
 ||stat.y.qq.com^
 ||stat.zbii.com^
+||statcatch.com^
 ||stater-tc.com^
 ||stathound.com^
 ||static-sb.com^
@@ -29945,6 +29980,7 @@
 ||t.umterps.com^
 ||t.valcyte.com^
 ||t.visx.net^$3p
+||t.vlmai-5.com^
 ||t.wayfair.com^
 ||t.wizards.com^
 ||t.yunsoka.com^
@@ -30287,6 +30323,7 @@
 ||triglysup.cfd^
 ||trikahrta.com^
 ||trilogyed.com^
+||tripscan.info^
 ||triptease.net^
 ||trk.a-dsp.com^
 ||trk.afcom.com^
@@ -30468,7 +30505,6 @@
 ||untiested.com^
 ||untilhmph.com^
 ||up.admoxi.com^
-||up.soobix.com^
 ||up.tbllem.com^
 ||up4.ucweb.com^
 ||upalytics.com^
@@ -30597,6 +30633,7 @@
 ||vanbrozuro.in^
 ||vane3alga.com^
 ||vanrcoanza.in^
+||vasrabkihk.de^
 ||vasstycom.com^
 ||vast-size.com^
 ||vatanclick.ir^
@@ -30641,6 +30678,7 @@
 ||vgo.vegaoo.pt^
 ||vhk1icmps.com^
 ||vhmengine.com^
+||vhmrgc9ve.com^
 ||vhsutpgui.xyz^
 ||vhwrju18p.com^
 ||vhyobxarqz.in^
@@ -30738,6 +30776,7 @@
 ||vs3.com^$popup
 ||vsgallery.com^
 ||vsqf.nal5h.cn^
+||vssnubile.com^
 ||vst.sibnet.ru^
 ||vtc3rlbjj.com^
 ||vtook3j0l.com^
@@ -30824,6 +30863,7 @@
 ||warthcoes.com^
 ||warypress.pro^
 ||was.epson.com^
+||washai.net/ad/
 ||wasp-182b.com^
 ||watch.vipa.me^
 ||waterloco.com^
@@ -31122,6 +31162,7 @@
 ||xj380euzh.com^
 ||xj63rov3m.com^
 ||xjcieyqpq.com^
+||xjfdxjt.click^
 ||xjmojakvb.net^
 ||xjoiteee8.com^
 ||xksrgsejk.com^
@@ -32802,6 +32843,7 @@
 ||9oxhstb2m2.com^
 ||9r0v0go0el.com^
 ||9s3g5vd8or.com^
+||9skt5zqres.com^
 ||9swovqnp52.com^
 ||9txnu9rlmd.com^
 ||9uza7fi60e.com^
@@ -33445,6 +33487,7 @@
 ||akavita.com^$3p
 ||akazgatate.com^
 ||akdigolema.com^
+||akedhoom.click^
 ||akfvustajpz.in^
 ||akkashocwvu.in^
 ||akxttaqmivp.in^
@@ -33681,6 +33724,7 @@
 ||archtfisc.cyou^
 ||arclk.net/trax?
 ||arctichold.pro^
+||ardguisser.com^
 ||ardricopra.cfd^
 ||areareweld.com^
 ||areekwiney.com^
@@ -33782,6 +33826,7 @@
 ||awarealley.com^
 ||awarebeam.mobi^
 ||awarecrown.com^
+||awarehill.mobi^
 ||awareroad.info^
 ||awberaurir.com^
 ||awecrptjmp.com^
@@ -33988,6 +34033,7 @@
 ||bdd.hainan.net^
 ||bdjj.bzr99.com^
 ||bdjs.daziba.cn^
+||bdlog.tanx.com^
 ||bdm.911cha.com^
 ||bdmjs.xywy.com^
 ||bds.hainan.net^
@@ -34009,6 +34055,7 @@
 ||becardkon.rest^
 ||becausepop.com^
 ||bedelbarfs.cfd^
+||bedenbucca.cfd^
 ||bedrapiona.com^
 ||beeishwrap.com^
 ||beesratyou.com^
@@ -34137,6 +34184,7 @@
 ||blahunless.com^
 ||blbkfhdkak.com^
 ||bleak-yard.com^
+||bleakserve.com^
 ||bleedlight.com^
 ||blg-1216lb.com^
 ||bliertamus.com^
@@ -34172,6 +34220,7 @@
 ||blvdstatus.com^
 ||blzz.xyz^$popup
 ||bm1wk259np.com^
+||bmdcompany.com^
 ||bmg8t99nhf.com^
 ||bmmpotgeaz.com^
 ||bmnejivbdr.com^
@@ -34308,6 +34357,7 @@
 ||bttejamyle.com^
 ||bu1jw93q1l.com^
 ||bubblestat.com^
+||bubblybook.biz^
 ||bubblynest.biz^
 ||bubwivnijti.in^
 ||bucarezend.cfd^
@@ -34468,6 +34518,8 @@
 ||car.qcmrjx.com^
 ||caraunmete.com^
 ||carbonatix.com^
+||carcheetah.com^
+||cardcoyote.com^
 ||cardermats.com^
 ||cardmethod.com^
 ||careless05.com^
@@ -34554,6 +34606,7 @@
 ||cdn.rlnads.net^
 ||cdn.seline.com^
 ||cdn.sepyok.com^
+||cdn.vehosw.com^
 ||cdn.wo.cc/wo.js
 ||cdn.xbcpcn.com^
 ||cdn.zxclan.com^
@@ -34730,6 +34783,7 @@
 ||cloudguppy.com^
 ||cloudjumbo.com^
 ||cloudnaery.net^
+||cloudroute.net^
 ||cloudtraff.com^
 ||cloudyband.com^
 ||cloudybarn.com^
@@ -34769,6 +34823,7 @@
 ||coasthubba.cfd^
 ||coastspark.pro^
 ||coateebyth.com^
+||cobjgfhzex.com^
 ||cocoacafes.com^
 ||cod.bitrec.com^
 ||code.r5hsid.ru^
@@ -34951,6 +35006,7 @@
 ||csalhh.okay.cz^
 ||cskscenery.com^
 ||csom844jkc.com^
+||csowgaef7f.com^
 ||csp.yandex.net^
 ||cspb1.5w5w.com^
 ||cstm.baidu.com^
@@ -35337,6 +35393,7 @@
 ||dii4.zoohit.si^
 ||dii4.zoohit.sk^
 ||dinespendn.com^
+||dinfotechs.com^
 ||dingbuckle.com^
 ||dingjianlm.com^
 ||diouidlf98.com^
@@ -35431,6 +35488,7 @@
 ||doudouknot.com^
 ||dowarmhugo.com^
 ||down.fwqlt.com^
+||download.bt.cn^
 ||downloadyt.com^
 ||dp.im.weibo.cn^
 ||dp2c7quvk7.com^
@@ -35922,6 +35980,7 @@
 ||f872a92355.com^
 ||f8c00ef6a5.com^
 ||f8d24e6505.com^
+||f908e9726e.com^
 ||f921e4caa3.com^
 ||f92l2orpu3.com^
 ||f97feec1b5.com^
@@ -36288,6 +36347,7 @@
 ||geastyetis.com^
 ||geckomaple.com^
 ||geekactive.com^
+||geekexcess.com^
 ||geet3xanxc.com^
 ||geezlazily.com^
 ||geiyujieda.com^
@@ -36616,6 +36676,7 @@
 ||gzzza.com/html/
 ||h.seznam.cz/hit
 ||h1.azuimeh.top^
+||h2qusyzac3.com^
 ||h32rbpk7ne.com^
 ||h4htfgrei0.com^
 ||h4soqcsrp5.com^
@@ -36634,6 +36695,7 @@
 ||hahpugdphn.com^
 ||hailiao520.com^
 ||haisteegee.com^
+||hakdowress.cfd^
 ||hakkadogly.cfd^
 ||hakluqornnp.in^
 ||halidomquo.cfd^
@@ -36707,7 +36769,6 @@
 ||helios.g2a.com^
 ||hello.bpost.be^
 ||hellogalaxy.cn^
-||hellogptzh.com^
 ||hellounbox.com^
 ||helpcollar.com^
 ||hemblx.vans.cl^
@@ -36805,6 +36866,8 @@
 ||hnh.429men.com^
 ||hockeyfool.com^
 ||hocusseech.com^
+||hoeishbniy.icu^
+||hoeishbniy.top^
 ||hohmanrtit.com^
 ||hohosearch.com^
 ||hohxhoennu.com^
@@ -36855,6 +36918,7 @@
 ||hswxsatk7x.com^
 ||hsyfcenter.com^
 ||ht55hm12n2.com^
+||htdentshop.com^
 ||htmlhubing.xyz^
 ||htogibvazka.in^
 ||htqfxh.vuch.cz^
@@ -36978,6 +37042,7 @@
 ||if5m4go0d1.com^
 ||ifawj9hvvl.com^
 ||ifeng.com/a_if/
+||ifsgroup.co.zw^
 ||ifsk2.tanx.com^
 ||ifvk56ft9o.com^
 ||igenriolky.com^
@@ -37438,6 +37503,7 @@
 ||kdwtwlinnb.com^
 ||kebarleora.cfd^
 ||ked61ojxow.com^
+||kedbowing.cyou^
 ||kegll5mwl2.com^
 ||kejyrcp923.com^
 ||kenaimerls.com^
@@ -37603,6 +37669,7 @@
 ||largebrass.com^
 ||larkthunder.me^
 ||lasesaboon.com^
+||lashparlor.com^
 ||latahvinea.cfd^
 ||latenstept.cfd^
 ||laughcloth.com^
@@ -38055,7 +38122,6 @@
 ||mailtinker.com^
 ||mairdumont.com^
 ||majorlink.club^
-||makemewin.club^
 ||makesdebit.com^
 ||makingnude.com^
 ||makosrelic.com^
@@ -38457,6 +38523,7 @@
 ||mypagerank.net^
 ||myprivate.pics^
 ||myseostats.com^
+||myskinguru.com^
 ||mysticomen.com^
 ||mythweaver.net^
 ||mywebclick.net^
@@ -38531,6 +38598,7 @@
 ||nelreports.net^
 ||nen.com.cn/eap/
 ||neousaunce.com^
+||nerdyflair.com^
 ||nergaukibe.com^
 ||nesiotfiar.cfd^
 ||nestbuyers.com^
@@ -38639,7 +38707,6 @@
 ||notoneline.com^
 ||notrealcat.com^
 ||notspecial.biz^
-||nova-client.st^
 ||novaleelds.com^
 ||novikanidf.com^
 ||nowcuebnkd.icu^
@@ -38689,11 +38756,13 @@
 ||nuqowwbceaj.in^
 ||nusbubpitbm.in^
 ||nutatelust.com^
+||nuwonwlrowm.in^
 ||nuwsufagfxt.in^
 ||nvb0nqwjif.com^
 ||nvbjxiupil.com^
 ||nvgst8gvjy.com^
 ||nw-rail-03.com^
+||nw5di44rrt.com^
 ||nwafilfwaas.in^
 ||nwhdrmll9l.com^
 ||nwhoxwpuj6.com^
@@ -38971,6 +39040,7 @@
 ||oykbzjupah.com^
 ||oysdzwzivk.com^
 ||oysteremim.com^
+||oz-courses.com^
 ||ozonemedia.com^
 ||ozstrumph.qpon^
 ||p.a2d.io/plx.js
@@ -39189,6 +39259,7 @@
 ||plau.devjob.ro^
 ||play.b-t11.com^
 ||play.kakao.com^
+||playdynamo.com^
 ||playerseo.club^
 ||playwarren.com^
 ||pleasedmad.com^
@@ -39243,6 +39314,7 @@
 ||polskacha.shop^
 ||polyfill-js.cn^
 ||pompbeacon.com^
+||pondsunset.com^
 ||poodscoir.qpon^
 ||poorlylift.com^
 ||popailhncb.icu^
@@ -40194,6 +40266,7 @@
 ||sicas.ikea.net^
 ||sicsalines.cfd^
 ||sidetrades.com^
+||sigmaclient.st^
 ||signup-way.com^
 ||silkieawk.cyou^
 ||sillyscrew.com^
@@ -40660,6 +40733,7 @@
 ||surestisis.com^
 ||surface361.com^
 ||surfingbird.ru^
+||surfingfor.com^
 ||surmount35.com^
 ||surveycozy.com^
 ||sussfungus.com^
@@ -40953,7 +41027,6 @@
 ||thecounter.net^
 ||theirgult.cyou^
 ||themegoats.com^
-||thenewslib.com^
 ||theoutplay.com^
 ||thepetcube.com^
 ||thermstats.com^
@@ -41093,6 +41166,7 @@
 ||toskmaples.com^
 ||tossoffads.com^
 ||tosyhaman.cyou^
+||toucanstar.org^
 ||touldjosip.com^
 ||tousesrevs.cfd^
 ||toutiao.social^
@@ -41558,6 +41632,7 @@
 ||vbc08111op.com^
 ||vbfwzrjbzn.com^
 ||vbgyniffuy.com^
+||vbqqsuhb.click^
 ||vcdc.com^$popup
 ||vcentury01.com^
 ||vchhgjkbod.icu^
@@ -41736,6 +41811,7 @@
 ||waatch.hbvl.be^
 ||wacmidday.cyou^
 ||wafflestee.com^
+||wafgwbphpi.com^
 ||wagerjoint.com^
 ||wagershare.com^
 ||wahabisoc.cyou^
@@ -41899,7 +41975,6 @@
 ||witharound.com^
 ||withsharks.com^
 ||withsounds.com^
-||wittenhorst.eu^
 ||wittyshack.com^
 ||wityd3uuym.com^
 ||wizardbuck.com^
@@ -42116,6 +42191,7 @@
 ||xin.ygqczh.com^
 ||xing-share.com^
 ||xingmengxia.cn^
+||xinwenlook.com^
 ||xiny.yssbi.net^
 ||xiqrciamgw.com^
 ||xirmutvuroj.in^
@@ -42535,6 +42611,7 @@
 ||zonegroove.com^
 ||zoomengage.com^
 ||zotdqyanon.icu^
+||zotduwunoc.icu^
 ||zouqiuyyds.com^
 ||zp8roiukic.com^
 ||zqqwr9snx1.com^
@@ -43452,6 +43529,7 @@
 ||amuletgloom.com^
 ||amusedlotus.com^
 ||amusedrock.info^
+||amusedstone.com^
 ||amusingbase.com^
 ||amusingbell.com^
 ||amusingdish.biz^
@@ -43534,6 +43612,7 @@
 ||api.metrike.com^
 ||api.mini.wps.cn^
 ||api.monedata.io^
+||api.pinkads.org^
 ||api.push.le.com^
 ||api.sae.systems^
 ||api.shubunk.com^
@@ -43649,6 +43728,7 @@
 ||ard.yahoo.co.jp^
 ||ardacxtirzki.in^
 ||arenitezill.com^
+||argasidsha.cyou^
 ||argilsmarsh.com^
 ||arguebakery.com^
 ||arguedfenny.com^
@@ -43868,6 +43948,7 @@
 ||bass.goulet.dev^
 ||bastidetath.com^
 ||bastsscotty.com^
+||bathchannel.com^
 ||batonconfit.com^
 ||battleburst.com^
 ||battueskink.com^
@@ -43903,6 +43984,7 @@
 ||beanofarls.shop^
 ||bearinggall.com^
 ||bearinggulp.com^
+||beasthabits.com^
 ||beatricenba.com^
 ||beatsderout.com^
 ||beautiful45.com^
@@ -44087,6 +44169,7 @@
 ||bookshelf07.com^
 ||booktiturel.com^
 ||booster-vax.com^
+||bootieslap.rest^
 ||boranclangs.cfd^
 ||boredhippie.com^
 ||boredomcuff.com^
@@ -44185,6 +44268,7 @@
 ||bu01.zybang.com^
 ||bu02.zybang.com^
 ||bubblesmedia.ru^
+||bubblybook.mobi^
 ||bubblygrain.biz^
 ||bubblynest.info^
 ||bubblynest.mobi^
@@ -44464,6 +44548,7 @@
 ||cgcg01080ht.com^
 ||cgicol.amap.com^
 ||chablisjism.cfd^
+||chafesjembe.com^
 ||chafessulk.rest^
 ||chahua.org/aimg/
 ||chaibsoacmo.com^
@@ -44760,6 +44845,7 @@
 ||corsetantsy.com^
 ||cortbriber.qpon^
 ||coryphstoma.com^
+||corz-client.net^
 ||cosetengarb.com^
 ||coshedglens.cfd^
 ||cosmosstorm.pro^
@@ -45026,6 +45112,7 @@
 ||dayakduets.cyou^
 ||dazdmx.cobra.fr^
 ||dazedengage.com^
+||dbbszrwzhaa.com^
 ||dbmdcbdaopj.com^
 ||dbnaked.com/ban^
 ||dbzbsooqyib.com^
@@ -45760,6 +45847,7 @@
 ||fanyi100.com.cn^
 ||fanza18r.online^
 ||fapality.com^$3p
+||fapnado.com/ads/
 ||fapnado.com/api/
 ||fapnado.com/bump
 ||fapnow.xxx/bump/
@@ -45778,6 +45866,7 @@
 ||favourite74.com^
 ||favusraband.com^
 ||faxingw.cn/js/*0
+||fazedfoot.click^
 ||fazelanguet.cfd^
 ||fbb.nbhotpo.com^
 ||fbhuhqsoqtl.com^
@@ -45915,6 +46004,7 @@
 ||foliumstarp.com^
 ||followistic.com^
 ||foodycallat.com^
+||foodydesilt.com^
 ||fooeyunsung.com^
 ||foolhardy76.com^
 ||footedpinas.cfd^
@@ -45950,6 +46040,7 @@
 ||fpoe.at/tracker/
 ||fqohkxfgntz.com^
 ||fqtnrtpqlks.com^
+||fragrance96.com^
 ||framebanana.com^
 ||franceswaps.com^
 ||franticroof.com^
@@ -45976,6 +46067,7 @@
 ||frequentjam.com^
 ||fresh-watch.pro^
 ||freshalpaca.com^
+||freshcheese.pro^
 ||freshcoffee.pro^
 ||freshmanhow.com^
 ||freshporch.info^
@@ -46187,7 +46279,6 @@
 ||girls.xyz^$popup
 ||girnalbiker.com^
 ||gistbecause.com^
-||gistgithub.live^
 ||givindiode.cyou^
 ||giwltihiknix.in^
 ||gizokraijaw.net^
@@ -46322,6 +46413,7 @@
 ||goxuptilts.cyou^
 ||gp.dejanews.com^
 ||gp.oddo-bhf.com^
+||gp.xmmvids.cyou^
 ||gpegidmhiofd.in^
 ||gpetbdcawqx.com^
 ||gplinks.co/sw.js
@@ -46331,6 +46423,7 @@
 ||grainhazels.com^
 ||gramcaptain.com^
 ||grammarbaby.com^
+||grandbonsai.com^
 ||grapeshot.co.uk^
 ||grapheffect.com^
 ||grassviolet.com^
@@ -46573,6 +46666,7 @@
 ||hgqxhkinsvf.com^
 ||hh.jiankang.com^
 ||hh.ru/analytics^
+||hhbs.hhu.edu.cn^
 ||hi.inhaabit.com^
 ||hicuci2f9bd.net^
 ||hiend.xyz^$popup
@@ -46717,6 +46811,7 @@
 ||i5.akjunshi.com^
 ||iapolo.com/myjs/
 ||iask.cn^*.param.
+||iasrxfmga.click^
 ||iazwzp.lyst.com^
 ||ibb.co/*/f1.webp
 ||ibeeckaidse.net^
@@ -47346,6 +47441,7 @@
 ||leproletsu.link^
 ||lerg.bpafree.cn^
 ||lessbuttons.com^
+||lessongoods.com^
 ||lestaigames.com^
 ||letopdusexe.net^
 ||lets.watcho.com^
@@ -47503,6 +47599,7 @@
 ||lnkgt.com^$popup
 ||load.nootiz.com^
 ||loaddisplay.com^
+||loameduncap.com^
 ||lobiwearies.com^
 ||loc.cli2020.com^
 ||loc.clivads.com^
@@ -47696,6 +47793,7 @@
 ||mail.semilab.hu^
 ||mail.tops.co.th^
 ||maithigloab.net^
+||majastaxine.cfd^
 ||majoriklink.com^
 ||makarregal.qpon^
 ||makeitunder.com^
@@ -47715,6 +47813,7 @@
 ||maneyroger.cyou^
 ||manivaemeus.com^
 ||mankiebret.shop^
+||mansionroar.com^
 ||mantabreeze.biz^
 ||manyielding.com^
 ||mapssufeism.com^
@@ -47780,6 +47879,7 @@
 ||mclean.f.360.cn^
 ||mcobtobfooqc.in^
 ||mcore.vcgame.cn^
+||mcp-remote.site^
 ||mcupugojztic.in^
 ||mdqyyrxjfrl.com^
 ||mds.ricoh.co.uk^
@@ -47972,6 +48072,7 @@
 ||metricswpsh.com^
 ||mf01.zybang.com^
 ||mf02.zybang.com^
+||mfuazkgtirid.de^
 ||mfyppiohvcpo.de^
 ||mg.yunchong6.cn^
 ||mg.zgcqxjzny.cn^
@@ -48195,6 +48296,7 @@
 ||mxm.plipala.com^
 ||mxqdpxzybpx.com^
 ||my.carolina.com^
+||my.cliudbet.com^
 ||my.xactware.com^
 ||my0511.com/*/ad_
 ||my1elitclub.com^
@@ -48255,6 +48357,7 @@
 ||nattytrouty.cfd^
 ||naturalloaf.pro^
 ||naturalotter.me^
+||naturaloval.com^
 ||naturalpals.com^
 ||naturebeans.com^
 ||nauseated06.com^
@@ -48338,6 +48441,7 @@
 ||niftygraphs.com^
 ||nikkoannect.cfd^
 ||nilewraker.qpon^
+||nimbus-loft.com^
 ||ningposkidi.com^
 ||nirlsrimate.com^
 ||nitreswatt.cyou^
@@ -48374,6 +48478,7 @@
 ||nomandswitch.cc^
 ||nomeclimate.com^
 ||nomornaling.com^
+||nonelithify.com^
 ||nonnysoutar.cfd^
 ||noobstriker.com^
 ||noolt.com^$popup
@@ -48599,6 +48704,7 @@
 ||org/js/ad$script
 ||organiccrap.com^
 ||organsblond.com^
+||organswinch.com^
 ||orionkeraily.fi^
 ||orkhovdimin.xyz^
 ||ormatenqron.com^
@@ -48676,6 +48782,7 @@
 ||oxlikeunkin.com^
 ||oxygensalts.com^
 ||oyaswl.manor.ch^
+||oystergrass.pro^
 ||ozbnagojbop.com^
 ||ozelmedikal.com^
 ||ozon.ru/tracker/
@@ -48898,6 +49005,7 @@
 ||piper.amocrm.ru^
 ||piperhoney.cyou^
 ||piquantpigs.com^
+||piratekarma.com^
 ||pisgahserve.com^
 ||piskylagan.qpon^
 ||pistilmaxi.qpon^
@@ -48949,6 +49057,7 @@
 ||player.ex.co^$3p
 ||playerhappy.com^
 ||playmatic.video^
+||playpark.com.tr^
 ||pleasedboss.pro^
 ||pleasemedic.com^
 ||pleasingcry.pro^
@@ -49026,6 +49135,7 @@
 ||pqfukliknam.com^
 ||pr.blogflux.com^
 ||pr.cision.co.uk^
+||praecoxpsia.com^
 ||pramshaemin.com^
 ||prateranglo.cfd^
 ||pre.03porno.com^
@@ -49052,6 +49162,7 @@
 ||prime-vpnet.com^
 ||primedirect.net^
 ||primis-amp.tech^
+||printasylum.com^
 ||privatecash.com^
 ||prizefamily.com^
 ||prl.adasgxsp.cc^
@@ -49183,6 +49294,7 @@
 ||qmiiln.tower.jp^
 ||qmtjvq.kuoni.ch^
 ||qnfonjdhdpx.com^
+||qnmfswxvuqk.com^
 ||qoijertneio.com^
 ||qophsserfs.qpon^
 ||qoub.rtslgov.cn^
@@ -49516,6 +49628,7 @@
 ||rum.perfops.net^
 ||rumneywhity.com^
 ||rumourrides.com^
+||rumpregular.com^
 ||run.app/data.log
 ||run.app/metrics/
 ||run.app/track.js
@@ -49628,7 +49741,6 @@
 ||sasinsetuid.com^
 ||sat.soluall.net^
 ||satamahbub.cyou^
-||satinmaple4.com^
 ||satinwood84.com^
 ||satisfycork.com^
 ||satisfyruns.com^
@@ -49657,6 +49769,7 @@
 ||scendeogaea.cfd^
 ||scenicdrops.com^
 ||scentsquare.com^
+||schemaleap1.com^
 ||scholarloop.com^
 ||scholarsark.com^
 ||schutezest.qpon^
@@ -49869,9 +49982,9 @@
 ||shy-clothes.com^
 ||sibbedrisqu.com^
 ||sicilywring.com^
+||sickclimate.pro^
 ||sidkuznfeawp.de^
 ||siftscience.com^
-||sigmaclient.net^
 ||sigmawizard.com^
 ||signalszone.com^
 ||signedquick.com^
@@ -50040,6 +50153,7 @@
 ||smoggysongs.com^
 ||smoketester.com^
 ||smonitor.com.br^
+||smoothangle.com^
 ||smoothcanoe.com^
 ||smoothglove.biz^
 ||smoothoyster.me^
@@ -50143,6 +50257,7 @@
 ||specialstat.com^
 ||specialty75.com^
 ||specificpop.com^
+||speedhelper.com^
 ||speedmethod.com^
 ||speedtracker.de^
 ||speleologic.com^
@@ -50386,7 +50501,6 @@
 ||steepsister.com^
 ||steerensout.net^
 ||stellarduel.com^
-||stellaspicy.com^
 ||stemmiqwycap.in^
 ||stereoproxy.com^
 ||sterintoto.cyou^
@@ -50505,6 +50619,7 @@
 ||sut.dailyfx.com^
 ||sut.iggroup.com^
 ||sutczoqkiazn.in^
+||sutterpoint.com^
 ||suunta.visma.fi^
 ||suvset.sohu.com^
 ||suwhaglujzij.in^
@@ -50787,6 +50902,7 @@
 ||thcgdpqoxar.com^
 ||theadsparks.com^
 ||theardent.group^
+||theelinatef.cfd^
 ||thefontzone.com^
 ||thejavalane.com^
 ||thekav.co/myexo/
@@ -50975,7 +51091,6 @@
 ||toolcapital.com^
 ||tooledundon.com^
 ||tools.3g.qq.com^
-||tools.bombay.st^
 ||tools.niania.pl^
 ||toomanyalts.com^
 ||toonsnylons.com^
@@ -51552,6 +51667,7 @@
 ||vigiasswear.com^
 ||vii-vii-vii.com^
 ||vimeocdn.com/ga/
+||vinceclothy.com^
 ||vinetdidym.qpon^
 ||vinetpolloi.cfd^
 ||vinostempus.com^
@@ -51784,6 +51900,7 @@
 ||wickedsetup.com^
 ||wickenachy.cyou^
 ||wicquokgawd.com^
+||wicreset.online^
 ||widerplanet.com^
 ||widestsaip.cyou^
 ||widgetbucks.com^
@@ -52198,6 +52315,7 @@
 ||zadopqzajrah.in^
 ||zads.me.zing.vn^
 ||zafossbwimwu.in^
+||zaididingy.info^
 ||zaipteekoug.net^
 ||zaishasoopt.com^
 ||zaktucdkuvw.com^
@@ -52229,6 +52347,7 @@
 ||zextzccadpr.com^
 ||zfectyowjgk.com^
 ||zfefrigcohme.in^
+||zficpuagkzcy.in^
 ||zfjn.zkfborg.cn^
 ||zgjckgys.com.cn^
 ||zgzuzjljiko.com^
@@ -52693,6 +52812,7 @@
 ||acqurxrkscfq.com^
 ||acreamdunny.shop^
 ||acridanrheas.cfd^
+||acrilicoporto.pt^
 ||acs.agent.56.com^
 ||acsystem.wasu.cn^
 ||acsystem.wasu.tv^
@@ -53563,6 +53683,7 @@
 ||baitbaseball.com^
 ||baiyishaonian.cn^
 ||bakingbeheld.com^
+||balancedrose.com^
 ||balancenotes.com^
 ||balijaintube.cfd^
 ||balladquartz.com^
@@ -53923,6 +54044,7 @@
 ||brazzers.com/ads/
 ||breadbalance.com^
 ||breaktime.com.tw^
+||breezequartz.com^
 ||breezybamboo.com^
 ||breezybright.com^
 ||breezyrabbit.com^
@@ -54129,9 +54251,11 @@
 ||captainstick.com^
 ||captatefell.qpon^
 ||carasubplat.qpon^
+||carawayceyx.cyou^
 ||carbonads.com^$3p
 ||carbongarden.net^
 ||carceagrowel.com^
+||carconqueror.com^
 ||card.pingpro.com^
 ||cardinal.genx.be^
 ||cardolanode.rest^
@@ -54265,6 +54389,7 @@
 ||chaipoodrort.com^
 ||chairsdonkey.com^
 ||chaletsheens.com^
+||chalukasated.com^
 ||changepowder.xyz^
 ||chaomi.cc/js/cms_
 ||chaosmonitor.com^
@@ -54919,6 +55044,7 @@
 ||deltawaylay.qpon^
 ||delugedkeens.com^
 ||demiestwirl.cyou^
+||demo.opengist.io^
 ||demoaccount.site^
 ||denatmysosts.com^
 ||denbeigemark.com^
@@ -54953,6 +55079,7 @@
 ||dexchangeinc.com^
 ||dexterrobbins.cf^
 ||dextralravi.cyou^
+||dextraniddio.com^
 ||dextromaught.com^
 ||dfdlicqugsbo.com^
 ||dfr.deloitte.com^
@@ -55025,6 +55152,7 @@
 ||dizzydiamond.pro^
 ||djs.baomihua.com^
 ||djsalcbhew47.lol^
+||dkofmntshs.click^
 ||dl-test.4buy.net^
 ||dl.1003b.56a.com^
 ||dl.6thstreet.com^
@@ -55102,7 +55230,9 @@
 ||doupiontikes.com^
 ||douxpatrix.click^
 ||dowabledecil.com^
+||dowlysmooge.cyou^
 ||down.pcclear.com^
+||down.ruanmei.com^
 ||downknottily.com^
 ||download.350.com^
 ||download.dnv.com^
@@ -55416,6 +55546,7 @@
 ||eolithjizya.cyou^
 ||eolithlippia.com^
 ||eosinesfacks.com^
+||eozvrmmsoc.click^
 ||eozwcp.jetex.com^
 ||epaulewhine.qpon^
 ||eperfectdata.com^
@@ -55750,6 +55881,7 @@
 ||fluentmobile.com^
 ||fluidsurveys.com^
 ||flushpersist.com^
+||flyboatbract.com^
 ||flyingadvert.com^
 ||flymancrumps.cfd^
 ||flyrighttees.com^
@@ -55825,6 +55957,7 @@
 ||freestlinget.com^
 ||freetbegulfs.com^
 ||freezeassets.com^
+||freshcheese.mobi^
 ||freshcoffee.info^
 ||freshcounter.com^
 ||freshennewel.com^
@@ -55876,6 +56009,7 @@
 ||funnyslender.com^
 ||funoverbored.com^
 ||funtoyplanet.com^
+||funwithamber.com^
 ||furiousvinyl.com^
 ||furoinalexas.com^
 ||furzesanisal.com^
@@ -56266,12 +56400,14 @@
 ||guang.sdsgwy.com^
 ||guang1.zhakao.cn^
 ||guanyitanggy.com^
+||guarabufreak.com^
 ||guarapototes.com^
 ||guardsegment.com^
 ||guarriancha.qpon^
 ||guavaswitoto.cfd^
 ||gubluhlqzeod.com^
 ||gubmethxscdh.com^
+||guitarguanyl.com^
 ||gulfingluffs.com^
 ||gulixbedsock.com^
 ||gullible-net.pro^
@@ -56313,6 +56449,7 @@
 ||hacekwarine.qpon^
 ||haeingserous.cfd^
 ||hafizunsmote.com^
+||haftingzests.cfd^
 ||hagglycrappy.com^
 ||haikarerate.qpon^
 ||hailsprahus.shop^
@@ -56673,6 +56810,7 @@
 ||imp.accesstra.de^
 ||imp.datafyhq.com^
 ||imp.zdnet.com.cn^
+||impactclient.org^
 ||impactradius.com^
 ||impallatwist.com^
 ||impartialdig.pro^
@@ -56698,6 +56836,7 @@
 ||indictpuker.qpon^
 ||indiibusted.cyou^
 ||indoleads.com^$3p
+||indoorluxury.com^
 ||indratankman.com^
 ||indurecarone.com^
 ||industries78.net^
@@ -57247,6 +57386,7 @@
 ||largedespots.cfd^
 ||larinpayment.com^
 ||larkierpassu.com^
+||laruscatsups.cfd^
 ||lastrewessel.cfd^
 ||late-anxiety.com^
 ||lathenredded.cfd^
@@ -57293,6 +57433,7 @@
 ||lectormanga1.com^
 ||ledumapolune.cfd^
 ||leekycicalas.com^
+||leerysabutan.cfd^
 ||legalmonster.com^
 ||legatusfilm.qpon^
 ||legbaratwind.com^
@@ -57353,6 +57494,7 @@
 ||lidosdragons.cfd^
 ||lidsnestles.cyou^
 ||lifentumbaki.com^
+||lifeofarebel.com^
 ||lifersyoven.qpon^
 ||lifoutbultic.com^
 ||liggebailor.cyou^
@@ -57428,6 +57570,7 @@
 ||link.wetrade.app^
 ||link.yesorno.bet^
 ||linkexchange.com^
+||linkpremiere.com^
 ||linkredirect.biz^
 ||linkreferral.com^
 ||links-ranking.de^
@@ -57724,11 +57867,13 @@
 ||malarflatus.qpon^
 ||malkitekoft.qpon^
 ||mallamabrim.cyou^
+||malupieng.com.br^
 ||malwaaliquot.com^
 ||mam6.netease.com^
 ||mambasscious.com^
 ||manage.tbepc.com^
 ||manage.wdfans.cn^
+||mandalafairy.com^
 ||mandanelutes.cfd^
 ||mangadex.org/p.js
 ||manilioshred.cfd^
@@ -57758,7 +57903,6 @@
 ||marketing.nu.com^
 ||marketizator.com^
 ||markswebcams.com^
-||marlowclient.net^
 ||marlyburette.cfd^
 ||marmotwillow.org^
 ||marrergraves.com^
@@ -57767,6 +57911,7 @@
 ||mars.reachkit.ai^
 ||marshalcurve.com^
 ||marsnextdoor.com^
+||marsnextstop.com^
 ||marty.zappos.com^
 ||marvelmetrix.com^
 ||marysbrickly.cfd^
@@ -57822,6 +57967,7 @@
 ||mbvlmz.com^$popup
 ||mbvndisplay.site^
 ||mcloudglobal.com^
+||mcp.crme7srv.com^
 ||mcs.zijieapi.com^
 ||mczpco.darty.com^
 ||mddsp.info^$popup
@@ -58089,6 +58235,7 @@
 ||mockdealzone.com^
 ||modecleaning.com^
 ||moderatedead.com^
+||modestrabbit.com^
 ||module.youku.com^
 ||modulecooper.com^
 ||mogulvallary.com^
@@ -58150,6 +58297,7 @@
 ||mpwomffuyydx.com^
 ||mqldrm.lgcity.ru^
 ||mqrshsbvchks.com^
+||mqvpohlmwh.click^
 ||mqvyob.vidaxl.fi^
 ||mr.homedepot.com^
 ||mr2cnjuh34jb.com^
@@ -58206,6 +58354,7 @@
 ||my.bake-club.com^
 ||my.exotravel.com^
 ||my.leadpages.net^
+||my.robifirex.com^
 ||my.totaljobs.com^
 ||my18pussy.com/ab/
 ||myaffiliates.com^
@@ -58220,6 +58369,7 @@
 ||myip.myzaker.com^
 ||mymix.mixtel.com^
 ||mynewcounter.com^
+||myocdialere.cyou^
 ||myomasimmind.cfd^
 ||myopesflawy.shop^
 ||myopiascrit.cyou^
@@ -58475,6 +58625,7 @@
 ||odicurinary.cyou^
 ||odzzperikpir.com^
 ||oecicorking.cyou^
+||oetgvwkraa.click^
 ||offaloverapt.com^
 ||offendedhush.com^
 ||offer.coface.com^
@@ -58682,6 +58833,7 @@
 ||pacerpropper.com^
 ||pacersvaras.cyou^
 ||pacificduff.qpon^
+||packetgarden.com^
 ||page.sangfor.com^
 ||pagerank4you.com^
 ||pagerankfree.com^
@@ -58844,6 +58996,7 @@
 ||pgmediaserve.com^
 ||phidianowlet.com^
 ||phleumspecs.shop^
+||phonepay.digital^
 ||photo.0234408.cn^
 ||photo.ccjxybj.cn^
 ||photo.lyghjzs.cn^
@@ -59029,6 +59182,7 @@
 ||pomhbsbptivp.com^
 ||pompomceder.rest^
 ||pompoverlax.qpon^
+||pompsschuits.com^
 ||pontacqarced.com^
 ||poodlefairly.com^
 ||poolcushions.com^
@@ -59203,6 +59357,7 @@
 ||pullerycozed.cfd^
 ||pullsalveola.com^
 ||pulpybizarre.com^
+||pulse-client.com^
 ||pulseonclick.com^
 ||pumpsblanked.com^
 ||pundr.shemrec.cc^
@@ -59217,6 +59372,7 @@
 ||puranaputlog.com^
 ||purdahtawery.com^
 ||purinsproved.com^
+||puritytowers.com^
 ||purposeswage.com^
 ||pursuecycles.cfd^
 ||pursuitwomen.com^
@@ -59382,6 +59538,7 @@
 ||rancidmorsel.com^
 ||randiapoire.shop^
 ||randisphotos.com^
+||randmgroup.co.za^
 ||randnedisain.com^
 ||randomdnslab.com^
 ||rangergustav.com^
@@ -59402,6 +59559,7 @@
 ||ratoonskore.shop^
 ||rattlesimply.com^
 ||ratwapaleola.com^
+||raughtmoot.click^
 ||ravde.re-in.de/z?
 ||ravelvellum.qpon^
 ||ravenrainbow.com^
@@ -59410,6 +59568,7 @@
 ||raysatomity.cyou^
 ||rbstsystems.live^
 ||rbtfit.com^$popup
+||rbx-executor.com^
 ||rbxtrk.com^$popup
 ||rc.precisely.com^
 ||rc.rootclick.com^
@@ -59673,6 +59832,7 @@
 ||royalsbagels.com^
 ||royalsweeper.com^
 ||rqoasgenkqwb.com^
+||rrjriecnmtsf.com^
 ||rrjzyj.lepage.fr^
 ||rrmlejjwebmv.top^
 ||rsv.pairorder.jp^
@@ -59751,6 +59911,7 @@
 ||s.qd.qingting.fm^
 ||s.shaowenhao.top^
 ||s.tccc-comms.com^
+||s.winnerporn.com^
 ||s.yorkregion.com^
 ||s.zlink2.com^$all
 ||s0cool.net^$popup
@@ -59882,6 +60043,7 @@
 ||sclick.baidu.com^
 ||sclimyaguas.cyou^
 ||scnd.landsend.de^
+||scoala1gherla.ro^
 ||scogienaira.cyou^
 ||scokestellio.cfd^
 ||scooperzoril.cfd^
@@ -59897,6 +60059,7 @@
 ||scrimshinoid.com^
 ||scrinecavate.com^
 ||script.vccoo.com^
+||scruftjalapa.com^
 ||scs.arcteryx.com^
 ||sculksmaists.com^
 ||scullediwis.rest^
@@ -59975,7 +60138,6 @@
 ||sepsidsarges.cfd^
 ||sepsineparah.com^
 ||septierarri.cyou^
-||seputartuban.com^
 ||seralbeleap.qpon^
 ||sereanstanza.com^
 ||serenepebble.com^
@@ -60060,6 +60222,7 @@
 ||shiismlarder.cfd^
 ||shilian168.cn^$3p
 ||shinobi.jp/track?
+||shinycreated.com^
 ||shirtbladder.com^
 ||shirtseasons.com^
 ||shittenyomud.cfd^
@@ -60927,6 +61090,7 @@
 ||strip.alicdn.com^
 ||stripwedding.com^
 ||strokesystem.com^
+||strongbonsai.com^
 ||strongercity.com^
 ||strtpe.link/stat/
 ||strubbuncher.com^
@@ -61027,6 +61191,7 @@
 ||swdced.open32.nl^
 ||swell080227.shop^
 ||swervemonkey.com^
+||swgixovlmfva.com^
 ||swiftbecause.com^
 ||swiftfusion.tech^
 ||swiftlypairs.com^
@@ -61294,6 +61459,7 @@
 ||thasiandowl.qpon^
 ||thatdguavina.cfd^
 ||thatdisform.cyou^
+||thatnsharger.com^
 ||thawnmysoid.shop^
 ||thawpeacock.cyou^
 ||theactivetag.com^
@@ -61340,6 +61506,7 @@
 ||thuanglaiket.cfd^
 ||thujasousel.cyou^
 ||thummingnats.com^
+||tiacreation.club^
 ||tianshu.gtimg.cn^
 ||tiantiansoft.com^
 ||tictacfrison.com^
@@ -61465,6 +61632,7 @@
 ||totoabalyric.com^
 ||totymanglave.com^
 ||totywedlock.shop^
+||toucanstuba.cyou^
 ||touch.myntra.com^
 ||touchclarity.com^
 ||tousleoutbid.com^
@@ -62282,6 +62450,7 @@
 ||wawacity.*/bypass
 ||wax.weibo.com.cn^
 ||waxapushlite.com^
+||waxenstaboy.rest^
 ||waxfromcache.net^
 ||wazzeyvekavm.top^
 ||wbdds.fr.ign.com^
@@ -62648,6 +62817,7 @@
 ||y.shuoshuocm.com^
 ||y.sphinxtube.com^
 ||y5kvsuy8wr7c.com^
+||y9sh.vidmqs.life^
 ||ya*.dwstatic.com^
 ||yabajohnian.cyou^
 ||yabawritter.cyou^
@@ -62680,6 +62850,7 @@
 ||yearnerhouve.com^
 ||yeatthetics.shop^
 ||yechypoisson.com^
+||yegkjasgjsg.club^
 ||yellow-silly.pro^
 ||yelpinglethy.com^
 ||yesmessenger.com^
@@ -63374,6 +63545,7 @@
 ||admeridianads.com^
 ||admgr.qingting.fm^
 ||admidainsight.com^
+||admin.gestroom.it^
 ||admin.humnert.com^
 ||admin.jetsetz.com^
 ||admin.momovip.com^
@@ -63594,6 +63766,7 @@
 ||alaninecabman.com^
 ||alarming-fall.pro^
 ||albatasolates.cfd^
+||albertunpoise.com^
 ||albinoeuxine.qpon^
 ||albonsa.com^$popup
 ||alchemyjewels.com^
@@ -63792,7 +63965,7 @@
 ||antheaceliacd.com^
 ||antiquepillar.com^
 ||antoecilaptop.cfd^
-||anubisclient.site^
+||anubis-client.net^
 ||anubiscycliae.com^
 ||anuransareg.click^
 ||anuricridable.com^
@@ -64002,6 +64175,7 @@
 ||artelbrazing.qpon^
 ||artisticcoast.pro^
 ||artisticspice.pro^
+||artsykenareh.cyou^
 ||artwareshambu.com^
 ||as.aplus.pptv.com^
 ||as.chartsurfer.de^
@@ -64031,6 +64205,7 @@
 ||assets.258ydh.com^
 ||assets.cntdy.mobi^
 ||assistant.dg1.com^
+||assistingauto.com^
 ||assobresciath.com^
 ||asterbiscusys.com^
 ||astermountain.com^
@@ -64304,6 +64479,7 @@
 ||bedsitcovert.qpon^
 ||beeroutetrail.com^
 ||beetleaurora.mobi^
+||beetleflower.info^
 ||beetrootchaos.com^
 ||beewhispering.com^
 ||befistelvish.shop^
@@ -64313,6 +64489,7 @@
 ||behearmyiasis.cfd^
 ||behorncarane.cyou^
 ||bekannt-im-web.de^
+||belashjubiles.com^
 ||belchedleud.click^
 ||belleunsheet.shop^
 ||bellowgifting.com^
@@ -64322,6 +64499,7 @@
 ||belugascompte.cfd^
 ||bemarlocatum.shop^
 ||bemoanhidlins.com^
+||bemolenympho.rest^
 ||bemolthervati.com^
 ||bemottoincord.com^
 ||benefitbonier.cfd^
@@ -64332,6 +64510,7 @@
 ||bepilelaities.com^
 ||bepresshoaxed.com^
 ||berlinaramet.qpon^
+||bernunquote.click^
 ||berryplunker.cyou^
 ||berthsosselet.cfd^
 ||bes-mtj.baidu.com^
@@ -64383,6 +64562,7 @@
 ||bimongtrowman.com^
 ||binarybusiness.de^
 ||bing.com/AdsFetch?
+||bingebang.domains^
 ||binglecrimpy.cyou^
 ||binningspeave.com^
 ||binomycremes.shop^
@@ -65065,7 +65245,6 @@
 ||cmtmwn.ditano.com^
 ||cmttvv.bonprix.se^
 ||cn.hotclips.click^
-||cn.unionlever.com^
 ||cnblogs.com/units/
 ||cnejpkmvsjvft.com^
 ||cnobi.jp^*/js/imp.
@@ -65505,6 +65684,7 @@
 ||dark-utilities.pw^
 ||darkingtuyer.cyou^
 ||darlingyechs.qpon^
+||darnexkainite.com^
 ||dartleschili.rest^
 ||dartsearch-cn.net^
 ||darvonvaunce.cyou^
@@ -65737,6 +65917,7 @@
 ||dimpledplato.cyou^
 ||dimpsychology.pro^
 ||dimtown.com/adimg/
+||dinamikakargo.com^
 ||dingerepilobe.com^
 ||dinginghaiti.qpon^
 ||dinklyablates.com^
@@ -65917,6 +66098,7 @@
 ||duffleplevin.cyou^
 ||dukesundazed.cyou^
 ||dukkerpunkin.rest^
+||dulcelykankie.com^
 ||dulcianatinga.com^
 ||dulcityoverby.cfd^
 ||dulygeeksyrup.com^
@@ -66055,6 +66237,7 @@
 ||eightypotline.cfd^
 ||eikwax.marmot.com^
 ||eisamay.com/emsag/
+||eisellcittern.com^
 ||ejkmld.tradus.com^
 ||eklexu.kibuba.com^
 ||ekmpinpoint.co.uk^
@@ -66128,6 +66311,7 @@
 ||enchasepilon.qpon^
 ||enciunjktxfnf.com^
 ||enclosehapper.cfd^
+||encoredflocks.cfd^
 ||encoresuncous.com^
 ||encoresweaved.com^
 ||encratykenelm.com^
@@ -66475,6 +66659,7 @@
 ||fishmanjewism.com^
 ||fistedbecuiba.com^
 ||fistfulrilly.qpon^
+||fistyinearth.rest^
 ||fitlivelywhup.com^
 ||fitlyhenwise.cyou^
 ||fitnessmapper.com^
@@ -66550,6 +66735,7 @@
 ||foramrussian.cyou^
 ||foramsmicron.rest^
 ||forbidcrenels.com^
+||forbychallah.cyou^
 ||fordamreincur.com^
 ||fordedcostaea.com^
 ||fordeddinged.qpon^
@@ -66635,6 +66821,7 @@
 ||frigidgenson.shop^
 ||frillswinkers.com^
 ||friskydoweral.com^
+||frizersavorer.com^
 ||frog.wix.com/hls2?
 ||frostybinits.cyou^
 ||frugalfiestas.com^
@@ -67084,6 +67271,8 @@
 ||gumharunslept.cfd^
 ||gummersresow.cyou^
 ||gumseparately.com^
+||gundieembowed.com^
+||gunhccijppehj.com^
 ||gunneddevast.shop^
 ||gunungpyramus.cfd^
 ||guohexinxiang.com^
@@ -67216,6 +67405,7 @@
 ||heroicfuneral.com^
 ||hetaint.com^$popup
 ||hetapus.com^$popup
+||hewadexchange.com^
 ||hexanesknubby.com^
 ||hexingteeting.com^
 ||heydeysparus.shop^
@@ -67738,6 +67928,7 @@
 ||ivy.pclady.com.cn^
 ||iwad.cachefly.net^
 ||iwgfdj.iko-yo.net^
+||iwoundanthos.cyou^
 ||ixigua.com/at/log/
 ||iyfnzgb.com^$popup
 ||iyingdi.com/goood?
@@ -67777,6 +67968,7 @@
 ||jbbyyryolmlvq.top^
 ||jbbyyryywmjlj.top^
 ||jbbyyryywmkkb.top^
+||jbhbaigjkgmhw.com^
 ||jbvoejzmaqmjw.top^
 ||jbvoejzvkmyaq.top^
 ||jbvoejzvkmyzj.top^
@@ -67871,6 +68063,7 @@
 ||joorekbyqbemz.top^
 ||joqowqyvrrwby.top^
 ||jordan.zcdn.click^
+||jordenonside.cyou^
 ||joshpaintings.com^
 ||jottyashkoko.qpon^
 ||journey.cisco.com^
@@ -68187,6 +68380,7 @@
 ||lauruscauda.click^
 ||lauterbumbles.cfd^
 ||law.bppeloqua.com^
+||lazierabrege.cyou^
 ||lazingtuglike.cfd^
 ||lbbjokeklvmmj.top^
 ||lbbjokeklvmwq.top^
@@ -68546,6 +68740,7 @@
 ||lookpic.com/td.jpg
 ||lookslikenews.com^
 ||loopaautomate.com^
+||loopsknitting.com^
 ||loosesalmahs.cyou^
 ||lopersmacabi.cyou^
 ||loquatsbilker.cfd^
@@ -68595,6 +68790,7 @@
 ||lucrifystealy.cfd^
 ||lucrumvoyaged.com^
 ||ludicrousarch.com^
+||luizmatoso.com.br^
 ||lulavimunrind.com^
 ||lullianweezle.com^
 ||luminexclient.net^
@@ -68995,6 +69191,7 @@
 ||metrics.zacks.com^
 ||metrics1.citi.com^
 ||metricsdirect.com^
+||metricsoboles.com^
 ||metrik.freitag.de^
 ||metrika.kontur.ru^
 ||metrika.yandex.ru^
@@ -69599,7 +69796,6 @@
 ||organygrabbed.com^
 ||oribiclamper.cyou^
 ||oringo-client.com^
-||oringo-client.net^
 ||orlglnaldates.net^
 ||orlovskyi.com^$all
 ||orochonfatals.cfd^
@@ -69796,6 +69992,7 @@
 ||pds.gmarket.co.kr^
 ||peacefulcandy.org^
 ||peacefulcello.com^
+||peacefulfrost.com^
 ||peacefullimit.com^
 ||peacefulmanta.com^
 ||peafzfaghradr.com^
@@ -69893,6 +70090,7 @@
 ||pigsneyyfacks.cfd^
 ||pigyardocrea.cyou^
 ||pihxmq.98doci.com^
+||pikeletvaunts.com^
 ||pilausamotion.com^
 ||pilawsmeetly.qpon^
 ||piliscuddies.shop^
@@ -69994,6 +70192,7 @@
 ||pls.skycastle.dev^
 ||plucheavennel.com^
 ||plugin.me2day.net^
+||pluginsforyou.com^
 ||plumbicwooler.com^
 ||plumbogcrepy.shop^
 ||plumingsaeume.com^
@@ -70110,6 +70309,7 @@
 ||presageology.cyou^
 ||presetrabbits.com^
 ||pressizer.net^$all
+||prestigeclient.st^
 ||pretryhispid.shop^
 ||pretryzachun.qpon^
 ||prettybicycle.com^
@@ -70513,6 +70713,7 @@
 ||refilmstroll.shop^
 ||reflagchinles.com^
 ||reforgefuhrer.com^
+||refuge-chisel.com^
 ||refugespistol.com^
 ||regencytrikir.cfd^
 ||regianfrisure.cfd^
@@ -70592,6 +70793,7 @@
 ||ressources.lsa.fr^
 ||restorepushed.com^
 ||restrainstorm.com^
+||restripluvish.com^
 ||resumessilted.com^
 ||resurgehyblan.com^
 ||retaingravely.com^
@@ -70699,6 +70901,7 @@
 ||romancedaters.com^
 ||romancetastic.com^
 ||romeopirlanta.com^
+||rominvestitor.com^
 ||rook.flowlens.com^
 ||rooms.itsme.video^
 ||roosedramstam.com^
@@ -70840,6 +71043,7 @@
 ||saivismjailer.cfd^
 ||sakersenlard.cyou^
 ||sakiganched.click^
+||salamisgaiter.com^
 ||salary.xiao84.com^
 ||salinanbunga.cyou^
 ||salterpothole.com^
@@ -70881,6 +71085,7 @@
 ||sappedeyeflap.cfd^
 ||sapperpokable.cfd^
 ||sapphirelilac.com^
+||sapsagoatavus.com^
 ||sarahagyrate.cyou^
 ||sarcelhumuses.cfd^
 ||sarlakestamp.qpon^
@@ -71110,6 +71315,7 @@
 ||shisanmaozser.com^
 ||shivaranging.qpon^
 ||shiveringspot.com^
+||shmhdnjkaklgo.com^
 ||shockinggrass.com^
 ||shockingstudy.com^
 ||shohjinettler.com^
@@ -71760,6 +71966,7 @@
 ||static.srqck1.com^
 ||static.srvglc.com^
 ||static.srvqk2.com^
+||static.srvqk4.com^
 ||static.tbllad.com^
 ||static.vapa.co.in^
 ||statistics.vov.vn^
@@ -71961,6 +72168,7 @@
 ||stubhub.com/a/icph
 ||studiedroven.cyou^
 ||studiologosstp.it^
+||studioportray.com^
 ||studious-make.com^
 ||studiousbrief.pro^
 ||stuffcluniac.qpon^
@@ -71969,6 +72177,7 @@
 ||stunnedlanced.com^
 ||stunning-lift.com^
 ||stuntspinko.click^
+||stupedspewy.click^
 ||stupid-police.com^
 ||sturdy-prompt.com^
 ||sturdyarrival.com^
@@ -73012,6 +73221,7 @@
 ||uplanehaulse.cyou^
 ||uppropstoorie.cfd^
 ||upreachtottum.com^
+||uprearsplows.cyou^
 ||uprightfondly.com^
 ||uproestup.sbs^$all
 ||upscaledigest.com^
@@ -73139,6 +73349,7 @@
 ||valuablemarch.com^
 ||valuecommerce.com^
 ||valuerportray.com^
+||valvaunlimb.click^
 ||vamosesagonic.com^
 ||vampyrejibmen.com^
 ||vancuongthinh.com^
@@ -73491,6 +73702,7 @@
 ||wheelbarrow64.com^
 ||wheetlebongos.cfd^
 ||whenceinsular.com^
+||wherritnapes.cyou^
 ||whetherragee.qpon^
 ||whichav.*/qq/qq.js
 ||whidrungimpot.net^
@@ -73840,6 +74052,7 @@
 ||yandex-metrica.ru^
 ||yandex.ru/metrika/
 ||yandexmetrica.com^
+||yaoahvlfammze.com^
 ||yaoyl.com/js/ds.js
 ||yapabbreviate.com^
 ||yaplylippers.shop^
@@ -73914,6 +74127,7 @@
 ||yunupload.net/jsa/
 ||yuqoqalnwimuj.com^
 ||yurekbkmhoadl.net^
+||yurunaeaglet.rest^
 ||yuwpcczbgmolj.com^
 ||yvbvzqvdnohgg.com^
 ||yvcjyi.beymen.com^
@@ -73995,6 +74209,7 @@
 ||zireemilsoude.net^
 ||zirkitedraco.cyou^
 ||zitternborghi.com^
+||zizitreboant.cyou^
 ||zjmvozrbylwgg.com^
 ||zjztgrbdbakzu.com^
 ||zk1w.com^$document
@@ -74662,6 +74877,7 @@
 ||adltserv.com^$popup
 ||admaster.com.cn^$3p
 ||admeking.com^$popup
+||admin.crme7srv.com^
 ||admin.tbllprem.com^
 ||admin.vrumeads.com^
 ||adminbuy.cn/images/
@@ -74911,6 +75127,7 @@
 ||airdateanimist.top^
 ||airfryertricks.com^
 ||airplanecoffee.com^
+||airplaybotoyan.com^
 ||airsomelarger.cyou^
 ||aiseet.atianqi.com^
 ||aitsatho.com^$popup
@@ -75147,6 +75364,7 @@
 ||angulardiscern.com^
 ||angzmbiordhen.site^
 ||anightssalband.cfd^
+||animateupboils.com^
 ||animeapp.org^$popup
 ||animeland.tv/zenny/
 ||animevietsub.*/ads/
@@ -75174,6 +75392,7 @@
 ||answerquassia.shop^
 ||answersstrobic.com^
 ||ansxwfkltrmyj.site^
+||antelopebranch.com^
 ||antenna.gr/js/adman
 ||anti-bot.baidu.com^
 ||anticalonstand.com^
@@ -75222,6 +75441,7 @@
 ||api-ad.kajicam.com^
 ||api-flow.meizu.com^
 ||api-push.meizu.com^
+||api-v2.muzavpn.top^
 ||api.22lianmeng.com^
 ||api.anti.wauee.com^
 ||api.antibanads.com^
@@ -75343,6 +75563,7 @@
 ||aqgsrrzajswir.site^
 ||aqlazoctjwyqm.site^
 ||aqlphayjxwevf.site^
+||aqmdbqrsvrhqlr.com^
 ||aqnmnirqrlzye.site^
 ||aqouep.aquaphor.ru^
 ||aqoypamhofdah.site^
@@ -75532,6 +75753,7 @@
 ||aungudie.com^$popup
 ||auppbgbkubuwp.site^
 ||auqqdlrzvzelx.site^
+||aurasujbfvzsj.site^
 ||aureolahookies.com^
 ||aurescadrachen.com^
 ||aurjtqfdvqdgh.site^
@@ -75595,6 +75817,7 @@
 ||axiomaticalley.com^
 ||axiomaticanger.com^
 ||axisedswindle.qpon^
+||axisnet.vercel.app^
 ||axlqjrhsczvfw.site^
 ||axoxktmvnhtav.site^
 ||axp.pahomepage.com^
@@ -76584,6 +76807,8 @@
 ||careers.tbllem.com^
 ||carefulbasket.mobi^
 ||carefulcoffee.info^
+||carefulmeadow.info^
+||carefulmeadow.mobi^
 ||carettareagent.com^
 ||caribanpitmans.com^
 ||carivjjfpakgl.site^
@@ -76704,6 +76929,7 @@
 ||ceilingknockup.com^
 ||cejidpicnzqlg.site^
 ||cejykuxaxatele.com^
+||celbxjpbbkkpk.site^
 ||cellingcrankle.com^
 ||cemeteryfrogs.info^
 ||cenaclesuccoth.com^
@@ -76833,6 +77059,7 @@
 ||chubbycreature.com^
 ||chumawihashing.cfd^
 ||churchinmanila.org^
+||churnedstenion.com^
 ||chxknzcvpciju.site^
 ||chylesmispens.cyou^
 ||chytridaustral.com^
@@ -77002,6 +77229,7 @@
 ||clugblieteuus.site^
 ||cluster.xhspot.com^
 ||clutteredclaim.com^
+||cluwmivpfofnr.site^
 ||clvrnlsxiazkp.site^
 ||clyblajtkoopx.site^
 ||cmcyne.xoticpc.com^
@@ -77498,6 +77726,7 @@
 ||cwrlsjkvjdgff.site^
 ||cwtihirfcakbp.site^
 ||cwtjduacwhhtj.site^
+||cwukmgostcjbu.site^
 ||cwuwixhikwxcz.site^
 ||cwuxquolwlfqp.site^
 ||cwvueoaakybnr.site^
@@ -77848,6 +78077,7 @@
 ||dietherhitched.cfd^
 ||difficultblock.com^
 ||digeneaoctrois.com^
+||diggedsitfast.cyou^
 ||digital-metric.com^
 ||digital.adt.com.br^
 ||digital.adt.com.es^
@@ -78067,7 +78297,6 @@
 ||douyucdn.cn/adxdsp/
 ||dowerymatres.click^
 ||dowlasupslip.click^
-||down.dappstroe.net^
 ||down10d.zol.com.cn^
 ||downali.game.uc.cn^
 ||downlinker.*/ads.js
@@ -78342,6 +78571,7 @@
 ||ecdzsviaqbxfk.site^
 ||echinidcoelect.com^
 ||echoicoutgnaw.qpon^
+||ecjhcywutefkn.site^
 ||eckleinpeebeen.cfd^
 ||eclkmpsa.com^$popup
 ||eclzoaiippely.site^
@@ -78668,6 +78898,7 @@
 ||epujzqxuglzzo.site^
 ||epvavefjltzhip.com^
 ||epyeepoyznjmv.site^
+||eqcektbzuiowj.site^
 ||eqfkaktregjlm.site^
 ||eqhpbxwjonvtq.site^
 ||eqidtjiskmjoo.site^
@@ -78709,9 +78940,11 @@
 ||erseducationin.org^
 ||ersrhabzobxse.site^
 ||eruvjoqnyackpp.com^
+||ervilgyarung.click^
 ||eryngoslunches.com^
 ||erysilenitmanb.com^
 ||es-go.experian.com^
+||esaclyfyibikd.site^
 ||esamqfvcwtpib.site^
 ||eschelesiphoid.com^
 ||eschewsmuspike.com^
@@ -79393,6 +79626,7 @@
 ||ftydheggsttua.site^
 ||ftysya.aboutyou.de^
 ||ftz.io^$third-party
+||ftzfvbeopiwoi.site^
 ||fuahwnyxymhlq.site^
 ||fubuki-umami.space^
 ||fuckbookdating.com^
@@ -79567,6 +79801,7 @@
 ||gbhuhxxjzdbqn.site^
 ||gbj1p4hcq91l34.cfd^
 ||gbjvzvvvnpfhc.site^
+||gbnvzugcrimxq.site^
 ||gbnzaveoacflu.site^
 ||gbupdsnymgkbi.site^
 ||gbvrgf.hibarai.com^
@@ -79610,6 +79845,7 @@
 ||gensengsmokier.com^
 ||gensonal.com^$popup
 ||genuinelyunfit.com^
+||genusbromine.click^
 ||genusesslitted.com^
 ||genxaelsxponb.site^
 ||geoip.finanzen.net^
@@ -79664,6 +79900,7 @@
 ||gfhgxmczmrcda.site^
 ||gfhhghnduzqiq.site^
 ||gfjcmnxyiuugp.site^
+||gfltrzucqtrhn.site^
 ||gfqtqyhlyktfo.site^
 ||gfrtjbihkgmzd.site^
 ||gftgbrixcmukd.site^
@@ -79719,6 +79956,7 @@
 ||gjwnkeqhuhixxe.com^
 ||gkamzhcneehyn.site^
 ||gkazhtoelmsok.site^
+||gkcjqhhdgkcee.site^
 ||gkdfqaetgjufu.site^
 ||gkdtxwsvqnjxt.site^
 ||gkeaaauospljg.site^
@@ -80191,6 +80429,7 @@
 ||hassarrespeak.qpon^
 ||hastatiformer.shop^
 ||hastesunrainy.rest^
+||hastilechawan.rest^
 ||hatefulrequest.com^
 ||hattershapper.cyou^
 ||hatwhipbesiege.com^
@@ -80201,6 +80440,7 @@
 ||haviourexordia.com^
 ||haviourfostell.com^
 ||havstpqgejqbw.site^
+||havumodpfbvwr.site^
 ||hawkeysalconde.cfd^
 ||hawkingcarnel.qpon^
 ||hayrackreflow.qpon^
@@ -80353,6 +80593,7 @@
 ||hhwbmgefjmhhf.site^
 ||hhxmkztlwrnui.site^
 ||hhy.betway8118.com^
+||hhzvgrexqbzhry.com^
 ||hiadscvd.cezici.cn^
 ||hiationpescod.cyou^
 ||hibawsvdvfsul.site^
@@ -80436,6 +80677,7 @@
 ||hmiozovxgweym.site^
 ||hmphmehfailing.com^
 ||hmrexwpljiarn.site^
+||hmtaffqcjfofsr.com^
 ||hmtijvrtevxmo.site^
 ||hmyjoj.5-fifth.com^
 ||hmzxoegngasft.site^
@@ -80488,6 +80730,7 @@
 ||hoolycomplin.click^
 ||hoopersnonpoet.com^
 ||hopghpfa.com^$popup
+||hopjfhksltzyh.site^
 ||hoppingutopias.com^
 ||hormigoceiled.cyou^
 ||hornywomancrsu.com^
@@ -80560,6 +80803,7 @@
 ||hrwfrjwrekmqd.site^
 ||hrwiijarmrtsn.site^
 ||hrwlolycdpmnw.site^
+||hrxksbibhtnwy.site^
 ||hryaavcnugcpp.site^
 ||hsa.wageworks.info^
 ||hsceynquafiri.site^
@@ -80585,6 +80829,7 @@
 ||htjvxemjtdaom.site^
 ||htkyarsmdltca.site^
 ||html.fsxinling.com^
+||htphhoyfjjupe.site^
 ||htstyrpfhmdhp.site^
 ||httywjvcbkcrt.site^
 ||htulpmkdcvrig.site^
@@ -80606,6 +80851,7 @@
 ||hukgttlvayrpo.site^
 ||hullinghyponym.com^
 ||huluads.info^$popup
+||hulxvruvkwcvu.site^
 ||humatesmyiosis.com^
 ||humblerenamour.com^
 ||humbuggaybine.cyou^
@@ -80734,6 +80980,7 @@
 ||iaxjbojcvpxkfd.com^
 ||ibbdgcvtwtpuj.site^
 ||ibbnmezzazmbt.site^
+||ibdbxdkdfecrw.site^
 ||ibdqetdryzpxh.site^
 ||iberismnuntius.com^
 ||ibirzxqcljqxw.site^
@@ -80911,10 +81158,12 @@
 ||ilhangrnyaubr.site^
 ||iliykdbfcofbi.site^
 ||iljcnkfiowzqw.site^
+||iljivfltjnlmn.site^
 ||ilkekjmcohplro.com^
 ||illexamination.pro^
 ||illicitdandily.cam^
 ||illiciteatable.com^
+||ilmrcfodqiojq.site^
 ||ilseyyrqjcewm.site^
 ||iltmowkvtqvzw.site^
 ||ilvnmoqblnvrp.site^
@@ -81220,6 +81469,7 @@
 ||irlmgdkzdxpeb.site^
 ||irmegmmxxbvll.site^
 ||irolzwiwjrlkm.site^
+||ironiceactives.com^
 ||irpmt.mail.163.com^
 ||irritablecrowd.com^
 ||irritatededuce.com^
@@ -81339,6 +81589,7 @@
 ||iyqnahkspthlb.site^
 ||iyqtpifqeoavq.site^
 ||iyresfhhvgqex.site^
+||iytigxahwoiwr.site^
 ||iyvuwfoyykhcf.site^
 ||iywiyboiomivc.site^
 ||iyzoueleuybtj.site^
@@ -81404,6 +81655,7 @@
 ||jbqmjdbxsxlyj.site^
 ||jbqtnmomoetzz.site^
 ||jbvonjwdczupq.site^
+||jbwjhsdpxjpdg.site^
 ||jbxaijiiblsal.site^
 ||jbyajwmnljpsy.site^
 ||jc.anhuilitian.net^
@@ -81836,6 +82088,7 @@
 ||kalianapremio.qpon^
 ||kaliansubmode.qpon^
 ||kalingacurvant.com^
+||kallimawashup.cyou^
 ||kalsnyivgripw.site^
 ||kalvin.cn/page/img/
 ||kamasinmunting.com^
@@ -82299,6 +82552,7 @@
 ||lbpusudllcoes.site^
 ||lbpxotmjtdbom.site^
 ||lbqoewlxbeydk.site^
+||lbrmdbmwglyon.site^
 ||lbtnxitwwfdqd.site^
 ||lbumwwnbtlrqq.site^
 ||lbvlsuhwuvvla.site^
@@ -82792,6 +83046,7 @@
 ||lqyefzjryxsfa.site^
 ||lqzayorfcnisr.site^
 ||lr-port.de/tracker/
+||lrbjxoyvrfnlb.site^
 ||lrbmaxqhmejnk.site^
 ||lrdacssiwbsne.site^
 ||lrewqauvucyws.site^
@@ -83132,6 +83387,7 @@
 ||mazdeanexcited.cfd^
 ||mbacufxdxoqso.site^
 ||mbcm2.com^$document
+||mbfhnidwvllysy.com^
 ||mbigamopxyroy.site^
 ||mbjrkmms.com^$popup
 ||mbmgivexdvpajr.com^
@@ -83486,6 +83742,7 @@
 ||mishnahparoler.com^
 ||mislaysdraping.com^
 ||mismeetpernine.cfd^
+||missaidbangala.com^
 ||missav.com/pop?url=
 ||missileaffich.cyou^
 ||missionrewards.com^
@@ -83613,6 +83870,7 @@
 ||monarchygrumpy.com^
 ||mondayrecalled.com^
 ||moneroocean.stream^
+||moniquejhingon.com^
 ||monkeysloveyou.com^
 ||monoazotupelos.com^
 ||monomerenjail.qpon^
@@ -83754,6 +84012,7 @@
 ||murroliving.com.cn^
 ||muscariphatic.cyou^
 ||musfnoaykzyab.site^
+||musicactivists.com^
 ||musicarbitrary.com^
 ||musicflashcard.com^
 ||muskiespalatia.cfd^
@@ -83797,6 +84056,7 @@
 ||mwotyunctxlxx.site^
 ||mwozucdauekyx.site^
 ||mwpenbxfathop.site^
+||mwpkdbgejzdrd.site^
 ||mwqxkshueflnl.site^
 ||mwtwzzeyvnwdx.site^
 ||mwyxaylcphacl.site^
@@ -83837,6 +84097,7 @@
 ||mynahsbumpoff.cyou^
 ||myopiesbaptize.com^
 ||myperfect2give.com^
+||mypfgcbdngimy.site^
 ||myprecisionads.com^
 ||myquvkogzenyq.site^
 ||myricylhoihere.com^
@@ -83952,6 +84213,7 @@
 ||ndzsjypmnsssh.site^
 ||neandallthemis.org^
 ||nebnfvbsgosfp.site^
+||nebpfhqbnkvab.site^
 ||nebulacrescent.com^
 ||nebulousgarden.com^
 ||nebulousquasar.com^
@@ -84119,6 +84381,7 @@
 ||nmedhjklrofbq.site^
 ||nmgneqqnnbtac.site^
 ||nmjtuifpbwtsi.site^
+||nmnbwxovgujwu.site^
 ||nmnhvdcqiasam.site^
 ||nmnzqnhwtnrqv.site^
 ||nmocqlujlilko.site^
@@ -84357,6 +84620,7 @@
 ||nyysubkgvbjhq.site^
 ||nz-go.experian.com^
 ||nzavmqooblmpl.site^
+||nzfqwyqnjxmik.site^
 ||nzgtquhbfvhnp.site^
 ||nzhuylgcpvkce.site^
 ||nzrdfrlsfrznrk.com^
@@ -85007,6 +85271,7 @@
 ||pcjfhudtfgbmm.site^
 ||pcktmkfjnkfqm.club^
 ||pcmdfgxtozaoq.site^
+||pcnkyicitesrb.site^
 ||pcpeubtsedyev.site^
 ||pdebfoicutkdt.site^
 ||pdeedlkcbdqxbi.com^
@@ -85065,6 +85330,7 @@
 ||pereliaastroid.com^
 ||perfectalmond.mobi^
 ||perfumedsecret.com^
+||perhiqhzpblgm.site^
 ||perilastronaut.com^
 ||periodiceffort.pro^
 ||perispro.com^$popup
@@ -85406,6 +85672,7 @@
 ||porchadvertise.com^
 ||porionsrathole.cfd^
 ||porketsherman.cyou^
+||porkishfouette.com^
 ||porkpielepidin.com^
 ||porn1free.com/e*.js
 ||porndig.com/sw33.js
@@ -85417,6 +85684,7 @@
 ||pornxp.net/spnbf.js
 ||port7.xhamster.com^
 ||portalfluently.com^
+||posablebrawlie.com^
 ||positivebonnet.org^
 ||possessvampire.com^
 ||possiblepencil.com^
@@ -85490,7 +85758,6 @@
 ||prescription64.com^
 ||preservedsober.com^
 ||presidepickles.com^
-||prestigeclient.net^
 ||presvbvcqvttk.site^
 ||pretoldosseous.cfd^
 ||prettyeasycafe.com^
@@ -85576,6 +85843,7 @@
 ||psauwaun.com^$popup
 ||pscjpstkkqcmo.site^
 ||psdovpvghfphju.com^
+||psdsksqnfqiuwz.com^
 ||psdunrvewnirh.site^
 ||pseavibrsijgx.site^
 ||pseudonowther.cyou^
@@ -85698,6 +85966,7 @@
 ||pwfwyafdfwwiq.site^
 ||pwgwyfnthoqqf.site^
 ||pwhpthqmszhkm.site^
+||pwrlgkwfqkpfl.site^
 ||pwrrtyfexaenv.site^
 ||pwuxnmbfifwtn.site^
 ||pwvlthpqzonnfe.com^
@@ -85808,6 +86077,7 @@
 ||qecgxlafkueau.site^
 ||qehcierotgrrk.site^
 ||qehpvmztugavt.site^
+||qejfdbchnitjv.site^
 ||qeogeasqdfowh.site^
 ||qepeerkeskxhn.site^
 ||qertewrt.com^$popup
@@ -86036,6 +86306,7 @@
 ||quohogssopping.com^
 ||quotedbaybush.qpon^
 ||quotedrigorous.com^
+||qupclkzkfopgd.site^
 ||qupnxsdvarzew.site^
 ||quwimyqyshhtt.site^
 ||quxgijjahdogb.site^
@@ -86072,6 +86343,7 @@
 ||qxjgrlobfkjtv.site^
 ||qxkaignnanlgv.site^
 ||qxlpapxyvthde.site^
+||qxrjffvcgwolg.site^
 ||qxsgambwwkoib.site^
 ||qxummanifgrjp.site^
 ||qxzhhscpytbjd.site^
@@ -86183,6 +86455,7 @@
 ||raverssestian.shop^
 ||ravktufmpgula.site^
 ||rawbeautifully.com^
+||rawhideamputee.com^
 ||raxpeikufhiyp.site^
 ||raymondtoaster.com^
 ||rayonnypigherd.cfd^
@@ -86340,6 +86613,7 @@
 ||reliablecandle.com^
 ||reliablecherry.com^
 ||reliablefaucet.com^
+||reliablehelmet.com^
 ||reliableorange.com^
 ||reliablepapaya.com^
 ||reliableparrot.biz^
@@ -86445,6 +86719,7 @@
 ||rgiwgfsxxdyeb.site^
 ||rgjeqr.europcar.fr^
 ||rglqcmxaeldgx.site^
+||rgmagnylrgoak.site^
 ||rgmvmefmboorn.site^
 ||rgndtzozowltig.com^
 ||rgoydbrjeairi.site^
@@ -86516,6 +86791,7 @@
 ||rjajotovkkkir.site^
 ||rjgfvejdujegg.site^
 ||rjkfbhtughbox.site^
+||rjlisppufalnu.site^
 ||rjs.niuxgame77.com^
 ||rjsouj.clubd.co.jp^
 ||rjuskpbpvyarm.site^
@@ -86524,6 +86800,7 @@
 ||rjxuhhqpuwlvj.site^
 ||rkfxyofrnrmkm.site^
 ||rkguiclqwuhju.site^
+||rkkrhnhfcefzt.site^
 ||rklmkbslgkdji.site^
 ||rkohvhoaubrbr.site^
 ||rkplwnnwdmtec.site^
@@ -86814,6 +87091,7 @@
 ||ryxpsssrmbhzl.site^
 ||rzdvkklscofjy.site^
 ||rzecaebbmdfrz.site^
+||rzg477k2ykex43.cfd^
 ||rzgkohdkjtxhn.site^
 ||rzlszgljghrwq.site^
 ||rznkohtdshknm.site^
@@ -86960,6 +87238,7 @@
 ||sayutracking.co.uk^
 ||sbbbuwaxthmsy.site^
 ||sbfalhfrcwptz.site^
+||sbidfokiwzzzp.site^
 ||sbigiumsjduxd.site^
 ||sbiweepevqmna.site^
 ||sbiwxwegeswrr.site^
@@ -87200,6 +87479,7 @@
 ||sgjobzsseszke.site^
 ||sgllpsstmvgns.site^
 ||sgorfwkflsohh.site^
+||sgscxzijngdbi.site^
 ||sgtbbgdkovkhz.site^
 ||sgtm.fewoferien.de^
 ||sgtm.piuchepuoi.it^
@@ -87255,6 +87535,7 @@
 ||shiwan.dl.gxpan.cn^
 ||shjhmephoytjh.site^
 ||shkxmeeweunguz.com^
+||shmagnabovcgh.site^
 ||shnegttccwnom.site^
 ||shocking-honey.com^
 ||shoddenbagass.cyou^
@@ -87305,6 +87586,7 @@
 ||silentstenacy.qpon^
 ||silkmenrattles.com^
 ||sillerydecrown.com^
+||sillyconfusion.com^
 ||sillyfluoran.click^
 ||siloingaghanee.cfd^
 ||siltierquinoid.cfd^
@@ -87749,6 +88031,7 @@
 ||sourcecodeinfo.com^
 ||souvenirsstrew.com^
 ||sovbqlhzoajtw.site^
+||sovxufnhkagex.site^
 ||sowishcabaho.click^
 ||soxnhocmadklc.site^
 ||sp-mms.weather.com^
@@ -87994,6 +88277,7 @@
 ||static.duoshuo.com^
 ||static.filmamo.com^
 ||static.g.iqiyi.com^
+||static.ilclock.com^
 ||static.infinety.hu^
 ||static.journify.io^
 ||static.kerntix.com^
@@ -88004,6 +88288,7 @@
 ||static.rongkao.com^
 ||static.rtbnext.com^
 ||static.rtbwire.com^
+||static.scptp10.com^
 ||static.topxgun.com^
 ||static.trcklnk.com^
 ||static.ultrads.net^
@@ -88883,10 +89168,12 @@
 ||tnsmagazfzbar.site^
 ||tnuxoapudspye.site^
 ||tnxgvdzwqpizt.site^
+||tnztsarfnkjnh.site^
 ||to8to.com^*_bottom_
 ||toasteemendole.cfd^
 ||tobymengemmary.cfd^
 ||toc.io^$third-party
+||tocawnmphlhlr.site^
 ||toddhclbvxmxd.site^
 ||todditehexarch.com^
 ||tofqldmutnvdda.com^
@@ -89239,6 +89526,7 @@
 ||trk03.knect365.com^
 ||trk2.pinterest.com^
 ||trkoecacrjxhw.site^
+||trljiexoryprn.site^
 ||trmjkayhmxuza.site^
 ||trocheewitsafe.com^
 ||tropeicdorymen.com^
@@ -89635,6 +89923,7 @@
 ||uncorksthings.qpon^
 ||uncrookulnare.cyou^
 ||uncurbsatresy.shop^
+||uncusreblast.click^
 ||undailybriber.cyou^
 ||undconeisduvf.site^
 ||undersurface08.com^
@@ -89645,6 +89934,7 @@
 ||uneatedlibitum.com^
 ||unegcphxspcrx.site^
 ||unfacedrummage.cfd^
+||unfalsegenipa.cyou^
 ||unfitsraughty.qpon^
 ||unflownbeagle.cyou^
 ||unfolded-shift.pro^
@@ -89798,6 +90088,7 @@
 ||uroodallargen.cyou^
 ||urosomeentrec.qpon^
 ||urqpvwovevlni.site^
+||urrbiwtoaexleg.com^
 ||urrfkabrkhxjat.com^
 ||urs.metacritic.com^
 ||ursidaehairif.cyou^
@@ -90037,9 +90328,11 @@
 ||vdkvjefuqvfoh.site^
 ||vdmrsubdqloit.site^
 ||vdo.ai^$third-party
+||vdqzvmozuvkuv.site^
 ||vdslnp.highkey.com^
 ||vdunprmzgffmf.site^
 ||vdvfyhpszecde.site^
+||vdxqicpbvjhrk.site^
 ||vdyieuzjjmzgt.site^
 ||veaifvwjboylc.site^
 ||vebggmkvdofpw.site^
@@ -90073,6 +90366,7 @@
 ||veritabledates.net^
 ||verstespremiss.com^
 ||vesjqclgesawj.site^
+||vesselposition.com^
 ||vesselwaxcomb.qpon^
 ||vestigebrayers.cfd^
 ||vesuvinaqueity.top^
@@ -90305,6 +90599,7 @@
 ||vrfbvuuwtnifs.site^
 ||vrgbaevvadiwn.site^
 ||vrijfljoerppcc.com^
+||vrlyaxsohtiiu.site^
 ||vrnzbidmiesbl.site^
 ||vrpzfrirmympb.site^
 ||vrqrzgsempzpl.site^
@@ -90359,6 +90654,7 @@
 ||vvhbdjqozfkkh.site^
 ||vvhcuoqaxinfp.site^
 ||vvnhhb.mebeles1.lv^
+||vvqzhfqcppxbm.site^
 ||vvtpftuiqrbdha.com^
 ||vvzjhzccndbhva.com^
 ||vw1.gestimnogo.net^
@@ -90480,6 +90776,7 @@
 ||wattmanfloria.cyou^
 ||watusicheeked.cyou^
 ||waufooke.com^$popup
+||waukingapiator.com^
 ||wauqlvilrunuc.site^
 ||wauymtjmufunv.site^
 ||wavedsuspect.click^
@@ -90688,6 +90985,7 @@
 ||widgetv4.subiz.com^
 ||wifeletmondes.rest^
 ||wifjoqpnviwlr.site^
+||wiggismknoweth.com^
 ||wigkxx.jetcost.com^
 ||wihbqmopoxatd.site^
 ||wikichronology.com^
@@ -91171,6 +91469,7 @@
 ||xjdfubwlgothk.site^
 ||xjihzwnozmgyu.site^
 ||xjixhyvesogtx.site^
+||xjkplcxuvdurcd.com^
 ||xjkshhgxzttll.site^
 ||xjnmjwssymtwp.site^
 ||xjnpuvnvrrwtg.site^
@@ -91330,6 +91629,7 @@
 ||xpvvtuccygqgv.site^
 ||xpzhpyiokyhdw.site^
 ||xqfunbytbjfgu.site^
+||xqixfsinpjjpt.site^
 ||xqkllzschtltc.site^
 ||xqslse.annadiva.nl^
 ||xqtrdkyjkgnmm.site^
@@ -91423,6 +91723,7 @@
 ||xwvsmeuegpbfne.com^
 ||xwxkorepqjcnt.site^
 ||xwyctvdsjtezh.site^
+||xwylmqcgkbfey.site^
 ||xxezsifdsivsa.site^
 ||xxfjhbiuwyphdi.com^
 ||xxhtuyqbjcqrq.site^
@@ -91469,6 +91770,7 @@
 ||xzlzfiseeuxfw.site^
 ||xzmnwxbozpywv.site^
 ||xzoxfwmmnnnjfv.com^
+||xzsxlscaflxpd.site^
 ||xzwcng.vans.com.au^
 ||xzxnzrvgajoab.site^
 ||xzzcqmzxuxhue.site^
@@ -91539,6 +91841,7 @@
 ||yeatzjxlgjxsp.site^
 ||yectwxcyecvqb.site^
 ||yeddxzhfcorty.site^
+||yeernjlawdnzd.site^
 ||yefhhuanqlbky.site^
 ||yeikszqbyeoej.site^
 ||yellowscissors.com^
@@ -91548,6 +91851,7 @@
 ||yesbsmubcjmzw.site^
 ||yespbkpharqoo.site^
 ||yesporn*.*/herebyad
+||yessqnquavtzt.site^
 ||yethumiliation.com^
 ||yeujiaqyeafyj.site^
 ||yewtcfzhoupat.site^
@@ -91558,6 +91862,7 @@
 ||yffuolhpfdjya.site^
 ||yfiucflgsgbry.site^
 ||yfmspbyxuljgs.site^
+||yfmuvqztbgbdf.site^
 ||yfqenilayjovs.site^
 ||yfrxjeickksim.site^
 ||yfsisdewaeush.site^
@@ -92065,6 +92370,7 @@
 ||znuzsttrjyeir.site^
 ||znwtactvshtov.site^
 ||znyvtzqfpwqce.site^
+||znzvqmmuvjufm.site^
 ||zoaavvumyukwq.site^
 ||zoaxnpworejgn.site^
 ||zodescdmuxxqq.site^
@@ -92194,6 +92500,7 @@
 ||zxgdbhbsiqdib.site^
 ||zxggtzxmgijtea.com^
 ||zxjshtdjvtfhb.site^
+||zxobhtdmtlvem.site^
 ||zxqvocyhiggng.site^
 ||zxrddcngmsdqu.site^
 ||zxszquilqhwci.site^
@@ -92207,6 +92514,7 @@
 ||zygrbnyipwvbe.site^
 ||zyguhojdymzqx.site^
 ||zyhzzhxnlnfdk.site^
+||zyjfaihfffmdi.site^
 ||zyjfjziavcdpnk.com^
 ||zymo.mps.weibo.com^
 ||zypsnobkgkthp.site^
@@ -92373,6 +92681,7 @@
 ||58file.com/down/xyk.
 ||5dm.tv/html/5dmm.jpg
 ||5dmail.net/image/ad_
+||5j51to71mclcp3.rest^
 ||5nj.com/js/cnzz22.js
 ||5nj.com/js/cnzz33.js
 ||5olcvqmqp71qqy.rest^
@@ -92406,6 +92715,7 @@
 ||86uk.com/uploads/*0x
 ||888promos.com^$popup
 ||8kbulkq2mbhzu8.rest^
+||8n4hvpxxul75py.rest^
 ||8qi3.fowebsiqa.shop^
 ||8uy9oc8g6gwm9l.rest^
 ||900bets10.com^$popup
@@ -92824,6 +93134,7 @@
 ||ads.optusnet.com.au^
 ||ads.passiontimes.hk^
 ||ads.phunusuckhoe.vn^
+||ads.pinktriangle.ca^
 ||ads.savannahnow.com^
 ||ads.superawesome.tv^
 ||ads.tripod.lycos.de^
@@ -93204,6 +93515,7 @@
 ||ancestortabloid.com^
 ||ancestry.com/core.js
 ||ancewtvpcexep.space^
+||anckzkuxdrvex.space^
 ||andbyfrvlhima.space^
 ||androidgo.duapp.com^
 ||andvarimoutler.qpon^
@@ -93298,6 +93610,7 @@
 ||apilog-web.acfun.cn^
 ||apilog.app.acfun.cn^
 ||apishow.babybus.com^
+||apk.amanatgold.work^
 ||apkomwofwbbjt.space^
 ||apkyeimuizlax.space^
 ||aplpmvfnyoxji.space^
@@ -94112,6 +94425,7 @@
 ||brmuvon.eccocar.com^
 ||bronzecedarleaf.com^
 ||broughtcontract.com^
+||brownerrabfak.click^
 ||browser.vivo.com.cn^
 ||browstempearl.click^
 ||brqkpytifluwo.space^
@@ -94354,6 +94668,7 @@
 ||cdn.clkmc.com/cmc.js
 ||cdn.fedsy.xyz/app.js
 ||cdn.itoim.mn/banner/
+||cdn.net-hub-360.com^
 ||cdn.netcatx.com/bid^
 ||cdn.optmd.com^$popup
 ||cdn.pinktriangle.ca^
@@ -94384,6 +94699,7 @@
 ||cenjobs.acspubs.org^
 ||centralindriver.net^
 ||centumsmobbism.qpon^
+||centurekilldee.cyou^
 ||ceowyn.eseltree.com^
 ||cerebraseptile.qpon^
 ||cerillaletches.cyou^
@@ -95014,6 +95330,7 @@
 ||dadpmozvgnvpn.space^
 ||dadqcuxqdnecx.space^
 ||daezmvsczkyjc.space^
+||daffodilspruce.mobi^
 ||dafgdmabrnjnk.store^
 ||dahe.cn/indiboy/ads/
 ||dahoonssublate.cyou^
@@ -95218,10 +95535,12 @@
 ||dhxmhdftrsqkv.space^
 ||diabiuzelhodf.space^
 ||diagnosisscript.com^
+||diahuhprumffh.space^
 ||dialbrandcrying.com^
 ||dialer.leads360.com^
 ||dialer.velocify.com^
 ||dianomioffers.co.uk^
+||diaulicpinguin.cyou^
 ||diboji.class101.net^
 ||diddledblewits.qpon^
 ||dieka888.com/app_ad/
@@ -95412,6 +95731,7 @@
 ||dpmnzkkkpgxzv.space^
 ||dpmoemsgcxqkz.space^
 ||dpnfbrdgvurtl.space^
+||dpptvbpaernzj.space^
 ||dpuxtqqajzwam.store^
 ||dpvztnqfkmlbs.store^
 ||dqfzbnhbqeqox.space^
@@ -95543,6 +95863,7 @@
 ||dztatn.soulberry.jp^
 ||dzthdolznengm.space^
 ||dztvugxbghvdo.space^
+||dzvoiobwsclgy.space^
 ||dzyybvrysqoot.space^
 ||e.armandgonczol.com^
 ||e.excelsior-prt.com^
@@ -95606,6 +95927,7 @@
 ||ecibozbmucror.space^
 ||ecjrzisfqedcu.space^
 ||eclunhuzuyoia.store^
+||ecmckeueinovd.space^
 ||ecrilwzjkwqul.space^
 ||ecstaticgahtusk.com^
 ||ecvihexbkacpa.space^
@@ -95688,6 +96010,7 @@
 ||eibnfyvhpoack.space^
 ||eidolicskinful.cyou^
 ||eiesarcxzhfhe.space^
+||eighthsjalapic.cyou^
 ||eihcaairynifs.space^
 ||eijivbeakvnpi.store^
 ||eil786npto9u5bq.icu^
@@ -96250,6 +96573,7 @@
 ||filasseplewgh.click^
 ||filemoon-*/js/baf.js
 ||filemoon.*/js/baf.js
+||files.trade4rex.com^
 ||fileshareengine.com^
 ||filext.com/pageview^
 ||filmweb.pl/adbchk?v=
@@ -96649,6 +96973,7 @@
 ||gareheimuvyyi.space^
 ||garlandcelaeno.shop^
 ||garotedsemilog.cyou^
+||garredtumbeki.click^
 ||garroteoutlying.com^
 ||garvum.julesb.co.uk^
 ||gas.data.pplive.com^
@@ -96671,6 +96996,7 @@
 ||gays-cruising.com/nb
 ||gb-asymbo.m-shop.me^
 ||gb1aff.com^$document
+||gbgcxytrsatza.space^
 ||gbguqrbokfdlz.space^
 ||gbgxunkbiouty.space^
 ||gbhbfosvxplgs.space^
@@ -97000,6 +97326,7 @@
 ||greenxf.com/js/2019/
 ||gregalemedials.qpon^
 ||grenzthyydlrp.space^
+||grezillbqeujh.space^
 ||grfz.de^$third-party
 ||grgalylnihcym.space^
 ||gridsumdissector.cn^
@@ -97487,7 +97814,9 @@
 ||hystericalcloth.com^
 ||hyybmikuqcptd.space^
 ||hyybul.kaskus.co.id^
+||hyzuxjpmgqhca.space^
 ||hz5pbhctkjgnvhm.cfd^
+||hzcexkvwglffa.space^
 ||hzizzrpprdllb.space^
 ||hzjtbzoxkzffd.space^
 ||hzmogejppupou.space^
@@ -98127,6 +98456,7 @@
 ||jcqqtilsyufmz.space^
 ||jcsrmgtdfygaz.space^
 ||jcupcwxwzgkep.space^
+||jcvnoeoiicyon.space^
 ||jcvwteydzkhlr.space^
 ||jcwylmuatiaqv.store^
 ||jcycsbnveydxx.space^
@@ -98145,6 +98475,7 @@
 ||jdvhjqphbpjjd.space^
 ||jdxdotoyuskmv.space^
 ||jdxnelgnhtfyq.space^
+||jdytukkbwpckv.space^
 ||jdzpzbrxhzkqn.space^
 ||je4ft3gn8vxudum.icu^
 ||jeaozvppnvtni.space^
@@ -98256,6 +98587,7 @@
 ||jlpghlczoauec.space^
 ||jlqkn85v5pzet7g.cfd^
 ||jlysgnjfevphn.space^
+||jlzmaasvqyapp.space^
 ||jmbxsgugxfied.space^
 ||jmgxdibqrwqvd.space^
 ||jmhrmhgjkdgvd.store^
@@ -98279,6 +98611,7 @@
 ||jobsfe.funshion.com^
 ||joggo.run/api/events
 ||jogryvgycqjph.store^
+||johannkoskaramu.cfd^
 ||johrrcjmkzsgz.space^
 ||join.entrylevel.net^
 ||join.motion-app.com^
@@ -98318,6 +98651,7 @@
 ||jprzxoufuehde.space^
 ||jpsvtcxtnnbve.space^
 ||jptptukicludh.space^
+||jpvfjokggmrhv.space^
 ||jpwzbglshulfq.space^
 ||jqacpuetzhjta.space^
 ||jqdhcjqfxmyjn.space^
@@ -98331,6 +98665,7 @@
 ||jqyjonjxonnzp.space^
 ||jradumbwgmggr.space^
 ||jraqvedgjkznw.space^
+||jrcrdxpgaoqqq.space^
 ||jrgfyscoaiwpf.space^
 ||jrhameobeihmv.space^
 ||jrkihvllezsla.space^
@@ -98374,6 +98709,7 @@
 ||jtijneiumjttd.space^
 ||jtiyjiasjcapf.space^
 ||jtkkccxrsnskg.space^
+||jtpszlwuregzr.space^
 ||jtulbyitfdjrj.space^
 ||jtvrsikjhlnat.space^
 ||jtwrnuerxoycv.space^
@@ -98421,6 +98757,7 @@
 ||jvzajwjobwotl.space^
 ||jwegptdhydbhd.space^
 ||jwfaregtarvql.space^
+||jwgcxv44ne5mcmw.cfd^
 ||jwhfxnravgzft.space^
 ||jwlvlo.icaniwill.dk^
 ||jwnbaokoenlru.space^
@@ -98678,6 +99015,7 @@
 ||knaxyukqiiqiv.space^
 ||kncmcedprghia.space^
 ||kneomqqrktfwr.space^
+||knguhcokhxpum.space^
 ||kniwldbmmpzno.space^
 ||knjasgnwitdwf.space^
 ||knorzj.wearfigs.com^
@@ -98724,6 +99062,7 @@
 ||kqepbiifedpok.space^
 ||kqhckf.outfits24.de^
 ||kqrdcenvvpghy.space^
+||kqujdxxvtqslb.space^
 ||kqwvgzulratqt.space^
 ||kqzfufmmrzdox.space^
 ||kqzopzbcmjduw.space^
@@ -98735,6 +99074,7 @@
 ||krmsqcfoluzxj.space^
 ||krqeabshyxnbp.space^
 ||krxyqnbwtcakk.space^
+||krypton-client.live^
 ||kryvidmqdmlnm.space^
 ||ksceuuupvjpes.space^
 ||kselthloahgxh.space^
@@ -98900,6 +99240,7 @@
 ||lblscpmfxuzqq.space^
 ||lbnrrh.autouncle.dk^
 ||lbopkgkoukfoy.space^
+||lbrqpgwtxwwbu.space^
 ||lbvgvxlldtoyq.space^
 ||lbwjhzikhdoci.space^
 ||lbx777.*/css/lbxgg02
@@ -99258,6 +99599,7 @@
 ||login.supernova.inc^
 ||login.trackifyy.com^
 ||login.upremium.asia^
+||login.voisetech.com^
 ||login.winkleads.com^
 ||logingenerosity.com^
 ||loglikeprudely.cyou^
@@ -100142,6 +100484,7 @@
 ||mqwdgnbntkgen.space^
 ||mqwqas.marketbio.pl^
 ||mqwufhirljbcb.space^
+||mqwyvjaqkuufu.space^
 ||mqxbtsawpuulc.store^
 ||mqxjixoljkpih.space^
 ||mqzoid.vintorte.com^
@@ -100274,6 +100617,7 @@
 ||myrqqcpjiaabh.space^
 ||mysingleromance.com^
 ||mysociety.org/track/
+||mystcore-client.com^
 ||mytsyoisjverr.space^
 ||myvehicle.eaton.com^
 ||myxzlowmrjldr.space^
@@ -100283,6 +100627,7 @@
 ||mzgrtbphklhiu.space^
 ||mzidndvsmszfx.space^
 ||mzjemtcbuuken.space^
+||mzjzbkhoydizq.space^
 ||mzobzzwvgawbn.space^
 ||mztqcqhdbujiw.space^
 ||n122ypfxtrhre27.cfd^
@@ -100321,6 +100666,7 @@
 ||navxhefspincz.space^
 ||nawljtngvxrgc.space^
 ||naxkxfttjeouq.space^
+||nayaiuzgxgirt.space^
 ||naznfshwgtkyk.space^
 ||nbbpkflruqfsn.space^
 ||nbc-jite.nbcuni.com^
@@ -100587,6 +100933,7 @@
 ||nqthdvvtqqkqb.space^
 ||nqvjicowwihub.space^
 ||nqwmppsbexkjv.space^
+||nqynsbhjfjcbj.space^
 ||nr.static.mmcdn.com^
 ||nrgdsbuviocit.store^
 ||nrhygdnepjsok.space^
@@ -100712,6 +101059,7 @@
 ||oasahmsuflqwh.space^
 ||oasrcyzltbdzx.space^
 ||oavyctdvbrlpz.space^
+||oawlxdgjusakn.space^
 ||obafigsydginf.space^
 ||obbpynvgqolcf.space^
 ||obeupjqqrjhvg.store^
@@ -101638,6 +101986,7 @@
 ||profitableessay.pro^
 ||programattik.com^$3p
 ||progressive.com/Log/
+||project1service.com^
 ||projectsbayonet.com^
 ||projectsunblock.com^
 ||promisecresyls.qpon^
@@ -101707,6 +102056,7 @@
 ||puds.test.uae.uc.cn^
 ||puffinsgushing.cyou^
 ||puflrkpitokpp.space^
+||pugreedrachma.click^
 ||puinnjsexnlbo.space^
 ||pukwcxrezjpww.space^
 ||pulahanconuses.cyou^
@@ -101750,6 +102100,7 @@
 ||pvstat.baomihua.com^
 ||pvstat.html5.qq.com^
 ||pvszyovqkuwyn.space^
+||pvtlotctorgzh.space^
 ||pvtshsxmbnuei.space^
 ||pvuznrtadztxu.space^
 ||pvx.autohome.com.cn^
@@ -101796,6 +102147,7 @@
 ||pzgignprvvgvn.space^
 ||pzqrhgqndswqn.store^
 ||pzsvltbfzoqwt.space^
+||pzxgxgpmeeitk.space^
 ||pzyzpohudsgnl.space^
 ||pzzkyiyiwhfkm.space^
 ||q1ls1ho9x7wsxlu.icu^
@@ -102202,6 +102554,7 @@
 ||refzcaenroiyh.space^
 ||reg.theaisummit.com^
 ||regardingsnappy.com^
+||regearveteran.click^
 ||reghgnyodfqoi.store^
 ||register.markit.com^
 ||register.purina.com^
@@ -102536,6 +102889,7 @@
 ||rxggkxdozyugf.space^
 ||rxhifyyzvrwzj.space^
 ||rxqqxtyrshpkq.store^
+||rxraoqyvkvqnq.space^
 ||rxtolo.domiporta.pl^
 ||rxvyaqqvdnblc.space^
 ||rxyicljgqjtyk.space^
@@ -102879,6 +103233,7 @@
 ||shcnohorrazqn.store^
 ||shebudriftaiter.net^
 ||sheererretsina.qpon^
+||shemale.duckdns.org^
 ||shenghuo.xiaomi.com^
 ||shield.sitelock.com^
 ||shikkentutulus.qpon^
@@ -103351,6 +103706,7 @@
 ||sonimei.cn/qipai.jpg
 ||sonovoxcubicle.cyou^
 ||sooehqjjbkcmdmy.com^
+||sopasparsxxja.space^
 ||sopwmgdtpscnd.space^
 ||sopxmwtvlervl.space^
 ||soqltkribrojx.space^
@@ -103588,6 +103944,7 @@
 ||static.adsailor.com^
 ||static.ammoland.com^
 ||static.appbroda.com^
+||static.appmonsta.ai^
 ||static.bappaads.com^
 ||static.been-bid.com^
 ||static.bidmyads.com^
@@ -103607,6 +103964,7 @@
 ||static.i-bidder.com^
 ||static.ichehome.com^
 ||static.imprexis.biz^
+||static.keekooads.in^
 ||static.kraftads.com^
 ||static.made-bid.com^
 ||static.masoffer.net^
@@ -103900,6 +104258,7 @@
 ||sxwifqvoodcxn.space^
 ||sxyprn.*/js/fad.json
 ||sxzrwvidonkqe.space^
+||syadxgyixxqhh.space^
 ||syagypntcerhx.space^
 ||sycnzz.17tanwan.com^
 ||syconusinsider.qpon^
@@ -104359,6 +104718,7 @@
 ||tq.bookmarkstar.pro^
 ||tq.chain7373.online^
 ||tq.flow-mark.online^
+||tq.icdsoap-2.online^
 ||tq.icdsoap-3.online^
 ||tq.icdsoap-4.online^
 ||tq.pink-quantum.pro^
@@ -104579,6 +104939,7 @@
 ||trck02.magaseek.com^
 ||trcka8net.qieto.net^
 ||trckqq.com^$document
+||trcqudxznmtfv.space^
 ||trcxkedlbxcwu.space^
 ||trdezwtminfdy.space^
 ||trecker.aklamio.com^
@@ -104706,6 +105067,7 @@
 ||twacdvsuuuasm.space^
 ||twaggerfooless.qpon^
 ||twbschithgosa.space^
+||twcacmtjwekcu.space^
 ||tweakerchopine.qpon^
 ||twieriofyxkqe.space^
 ||twincdn.com/special/
@@ -104735,6 +105097,7 @@
 ||txt.shopbanquet.com^
 ||tybnpgthkcmra.space^
 ||tybrncpqvyncu.space^
+||tybyozbtkmcth.space^
 ||tycgycgajedyjxs.com^
 ||tyevrvoavbbbq.space^
 ||tygztgfgrcjnz.space^
@@ -104871,6 +105234,7 @@
 ||uhprgededncmt.space^
 ||uhslbfnnqqqqh.space^
 ||uhuscgdeybspg.space^
+||uibqufonldmgd.space^
 ||uifjajryjsobf.space^
 ||uifncgofildko.space^
 ||uighnhsbatmdf.store^
@@ -105256,6 +105620,7 @@
 ||vch.voyage-prive.ch^
 ||vcnecasmrzrne.space^
 ||vcniebkpfovmm.space^
+||vcnkvaiszqtlp.space^
 ||vcvbogndkwheb.space^
 ||vcwqniiujwzuj.space^
 ||vcyxvyoxtnvxd.space^
@@ -105501,6 +105866,7 @@
 ||vubwtcmocompd.space^
 ||vudbctybnxdon.space^
 ||vuevgiavjbplr.space^
+||vufexkwyffyvs.space^
 ||vugevonkywhih.space^
 ||vuhcoxkaeacrc.space^
 ||vuiizknwfmbbd.space^
@@ -105602,6 +105968,7 @@
 ||wasgvfoivfaop.store^
 ||washingmigraine.com^
 ||watapehsmeeked.shop^
+||watchful-beyond.com^
 ||waterlogged-boy.com^
 ||waterloggedkind.com^
 ||wateryeffective.pro^
@@ -105760,6 +106127,7 @@
 ||whewhikrokartou.net^
 ||whglicfodltns.space^
 ||whilinghorreum.qpon^
+||whilkutbulbuls.cyou^
 ||whimsicalcanyon.com^
 ||whimsicalzenith.com^
 ||whirlwindobject.pro^
@@ -106300,6 +106668,7 @@
 ||xml.xmladsystem.com^
 ||xml1.adsimilate.com^
 ||xmrbkmnemiaub.space^
+||xmuczhmlqwiye.space^
 ||xmykmugeqibvy.space^
 ||xmzvrkniutbxy.space^
 ||xn--521-x72fh66s.cn^
@@ -106310,6 +106679,7 @@
 ||xnnrvursrpyid.space^
 ||xnsdayearqlpo.space^
 ||xnuewypvwoziz.store^
+||xnvcayscdhcui.space^
 ||xnvohzvudizgf.space^
 ||xnvxwgiytrszi.space^
 ||xnxxvideos.rest/rek/
@@ -106353,6 +106723,7 @@
 ||xrdiqxtgwothp.space^
 ||xrjwjczugxstg.space^
 ||xrujupffivxxb.space^
+||xrxrriscynlho.space^
 ||xryeuttxiwmnr.space^
 ||xrznrtxbswpuk.space^
 ||xrzuiuxddqyvl.space^
@@ -106506,6 +106877,7 @@
 ||ybtyvbzvxpvex.store^
 ||ybxajjlbsoiwx.space^
 ||ybxtipcjeulis.space^
+||ybzvfyolfwkue.space^
 ||ycafuymxouvbq.store^
 ||ycbagorxalxuy.space^
 ||ycbnjcncdtkwq.space^
@@ -107273,6 +107645,7 @@
 ||4link.it^$third-party
 ||4tube.com/assets/adf-
 ||4tube.com/assets/adn-
+||4ybrkcwpcn365361.cfd^
 ||5.content-loader.com^
 ||51.178.195.171^$popup
 ||51.195.115.102^$popup
@@ -107525,6 +107898,7 @@
 ||ablink.test.vida.com^
 ||abloynkkdrexl.online^
 ||abmr.net^$third-party
+||abncrudyupriser.cyou^
 ||aboardpoodlechat.com^
 ||abqfssfryhraw.online^
 ||abrbwsgstiurj.online^
@@ -108318,6 +108692,7 @@
 ||asp.taishokunext.com^
 ||asqnzzrntfprl.online^
 ||asqutpzfxnuyw.online^
+||asrcpzpgfdsau.online^
 ||asscfpprqsurr.online^
 ||assemblyexchange.com^
 ||assemblymag.com/4f8s/
@@ -108383,6 +108758,7 @@
 ||automation.pemco.com^
 ||autopiano.cn/data/jd_
 ||auvcrhzgsjdem.online^
+||auvyecfsmrpnv.online^
 ||avariciousnobody.pro^
 ||avexguntybtxd.online^
 ||avfbqhwuowien.online^
@@ -108404,6 +108780,7 @@
 ||awmradivlamtw.online^
 ||awowwo.forever21.com^
 ||awozdcvzjgbnh.online^
+||awqkmsqxifgbw.online^
 ||awrfds3.pornpapa.com^
 ||awrgykbzmzmjz.online^
 ||awuapj.landwatch.com^
@@ -108605,6 +108982,7 @@
 ||bgpng.me^$third-party
 ||bgqantksojipe.online^
 ||bgrymunrmkwjb.online^
+||bguigzphsccee.online^
 ||bgxdlffrwixvl.online^
 ||bgzsoybjjwmrw.online^
 ||bhbhipyntjvnt.online^
@@ -108830,6 +109208,7 @@
 ||breesslidedliney.cfd^
 ||brespark.eccocar.com^
 ||brgoazen.eccocar.com^
+||brhbebjvkgqbi.online^
 ||brightcloudridge.com^
 ||brightforesthill.com^
 ||briizhibgpbkb.online^
@@ -108915,6 +109294,7 @@
 ||bwliycjojqize.online^
 ||bwmxdg.kimono-365.jp^
 ||bwporpxafcyms.online^
+||bwtgaezvlmhpf.online^
 ||bwujxl.yoga-lava.com^
 ||bwusgcsnoaxou.online^
 ||bwxpystpdnbla.online^
@@ -109806,6 +110186,7 @@
 ||dhpfdaufroers.online^
 ||dhqqtrblvxyex.online^
 ||dhruqpiaftxwk.online^
+||dhrxpituxtsiu.online^
 ||dhyrdvvxrxjtn.online^
 ||dhysllhtvdbfa.online^
 ||di.spreadmorelove.ch^
@@ -109945,6 +110326,7 @@
 ||domzpbsymwbtf.online^
 ||dongfangtai.com/2018/
 ||donkparty.com/left.js
+||donutsmp-clients.xyz^
 ||doodptrbqxpct.online^
 ||dooredinfecthart.cfd^
 ||dorkexspffjmk.online^
@@ -110511,6 +110893,7 @@
 ||exwvpm.misumi-ec.com^
 ||exxtended-access.com^
 ||exzcuifegblgk.online^
+||eydlssdctuyks.online^
 ||eyelidgoggleundo.com^
 ||eyengwfafaque.online^
 ||eyeshadowkeynote.com^
@@ -110701,6 +111084,7 @@
 ||fkfwyixbukmua.online^
 ||fkmdky.lifehacker.ru^
 ||fkohxtufsvffz.online^
+||fkpyzrwoeveqe.online^
 ||fkqfsenwhfhge.online^
 ||fkvgierwleawo.online^
 ||flags.es^$third-party
@@ -110846,6 +111230,7 @@
 ||fsrqhkcwfsrlc.online^
 ||fstsrv9.com^$document
 ||ftaysn.meinekette.de^
+||ftbkqfjkfgiki.online^
 ||ftckvcencoooi.online^
 ||ftejkqxjtkgct.online^
 ||ftfatwmojqntc.online^
@@ -110937,6 +111322,7 @@
 ||g37c2m9erpb8lxwm.cfd^
 ||g3b34nml9lbqnhm.rest^
 ||g4e4yybrgcvruzlp.cfd^
+||g9hk88q5944hfcko.cfd^
 ||gadgetsnow.com/ignwe/
 ||gafsjogoxeepk.online^
 ||gaggigjzganfc.online^
@@ -111075,6 +111461,7 @@
 ||gifpxobkcwkpk.online^
 ||gigya.com^*/cimp.gif?
 ||gihggbkedddgd.online^
+||giipbmlxujfsj.online^
 ||gimzowtfnueqr.online^
 ||giraffe.viatorci.com^
 ||girlgamingempire.org^
@@ -111450,6 +111837,7 @@
 ||hdmxutcrtereb.online^
 ||hdnthowwkeibx.online^
 ||hdopxenavimwu.online^
+||hdpuerbjgvzqy.online^
 ||hdsawcpslveje.online^
 ||hdvietnam.com/banner^
 ||hdztargtptjik.online^
@@ -111906,6 +112294,7 @@
 ||ikgvweawtkcqx.online^
 ||ikiehmjbldppc.online^
 ||ikkdm.com/mg/show2.js
+||ikoblhvqgimsk.online^
 ||ikrluvzleiqze.online^
 ||ikuftjxylifwl.online^
 ||ikumbbfcrfxhk.online^
@@ -112365,6 +112754,7 @@
 ||jhzwle.ryuryumall.jp^
 ||jibcjrikkqjmc.online^
 ||jibxceatwdcbr.online^
+||jicabpbtzqezh.online^
 ||jidlvevpwezmu.online^
 ||jiegfigvhwish.online^
 ||jifhntjtfvhvh.online^
@@ -112439,6 +112829,7 @@
 ||joda.ilgazzettino.it^
 ||joda.ilmessaggero.it^
 ||joeggpztztkhw.online^
+||johdmaiovefmu.online^
 ||johuvhjrtqqwb.online^
 ||join.getstarsapp.com^
 ||join.ifsecglobal.com^
@@ -112588,6 +112979,7 @@
 ||jxoaza.yourmystar.jp^
 ||jxsfzssdivqbx.online^
 ||jy135.com/js/pubuliu.
+||jyelgcdmjwrzj.online^
 ||jygyrxjwiccts.online^
 ||jyjauzdktmosl.online^
 ||jyprvthqonbxi.online^
@@ -112827,6 +113219,7 @@
 ||kriptoparahaber.care^
 ||krjxhubmrumxk.online^
 ||krjxhvyyzp.com^$popup
+||krmd.cparityopex.com^
 ||krpqxkttewzdu.online^
 ||krpzrjejyniif.online^
 ||krwxlycedbrrf.online^
@@ -113051,6 +113444,7 @@
 ||lhjvhnwlttylp.online^
 ||lhomwfgowxomh.online^
 ||lhskppletqwja.online^
+||lhumgrmirjcrg.online^
 ||lhuvxiezozkjg.online^
 ||lhwzlbqjxcvaj.online^
 ||lhxsrndtegeuo.online^
@@ -113218,6 +113612,7 @@
 ||lnecjgfxtmyul.online^
 ||lngbqjutikehs.online^
 ||lniuaurnyvixo.online^
+||lnjexxhmgpuvs.online^
 ||lnpgwvwlouwrd.online^
 ||lnrkewnbpnqpk.online^
 ||lnxjhesfdmuyq.online^
@@ -113259,6 +113654,7 @@
 ||logevt.pubfinity.com^
 ||logger.rm.uol.com.br^
 ||logging.pw.adn.cloud^
+||login.adconclave.com^
 ||login.adscholars.com^
 ||login.adsimilate.com^
 ||login.adtapmedia.com^
@@ -113269,6 +113665,7 @@
 ||login.e-ticket.co.jp^
 ||login.greedygame.com^
 ||login.hueadsortb.com^
+||login.junni-team.com^
 ||login.konnectads.com^
 ||login.marsnative.com^
 ||login.mobcomedia.com^
@@ -113330,6 +113727,7 @@
 ||lscklzuaqpunh.online^
 ||lscudygcxiqnn.online^
 ||lsmvynokmpnio.online^
+||lsoowwfgstevf.online^
 ||lsqiggjoiqgzj.online^
 ||lssocybaoqyeu.online^
 ||lsutoevsdmtyu.online^
@@ -113374,6 +113772,7 @@
 ||lwhhscaioywoy.online^
 ||lwjfsaqodxakn.online^
 ||lwlwlw.com/js/FVgg.js
+||lwoxhsmcfknev.online^
 ||lwrdkbniynlhr.online^
 ||lwuntajpwadku.online^
 ||lwuqoiaontbru.online^
@@ -113954,6 +114353,7 @@
 ||mmobsz.edenviaggi.it^
 ||mmovjlcfxddfd.online^
 ||mmp001.scalemonk.com^
+||mmr1i2brovy5toe6.cfd^
 ||mmsocdgdbsowd.online^
 ||mmswagedarxou.online^
 ||mmtgythuozksx.online^
@@ -114078,6 +114478,7 @@
 ||mthcplolzrszh.online^
 ||mtm.bondagevalley.cc^
 ||mtrogqnlvrnzr.online^
+||mttgouixacvca.online^
 ||mtwsraeaglikg.online^
 ||mublxuwrqlozo.online^
 ||mud4.destinia.com.eg^
@@ -114111,6 +114512,7 @@
 ||mwbfchluxoovy.online^
 ||mwfohkbyparzk.online^
 ||mwiocaumywnwx.online^
+||mwjfofhgckgrg.online^
 ||mwllnmobmruyj.online^
 ||mwnawoazqkejo.online^
 ||mwplppzrcxiqk.online^
@@ -114280,6 +114682,7 @@
 ||nfvpgpsgyeprb.online^
 ||ngbn.net^$third-party
 ||ngcbjq.frecuento.com^
+||ngcouluirbgdk.online^
 ||ngexcelelernodyd.org^
 ||ngfgohinubvbw.online^
 ||ngicwqnazmecv.online^
@@ -114321,6 +114724,7 @@
 ||niugupan.com/js/tj.js
 ||niwlljybsdhjp.online^
 ||nixagnyzswhct.online^
+||niyecladnocec.online^
 ||njbvylypblfhb.online^
 ||njcdqeagtnmri.online^
 ||njenrdgpthqep.online^
@@ -114624,6 +115028,7 @@
 ||oextplipifchm.online^
 ||oextxwrxf6yrxy1p.cfd^
 ||ofaskphdspgqe.online^
+||ofdduvfxqlinh.online^
 ||ofeiaibnwirml.online^
 ||offaces-butional.com^
 ||offenderprolific.com^
@@ -114877,6 +115282,7 @@
 ||ouiwfrtqcwjeu.online^
 ||ounbiwssqohds.online^
 ||our94lrvcm3npex.rest^
+||ourcozycubbyhole.com^
 ||ournet-analytics.com^
 ||ousmucfrfbqfo.online^
 ||out.slutroulette.com^
@@ -115538,6 +115944,7 @@
 ||qbykhakiwyhfj.online^
 ||qbzdmkvtfjnkh.online^
 ||qc-static.coccoc.com^
+||qcgxppluqiktm.online^
 ||qcloud.com/report.go?
 ||qcmoubaihyvbj.online^
 ||qcnljeukwbfdu.online^
@@ -115560,6 +115967,7 @@
 ||qdpyytqowlroy.online^
 ||qdurzzrmxptvr.online^
 ||qdvoltiagcxke.online^
+||qdxpwebkgdnkf.online^
 ||qebyweotemowl.online^
 ||qecsasdafhtqr.online^
 ||qejhysxugaotd.online^
@@ -115608,6 +116016,7 @@
 ||qjcjjbrocheou.online^
 ||qjgnazfpjjflv.online^
 ||qjgqpcwkhuwjf.online^
+||qjuketfyiveym.online^
 ||qjurou.laredoute.com^
 ||qjuyaxbrnhxgm.online^
 ||qkcpsxtrgslxy.online^
@@ -115644,6 +116053,7 @@
 ||qnscvrwvccjme.online^
 ||qnuqorqohlcxy.online^
 ||qnwkbv.bestsecret.nl^
+||qnxikmnnaevdv.online^
 ||qnzczf.idc-otsuka.jp^
 ||qobpndboehbrn.online^
 ||qocmpfmniopzq.online^
@@ -115754,6 +116164,7 @@
 ||qyaozxmpwocqb.online^
 ||qybratedbxyac.online^
 ||qygpcxfqqvfhr.online^
+||qyhyypnoyzqkr.online^
 ||qypgnzjkoawpe.online^
 ||qypgqsfebajzc.online^
 ||qypqafuymygkj.online^
@@ -116005,6 +116416,7 @@
 ||rlw2vt5xtumxzcj3.cfd^
 ||rmddhrvvnhemw.online^
 ||rmddsanqhfkvm.online^
+||rmdjgfpzqzawi.online^
 ||rmfarcgzhwylf.online^
 ||rmfkpysvzygpa.online^
 ||rmnbdofmorzzg.online^
@@ -116228,11 +116640,13 @@
 ||safe-iplay.com/logger
 ||safepass.citizen.com^
 ||safusltfdpxfs.online^
+||saiabdasbklar.online^
 ||sail-personalize.com^
 ||saiphgnusfeuage.cyou^
 ||salamander.gimbal.st^
 ||sales.virtualpbx.com^
 ||salicgirdearlier.cfd^
+||salicylyenisei.click^
 ||saluvvpkzbmed.online^
 ||samc.zuerilaufcup.ch^
 ||sammledenkonsens.com^
@@ -116861,6 +117275,7 @@
 ||snailammoniabees.com^
 ||snap.snapmobile.asia^
 ||sncialzceojld.online^
+||snik.alanyagrill.xyz^
 ||snilmbgcsukmq.online^
 ||snlaavecjmpja.online^
 ||snoozeraisleova.qpon^
@@ -116936,6 +117351,7 @@
 ||southmoney.com^*/Inc/
 ||souuubzvprxyj.online^
 ||souvlatraffic.com^$3p
+||soxquxkxxdmfb.online^
 ||sp.citizen-times.com^
 ||sp.clarionledger.com^
 ||sp.ithacajournal.com^
@@ -117107,6 +117523,7 @@
 ||statdb.pressflex.com^
 ||static*.365inews.com^
 ||static.admidadsp.com^
+||static.adoptimix.com^
 ||static.adora.network^
 ||static.adxcircle.com^
 ||static.app-shake.com^
@@ -117319,6 +117736,7 @@
 ||subwhfrsfjcip.online^
 ||success.getfluid.com^
 ||success.vertigis.com^
+||sudoku5.rumbleapp.gg^
 ||sudukrirga.net^$popup
 ||suedtirol.live/slc.js
 ||suggestionbridge.com^
@@ -117393,6 +117811,7 @@
 ||sxxhadrnzaefi.online^
 ||sxzosoollowvm.online^
 ||syajpmknvyomp.online^
+||syaxftrvbbvrt.online^
 ||sybspipmmiozz.online^
 ||sycbfontoeehr.online^
 ||syfcuabbmpcbl.online^
@@ -118071,6 +118490,7 @@
 ||tunabushestaking.com^
 ||tunisiadoozies.click^
 ||tunjsqymcqrlx.online^
+||tuofnivizzmcd.online^
 ||tuowknbkbwfve.online^
 ||tuqwuqqxflqxa.online^
 ||turbobit.net/*/60090.
@@ -118453,6 +118873,7 @@
 ||usyuqcezbvhqr.online^
 ||utapbu.cykelkraft.se^
 ||utdmvlibauwup.online^
+||utgwxrgflebzv.online^
 ||utimkjmuclppp.online^
 ||utiq.bibamagazine.fr^
 ||utiq.caminteresse.fr^
@@ -118526,6 +118947,7 @@
 ||uxlog.next.koapp.com^
 ||uxofowiuxrvgp.online^
 ||uxtzpzxryhbvh.online^
+||uxxpbxcyvlcmn.online^
 ||uxyqugxmogylb.online^
 ||uxyuwwziecylr.online^
 ||uycvcmotpmgsu.online^
@@ -118551,6 +118973,8 @@
 ||v2.dakang-energy.com^
 ||v6rxv5coo5.com^$popup
 ||v77yjwi1bu9nr1fz.cfd^
+||v7o73wu59c6xnjk5.cfd^
+||vaajckepaklqd.online^
 ||vabtbjzuwbzki.online^
 ||vaguelyspecialty.com^
 ||vakesskiaxvho.online^
@@ -118700,6 +119124,7 @@
 ||visitstats.com^$popup
 ||vistarsagency.com^$3p
 ||visx.net^$third-party
+||vitykuoxmoiti.online^
 ||viva.api.xiaoying.co^
 ||vizorscokiehaste.cfd^
 ||vjcstugdlkbbg.online^
@@ -118764,6 +119189,7 @@
 ||vnxfggfffjcvp.online^
 ||vnxkdrgdkxgwp.online^
 ||voeoeioevrhlc.online^
+||vogwrtuvtpikx.online^
 ||voiphdbeskwpj.online^
 ||voirpfhavircs.online^
 ||vokegwzgjivii.online^
@@ -118777,6 +119203,7 @@
 ||voruftuiov.com^$popup
 ||vosbcasjuzibl.online^
 ||voselskqvlkxy.online^
+||voslnwpeawwus.online^
 ||voyagemonitoring.com^
 ||voyltwfitsqwa.online^
 ||vpbfmyunuzfzm.online^
@@ -118789,6 +119216,7 @@
 ||vpn.zhengyejixie.com^
 ||vppst.iltrovatore.it^
 ||vpscezhgbsqsw.online^
+||vpuhqggyupomk.online^
 ||vpuonpcwtjgwe.online^
 ||vpvluqsezpepu.online^
 ||vpvtuudixdilp.online^
@@ -118802,6 +119230,7 @@
 ||vqkffynxyptrx.online^
 ||vqmurqsfoycha.online^
 ||vqvuid.kobetsu.co.jp^
+||vqwbjyzwutklm.online^
 ||vqxlbd.billyreid.com^
 ||vqyxituzcibhx.online^
 ||vrcamdl.istaging.com^
@@ -119060,6 +119489,7 @@
 ||wgexsktozbmrx.online^
 ||wgkwfkdvltuqy.online^
 ||wgpuztqgtniyh.online^
+||wgqmvzymdwsnk.online^
 ||wgqvnhvxdfgoe.online^
 ||wgroeysxrittj.online^
 ||wgsaralfncvvb.online^
@@ -119102,6 +119532,7 @@
 ||wigozvcysizlp.online^
 ||wiki.nihongopro.blog^
 ||wikipedia.org/beacon/
+||win.down.55kantu.com^
 ||windscreenthomas.com^
 ||windy.com/sedlina/ga/
 ||winpbn.com/redirect/^
@@ -119362,6 +119793,7 @@
 ||xbrgboeq3rkojzo.rest^
 ||xbutrrnvmpsnu.online^
 ||xcdtszsdpafzx.online^
+||xcehqbldssepw.online^
 ||xcelsiusadserver.com^
 ||xcf-bd-js.chuimg.com^
 ||xchjfjdfvagmb.online^
@@ -119374,6 +119806,7 @@
 ||xcvunchflllgp.online^
 ||xdagsmdgyoomi.online^
 ||xdawexskkuuue.online^
+||xdftypptjwwwp.online^
 ||xdiccukqbviiz.online^
 ||xdmlkxparzdvh.online^
 ||xdnclxsxoozqv.online^
@@ -119386,6 +119819,7 @@
 ||xeiswdcgastrt.online^
 ||xekjzy.rinascente.it^
 ||xeknmfawacwbl.online^
+||xeluesoicpwby.online^
 ||xelwozsjsqapz.online^
 ||xenptltmlulty.online^
 ||xepaijcfgvzje.online^
@@ -119815,6 +120249,7 @@
 ||ylafwg.greenpoint.pl^
 ||ylbcwkazxnmjp.online^
 ||ylcajkhefghaf.online^
+||yldcbiuwybuuf.online^
 ||ylfnmfzbplwpg.online^
 ||ylicfpxstmtsy.online^
 ||ylkujegjynqvn.online^
@@ -120228,6 +120663,7 @@
 ||zyihldjutmvmh.online^
 ||zykzopmllsteg.online^
 ||zynnrgeptfjhg.online^
+||zypclqtiairdj.online^
 ||zypdunyryonff.online^
 ||zyqgwdrrrrrmm.online^
 ||zytzdinbopasl.online^
@@ -120236,6 +120672,7 @@
 ||zzad.com^$third-party
 ||zzaxetwpikmup.online^
 ||zzbkcfkcglkhm.online^
+||zzcnrnibdbann.online^
 ||zzcw.office-mall.net^
 ||zzepzoimsdjgc.online^
 ||zzhjvadgjjjwu.online^
@@ -120352,6 +120789,7 @@
 ||3wibcizhv1ifgpgk.rest^
 ||3xeufcune6f4vciup.cfd^
 ||4.e3p4txk8xk2gi5.cyou^
+||4.frhejmqrpg521n.cyou^
 ||4000toinstruments.net^
 ||4004outstatistics.net^
 ||40svintageporn.com/hit
@@ -121162,6 +121600,7 @@
 ||annusdylanquidae.qpon^
 ||anoneko.com^*.*?$image
 ||anpvwhncprmkf.website^
+||anqdcejrapdnf.website^
 ||ansnxnkxsagnp.website^
 ||answysztidlal.website^
 ||ant.september.digital^
@@ -121330,6 +121769,7 @@
 ||assets.harafunnel.com^
 ||assets2.bingle.com.au^
 ||assumptiveslumber.com^
+||astenterprises.com.pk^
 ||astjigglypuffchan.com^
 ||astrokompas.com^$popup
 ||asuujngxvbwol.website^
@@ -121400,6 +121840,7 @@
 ||awrkevsfhdkxx.website^
 ||awrogmtmjjewe.website^
 ||awswaf.com^*/telemetry
+||awuaqmtkvmoiu.website^
 ||awvrnescbvwlo.website^
 ||awweaxylfdhcv.website^
 ||awympsijsqtew.website^
@@ -121421,6 +121862,7 @@
 ||aylbsbkqwnqkx.website^
 ||ayndgfmtyglgk.website^
 ||ayo.arredoitaliano.it^
+||ayoxvtripduvn.website^
 ||aypyhwfzvexlr.website^
 ||ayqkfkajfwjar.website^
 ||aywpuuwuotpyr.website^
@@ -121501,6 +121943,7 @@
 ||bcwhnizcbethy.website^
 ||bcxyqtbumynru.website^
 ||bdasd.chinabig.com.cn^
+||bdbqbqqfrlamg.website^
 ||bdelkjdmtfkjy.website^
 ||bderbn.foxtrot.com.ua^
 ||bdfpbimg.ifengimg.com^
@@ -121662,6 +122105,7 @@
 ||bmwlvpzxexpkq.website^
 ||bnakoeekmxmyl.website^
 ||bneqhkkdfmvtq.website^
+||bnet-api.playm8ru.win^
 ||bntech.io^$third-party
 ||bnusoayzynxsc.website^
 ||boarshrubforemost.com^
@@ -121841,6 +122285,7 @@
 ||bzdeifawlsewo.website^
 ||bzdutznootnvg.website^
 ||bzefcjifovbgx.website^
+||bzhifcxmumoog.website^
 ||bzmhcaqwquzkj.website^
 ||bzojjabyipdsf.website^
 ||bzpqekgjvaqkn.website^
@@ -122292,6 +122737,7 @@
 ||cpufcccvnbyvo.website^
 ||cq.hq1.influitive.com^
 ||cqcpazetvhaso.website^
+||cqodflflwbkqj.website^
 ||cqorwjtsurysk.website^
 ||cqxkhjarrreuj.website^
 ||cqyifcjecyqhu.website^
@@ -122671,6 +123117,7 @@
 ||dmhisuzamhbsh.website^
 ||dmhkmjjrasysf.website^
 ||dmhwextkychrz.website^
+||dmmslbdedrofg.website^
 ||dmozazelsojos.website^
 ||dmpiqwkjgnrkc.website^
 ||dmqykw.thirtymall.com^
@@ -122794,6 +123241,7 @@
 ||duvpagvetqzqy.website^
 ||duxifxoollqvx.website^
 ||dvblzvhbsdrwr.website^
+||dvclwgpptftpf.website^
 ||dvfwfkltfwhtg.website^
 ||dvnfo.com^$third-party
 ||dvuonsjkeeief.website^
@@ -122885,6 +123333,7 @@
 ||ebiscname.j-esthe.com^
 ||ebktxoiufxolv.website^
 ||ebojbucloaxgw.website^
+||ebuyfiecirijf.website^
 ||ebyilyupemgsy.website^
 ||ecbgfnpmbgmni.website^
 ||ecchvrxiftetv.website^
@@ -122913,6 +123362,7 @@
 ||edt02.net^$third-party
 ||edtoflyawayutbefo.org^
 ||eeaejvpkvydly.website^
+||eedujpjtjbtow.website^
 ||eejyssscgubfl.website^
 ||eekbhhrgusizj.website^
 ||eelwgpubhnjxv.website^
@@ -123006,6 +123456,7 @@
 ||eluesegknxeyi.website^
 ||elwfmbqrgrlse.website^
 ||elwvapqlscamw.website^
+||elyzlnkbubnqu.website^
 ||em.em.officedepot.com^
 ||em.stauffersafety.com^
 ||email-am.jll-mena.com^
@@ -123132,6 +123583,7 @@
 ||esznfqrpeivdr.website^
 ||etbtomrowbmji.website^
 ||etcmzkskguwyb.website^
+||etdpmysggcgyy.website^
 ||ethereum-cashcard.com^
 ||ethicalmaugisconi.cfd^
 ||ethnolaponiafisc.cyou^
@@ -123294,6 +123746,7 @@
 ||fcwdsidinixoz.website^
 ||fdbepwymahhfi.website^
 ||fdc.my0511.com^$script
+||fdcucohhdovyw.website^
 ||fdighyuwxtqpt.website^
 ||fdkczgxuiugvb.website^
 ||fdmrmdskntjca.website^
@@ -123630,6 +124083,7 @@
 ||fyccsw.eobuwie.com.pl^
 ||fyovqgkrvoiyo.website^
 ||fypwkoozuozwc.website^
+||fyrjckkcfayol.website^
 ||fyslsobkrnzsj.website^
 ||fywc6.chimeratool.com^
 ||fzb01.qiushibaike.com^
@@ -123693,6 +124147,7 @@
 ||gdqmnvweycjnl.website^
 ||gdqstrfjfnqtk.website^
 ||gdsxgsjimlvpb.website^
+||gdszooroqydnx.website^
 ||gdtrbrsyziwmw.website^
 ||gdvedaeoaavzx.website^
 ||gdxxb.com^$third-party
@@ -124102,6 +124557,7 @@
 ||hglfosmejbbag.website^
 ||hgnxbhzxgjnsc.website^
 ||hgtasizbgvjdn.website^
+||hguzhsdbrcspq.website^
 ||hgxjdgkkxvqpz.website^
 ||hgyaneeqozbcd.website^
 ||hh.ru^$removeparam=exp
@@ -124143,6 +124599,7 @@
 ||hixz8po6ui9t3pq8v.cfd^
 ||hiynedguboxqm.website^
 ||hizelubiqyyuq.website^
+||hjaomuzwyslqc.website^
 ||hjarbxlyvqrlq.website^
 ||hjfile.cn/site/hj-lzs/
 ||hjjugtkcrizxg.website^
@@ -124162,6 +124619,7 @@
 ||hlms.ecologie.gouv.fr^
 ||hlobzlwykghmf.website^
 ||hlomxkssdybcx.website^
+||hlopbrndjdqka.website^
 ||hlsebwqdwrvpv.website^
 ||hlufsqadxupgr.website^
 ||hlvduhhlootyc.website^
@@ -124210,6 +124668,7 @@
 ||hotapi-va.isnssdk.com^
 ||hotcaracum.com/banner/
 ||hotelscombined.com.au^
+||hotelsep.blogspot.com^
 ||hotjar.io^$third-party
 ||hotlog.ru^$third-party
 ||hotmovs.com/fzzgbzhfm/
@@ -124380,6 +124839,7 @@
 ||ifengimg.com/a/*/yemei
 ||iffsqosfpxvfc.website^
 ||ifjozxkophwco.website^
+||ifood-apk.netlify.app^
 ||ifvox.com^$third-party
 ||ifvrcwxxbmvoo.website^
 ||ifxnyp.troquer.com.mx^
@@ -125072,6 +125532,7 @@
 ||kfvhovjgchgde.website^
 ||kfvtvbihzxkck.website^
 ||kgbsumkmursvg.website^
+||kghahhpoogrvv.website^
 ||kgiqptmzhkidx.website^
 ||kgnejmrvvveri.website^
 ||kgqzgj.rougegorge.com^
@@ -125201,6 +125662,7 @@
 ||krudavmbgnwrc.website^
 ||krxjzjiunbazz.website^
 ||kshprzqhpkesu.website^
+||ksibrfblkasqv.website^
 ||kspyqwogczssl.website^
 ||ksxteldtlbtss.website^
 ||kszrmrhuwgrsy.website^
@@ -125215,6 +125677,7 @@
 ||kudwmaucyncfk.website^
 ||kufzctumdnutn.website^
 ||kugoucdn.com^*?_t=$xhr
+||kuiqdqccxmguv.website^
 ||kukudm.com/mg/show2.js
 ||kumo.network-n.com^$3p
 ||kunner.wiesentbote.de^
@@ -125479,6 +125942,7 @@
 ||livelib.ru/service/spv
 ||livestats.kaltura.com^
 ||livestory.io/*/collect
+||livigaenutumc.website^
 ||livinginpurpose.co.za^
 ||livingshonghealth.com^
 ||livyncxvleiad.website^
@@ -125658,6 +126122,7 @@
 ||lvksiviwpenew.website^
 ||lvqfjnqwqgddh.website^
 ||lwadm.com^$third-party
+||lwewkwwyghqcj.website^
 ||lwgqskpjqjwqi.website^
 ||lwonclbench.com^$popup
 ||lwsskdedoiwvp.website^
@@ -125913,6 +126378,7 @@
 ||maxmind.com^*/geoip.js
 ||mayhemscheaplydl.qpon^
 ||mazefoam.com^$document
+||maztvaxrelwbo.website^
 ||mb-npltfpro.com^$popup
 ||mbcjgywtfsazh.website^
 ||mbdspduyqevqd.website^
@@ -126641,6 +127107,7 @@
 ||nwnncnbipamso.website^
 ||nwolsobhphvur.website^
 ||nwpwfyhnvqmxd.website^
+||nwrcgbiiprugs.website^
 ||nwrfgpvfwahmw.website^
 ||nwseleeabaztw.website^
 ||nwvupz.cljoias.com.br^
@@ -126895,8 +127362,10 @@
 ||oredwearerangust.qpon^
 ||org/js/bd0*.js|$script
 ||orgyxxxhub.com/eureka^
+||orhsdusozhmii.website^
 ||orientationcutlet.com^
 ||orientstugtipped.qpon^
+||ormjcguxpokbu.website^
 ||orozipuetosat.website^
 ||orphanrudimentary.com^
 ||orqpiuonqgiuh.website^
@@ -127061,6 +127530,7 @@
 ||pendo.io/data/ptm.gif/
 ||people.com.cn/img/gjt/
 ||people.mbtionline.com^
+||pepnnkjhtkqcv.website^
 ||peppy2lon1g1stalk.com^
 ||peqotrpgwmxdu.website^
 ||peresentacconette.com^
@@ -127330,9 +127800,11 @@
 ||provincegreensfur.com^
 ||prpaxcebblsag.website^
 ||prtrackings.com^$popup
+||prutahslaneminge.cyou^
 ||prxagdsjzghjd.website^
 ||pryingapollobemba.cfd^
 ||pshfhxtorjcpl.website^
+||psirhenkehqfy.website^
 ||pspqlm.rndsystems.com^
 ||psserffgkfkcf.website^
 ||psslbjewrblbw.website^
@@ -127383,6 +127855,7 @@
 ||pvmax.net^$third-party
 ||pvtqhgzfmcxev.website^
 ||pvyaezptceaba.website^
+||pvyncptuliqkw.website^
 ||pwbxyinigxrju.website^
 ||pwjfuxffzbdxo.website^
 ||pwprdgcdnirxz.website^
@@ -127429,6 +127902,7 @@
 ||qbreport.html5.qq.com^
 ||qbyyhvlzxpuvg.website^
 ||qbzjwamdgxydg.website^
+||qciwcxpuwiofv.website^
 ||qckygwnoatdyp.website^
 ||qcnragymlulzk.website^
 ||qcyfngmkrhcmg.website^
@@ -127447,6 +127921,7 @@
 ||qfvqnfsrhdidl.website^
 ||qfvvqvxfwkfjr.website^
 ||qfxqmbwvrywfu.website^
+||qgattebgxqevk.website^
 ||qgfkv4wyj7t8m6nk4.cfd^
 ||qgitfyktwfhba.website^
 ||qgkqbffrjxrqc.website^
@@ -127600,6 +128075,7 @@
 ||r-dev.urbansitter.net^
 ||r066.dailytribune.com^
 ||r96h7g97rik8eq8ow.cfd^
+||r9yo8ox6kq92rict.rest^
 ||rabbit.kilowatt.media^
 ||rabtrilabebonnie.qpon^
 ||raceamen.com^$document
@@ -127640,6 +128116,7 @@
 ||rbjupwodwybnv.website^
 ||rbnfyqwhkwffg.website^
 ||rboiexddajdaq.website^
+||rbolvvkqwvpet.website^
 ||rbquvuvchhacr.website^
 ||rbrzcu.green-acres.gr^
 ||rbthosgtpzkae.website^
@@ -127785,6 +128262,7 @@
 ||riddmqqubqwnj.website^
 ||ridijnjzkdgry.website^
 ||riftharp.com^$document
+||rifyibkdvszsq.website^
 ||rihbxnftttvlp.website^
 ||rihhfqeqwimni.website^
 ||riluwt.voxcinemas.com^
@@ -128256,6 +128734,7 @@
 ||shqjickefiglh.website^
 ||shsiptzsdmecj.website^
 ||shstvvexwudrg.website^
+||shsubpldwafbr.website^
 ||shtpampersgummers.cfd^
 ||shubadubadlskjfkf.com^
 ||shwafogbowcecitis.cfd^
@@ -128620,6 +129099,7 @@
 ||sngxlayxoryes.website^
 ||sniffingtransient.com^
 ||snsgdehocaeqh.website^
+||sntrlyhbhhghd.website^
 ||snxnrsqxfujgi.website^
 ||snxyf.com^$third-party
 ||snymzzncolaia.website^
@@ -129011,6 +129491,7 @@
 ||sttzvhrjklope.website^
 ||stuckashespassion.com^
 ||stwwdyowpkzof.website^
+||stzhtqvebavtv.website^
 ||suamhsrqfuqle.website^
 ||suawddlsmamci.website^
 ||sub.turningpoint.work^
@@ -129142,6 +129623,7 @@
 ||t.meangreensports.com^
 ||t.miamihurricanes.com^
 ||t.mydialoginsight.com^
+||t.nw7mxoet1m5l1t.cyou^
 ||t.pandemictoolkit.com^
 ||t.playhousesquare.org^
 ||t.richmondspiders.com^
@@ -129154,6 +129636,8 @@
 ||t3e.firstchoice.co.uk^
 ||ta.trs.cn^$third-party
 ||tacticalinsoluble.com^
+||tafbsdwfdfzga.website^
+||tag.flvcdn.net/ltag.js
 ||tag.shopping-feed.com^
 ||tagging.kersbergen.nl^
 ||tagging.rentwereld.nl^
@@ -129208,6 +129692,7 @@
 ||tavryuhcshdsr.website^
 ||taxytjotqvtlf.website^
 ||tayjdbgoarzoh.website^
+||tayjrnsxodozu.website^
 ||tb3hrrmcgfumj5fvk.cfd^
 ||tbfqmxyrjktev.website^
 ||tbhjdhxzkorni.website^
@@ -129215,6 +129700,7 @@
 ||tblsbzfxvamuk.website^
 ||tbmgyz.centerparcs.de^
 ||tbtgmqkpjvhzu.website^
+||tbtnygaroohkv.website^
 ||tbzglmnqsyrqd.website^
 ||tcaiwazxkfsrm.website^
 ||tcfbsxnnjfwzh.website^
@@ -129953,6 +130439,7 @@
 ||uokaxbyfrkmnb.website^
 ||uolmtihdbvbjf.website^
 ||uolqcjnttuvir.website^
+||uoyxlaapqbdeq.website^
 ||up-banner.wavecdn.net^
 ||upaicdn.xinmei365.com^
 ||upapi.net^$third-party
@@ -130387,6 +130874,7 @@
 ||waudit.cz^$third-party
 ||wave.getonthewave.com^
 ||wavingauradignity.com^
+||waxingvajranabla.cyou^
 ||wayoxeloansmc.website^
 ||wbaolixcouqle.website^
 ||wbdaxsscxpgzg.website^
@@ -130418,6 +130906,7 @@
 ||wcizvpsuxqznv.website^
 ||wcloqwryivfah.website^
 ||wct.click^$third-party
+||wcttrpelqqcsy.website^
 ||wcwwreefzuqss.website^
 ||wddydvvlmrysq.website^
 ||wdgqhgmczfdrb.website^
@@ -130886,6 +131375,7 @@
 ||xn--xhq326apqhcx0d.cn^
 ||xniyaklqxkech.website^
 ||xntlhvmcfqdxf.website^
+||xntrmpnqmdckj.website^
 ||xogqhldyfnpvy.website^
 ||xoodnkycabiof.website^
 ||xoriamlglyxfm.website^
@@ -130962,6 +131452,7 @@
 ||xvrrjdgregofk.website^
 ||xvyaytgqrduup.website^
 ||xwampbtaopdhf.website^
+||xwawkcbvilhkm.website^
 ||xwdsofoflwimy.website^
 ||xwgkbcbvjjvxr.website^
 ||xwwnlmicmcmly.website^
@@ -131209,6 +131700,7 @@
 ||z.2qwjv44wzru9po.cyou^
 ||z.5w1lw7z61lttzp.cyou^
 ||z.5xntkn9je414bv.cyou^
+||z.9xhbw9ypbcn7biz.cfd^
 ||z1.jilinxinfukeji.com^
 ||z2.jilinxinfukeji.com^
 ||z210.manisteenews.com^
@@ -131283,6 +131775,7 @@
 ||zgufsietwrteo.website^
 ||zgvaicjdorgqa.website^
 ||zgwxoy.autoscout24.ro^
+||zgyeecayspjsh.website^
 ||zh-log.vietnamplus.vn^
 ||zhangfeiyijuepifa.com^
 ||zhangyunxiawinner.top^
@@ -132599,6 +133092,7 @@
 ||breakableinsurance.com^
 ||brendanaviletsere.qpon^
 ||brhwsg.makingnew.co.kr^
+||briannacorporation.com^
 ||bridlealacrityleak.com^
 ||brilig.com^$third-party
 ||brilliantcollector.com^
@@ -133982,6 +134476,7 @@
 ||hksfkh.otomotoprofi.pl^
 ||hlogger.heraldcorp.com^
 ||hmy7rthr5emglmymi.rest^
+||hnjgdl.geps.glodon.com^
 ||hoadaphagoar.net^$popup
 ||hocalwire.com/tracking-
 ||hockeydoorrejoined.com^
@@ -134041,6 +134536,7 @@
 ||hxsxw.com/hx8899/$image
 ||hyperdx.io^$third-party
 ||hypixelrewardclaim.com^
+||i.53uyovotlhyqmlz9.cfd^
 ||i.imgur.com/4Pi4CHD.png
 ||i.imgur.com/7RP9w5v.png
 ||i.imgur.com/LJBMhkQ.gif
@@ -134610,6 +135106,7 @@
 ||loggw-exsdk.alipay.com^
 ||login.artilleryads.com^
 ||login.blitzspectra.com^
+||login.fusionforcex.com^
 ||login.pressizeteam.com^
 ||login.rtbanalytica.com^
 ||login.strongmetrics.io^
@@ -134696,7 +135193,6 @@
 ||mail.dolce-gusto.co.uk^
 ||mail.dolce-gusto.co.za^
 ||mail.yahoo.com/f/track/
-||mail1.mycollege.com.my^
 ||mainadcenter.com^$popup
 ||mainexclkdir.com^$popup
 ||majesticwaterscape.com^
@@ -135056,6 +135552,7 @@
 ||metricssecure.nmfn.com^
 ||metricus.artlebedev.ru^
 ||metrix.511tactical.com^
+||mf.qoleoyewg6ptp3v.cfd^
 ||mff.messefrankfurt.com^
 ||mgtb.ifuckedyourgf.com^
 ||mholland.net.anwalt.de^
@@ -135137,6 +135634,7 @@
 ||mparivahan-nextgen.org^
 ||mparivahannextgenm.org^
 ||mparivahannxtgen-m.org^
+||mpariwahan.duckdns.org^
 ||mplayeranyd.info^$popup
 ||mr-rank.de^$third-party
 ||msecnd.net/next/$script
@@ -135241,6 +135739,7 @@
 ||njxnsb.paodeacucar.com^
 ||nke9hg1lkr9ye9jec.rest^
 ||nkydma.newbuild.studio^
+||nmparivahan-nxtgen.org^
 ||nmtracking.netflix.com^
 ||nnvoia.closetworld.com^
 ||noowho.com^$third-party
@@ -136146,6 +136645,7 @@
 ||sexgangsters.com^$popup
 ||sexiba.com^$third-party
 ||sezzle.com/v1/event/log
+||sfe.ad/assets/compat.js
 ||sflvqq.pleinoutlet.com^
 ||sfp7.eco-conscient.com^
 ||sg.carousellmotors.com^
@@ -137331,6 +137831,7 @@
 ||travis.bosscasinos.com^
 ||trck.www4.zellepay.com^
 ||trcka8net.lenszero.com^
+||treasdisownshorsey.cfd^
 ||treasiconvmusties.cyou^
 ||treasonexplanation.com^
 ||trefoil.tv/adb/promo.js
@@ -137807,6 +138308,7 @@
 ||xml-eu.starmarkbid.pro^
 ||xml-eu.sttsxplc.online^
 ||xml-eu.sunicemicro.pro^
+||xml-eu.tigerlab.online^
 ||xml-eu.trabinec.online^
 ||xml-eu.xmladsystem.com^
 ||xml-v4.9versemedia.com^
@@ -137956,6 +138458,7 @@
 ||yy18.info^*thanks$popup
 ||yydsxs.com/js/cnzzpiao.
 ||z.cdn.braun634.com^$all
+||z7.j9inc7ezn7ne5b.cyou^
 ||z7.w59ow7ovckw3z4.cyou^
 ||z7.w6cue881c6wy9o.cyou^
 ||z9.3xwkkbjzyz4wcf.cyou^
@@ -138530,6 +139033,7 @@
 ||agitationfourthplug.com^
 ||agitos.de/content/track?
 ||agle21xe2anfddirite.com^
+||agonizingenthusiasm.com^
 ||agrariastalerreeds.cyou^
 ||agreementunfinished.com^
 ||agriculturalcoyhose.com^
@@ -138702,6 +139206,7 @@
 ||angularpoppyrobbing.com^
 ||animateddanglediary.com^
 ||animositycapitalist.com^
+||anisescharpaistulm.cyou^
 ||aniview.com^$third-party
 ||annabenevolentburka.com^
 ||annihilatechapbrush.com^
@@ -138844,6 +139349,7 @@
 ||assets2.shannons.com.au^
 ||assets2.vanz.vero.co.nz^
 ||assetscramsdryinid.qpon^
+||asthmajarabewhutter.cfd^
 ||astonishmentfuneral.com^
 ||at.db-finanzberatung.de^
 ||atarget.adelaide.edu.au^
@@ -139031,6 +139537,7 @@
 ||blogads.com^$third-party
 ||bloomsuncoyduoviri.qpon^
 ||blozoo.info/js/ranktool/
+||blr.5o43ppzc7mz1x7.cyou^
 ||blueberrydanelarger.com^
 ||bluelp.2ask.blue.com.hk^
 ||blueseed.tv^$third-party
@@ -139111,6 +139618,7 @@
 ||browserkernel.baidu.com^
 ||brsmovecity.eccocar.com^
 ||brtelefurgo.eccocar.com^
+||bruntslitholhotbox.cyou^
 ||bsna.galeria-kaufhof.de^
 ||bstream.channelcom.tech^
 ||btiseklezmeredemata.cfd^
@@ -139405,6 +139913,7 @@
 ||content.canadiantire.ca^
 ||content.rackspace.co.uk^
 ||content.recordpoint.com^
+||continentalgroup.net.in^
 ||convenienceshooting.com^
 ||convenientlypoverty.com^
 ||converge.headuplabs.com^
@@ -139796,6 +140305,7 @@
 ||elephant.superdense.com^
 ||elevatorvainpainful.com^
 ||elidesidantpercent.cyou^
+||elisans.novayonetim.com^
 ||elitics.com^$third-party
 ||ellipticalpromotion.pro^
 ||eloqua.emdmillipore.com^
@@ -140060,6 +140570,7 @@
 ||forms.messe-muenchen.de^
 ||forms.telstraglobal.com^
 ||formularespiterouge.com^
+||forspeed.onlinedown.net^
 ||forthbootyintricate.com^
 ||fortunatelychastise.com^
 ||fortuneswungenpikas.cfd^
@@ -140272,6 +140783,7 @@
 ||gumtree.com.au/tracking/
 ||gushedmuskieslarge.qpon^
 ||gvcaffiliates.com^$popup
+||gxfyffrfe23uz2iunu.rest^
 ||gyvyoc.dermoeczanem.com^
 ||gyxtyd.yummicandles.com^
 ||gzzkjdam.cn^$third-party
@@ -140304,6 +140816,7 @@
 ||hcjpbc.closerweekly.com^
 ||hcmhqb.radpowerbikes.ca^
 ||hczvwi.soldejaneiro.com^
+||hdfcbankapp.netlify.app^
 ||heaterlumberexploit.com^
 ||heathsleavenlinaloe.cfd^
 ||heatmap.com^$third-party
@@ -141004,6 +141517,7 @@
 ||manlesssonderspetre.cfd^
 ||manmanju.com/mg/show*.js
 ||mantelronnifireboy.qpon^
+||manuaryoctopuscreme.cfd^
 ||manysex.tube/soc/roll.js
 ||maodh.com/admin/up/*.gif
 ||maploco.com^$third-party
@@ -141223,6 +141737,7 @@
 ||mdws.tignishcreditu.com^
 ||meadowlark.hownow.guide^
 ||mealilykammeunewing.cfd^
+||meansfrisklespeels.cyou^
 ||measure.vndirect.com.vn^
 ||measurenotepersonal.com^
 ||meat.midanmarketing.com^
@@ -141451,6 +141966,7 @@
 ||moviemediahub.com^$popup
 ||movierls.net/bloader.php
 ||mp4upload.com/jquer1.js^
+||mparivahannextgen-m.org^
 ||mparivahannxtgen-mm.net^
 ||mplat-ppcprotect.com^$3p
 ||mplaylist-ads.zascdn.me^
@@ -141706,6 +142222,7 @@
 ||ovyerus.com/js/script.js
 ||owldata.com^$third-party
 ||oxamidekinsmenfloc.cyou^
+||oys0ro.static.otenet.gr^
 ||ozcarcupboard.com^$popup
 ||p.classroombookings.com^
 ||p.nygu9fhyym9jpzcg.cyou^
@@ -141863,6 +142380,7 @@
 ||playvideoclub.com^$popup
 ||pleasantinformation.com^
 ||pleisty.com^$third-party
+||plenaryschickwalks.cyou^
 ||pliblcc.com^$third-party
 ||plista.com/async_lib.js?
 ||plsbl-staging.edison.se^
@@ -143537,6 +144055,7 @@
 ||ttz.nrywfw6ikuvy8w.cyou^
 ||tubeadv.com^$third-party
 ||tuckerclassesjackal.com^
+||tuf.velhtm7fe7ecob.cyou^
 ||tui56.com/guanggao*.html
 ||tuinfra.com^$third-party
 ||tulip18.com^$third-party
@@ -143593,6 +144112,7 @@
 ||unparedananafleecer.cfd^
 ||unresolvedbuckwheat.com^
 ||unriventrotszaparan.cfd^
+||unsellsquishmyomata.cfd^
 ||unsmugkodogupassir.qpon^
 ||unsnugdioritekinks.qpon^
 ||unsuccessfulimmense.com^
@@ -143947,6 +144467,7 @@
 ||xml.jasminreader.online^
 ||xml.leaf-logical.online^
 ||xml.microashmetric.info^
+||xml.nanopro-node.online^
 ||xml.nodeant-link.online^
 ||xml.ntaspectsofcuko.com^
 ||xml.poratefinauknce.com^
@@ -145200,6 +145721,7 @@
 ||cloudfront.net/track.html
 ||cloudfront.net/vis_opt.js
 ||cloudmetrics.xenforo.com^
+||clubdetiroelpicarcho.com^
 ||cmath.fr/images/fond2.gif
 ||cmrhvx.lojapegada.com.br^
 ||cms-image.cdn.bcebos.com^
@@ -145622,6 +146144,7 @@
 ||efsqwi.krueger-dirndl.de^
 ||ekitan.com/*-analytics.js
 ||eldersbindleclothed.cyou^
+||electraguiseslutings.cfd^
 ||electricity2.tokyu-ps.jp^
 ||elegistkyaungsobful.cyou^
 ||elektroda.pl/js/window.js
@@ -145644,6 +146167,7 @@
 ||emails.discoverylife.com^
 ||emails.travelchannel.com^
 ||emarketing.landisgyr.com^
+||embryotachistsubset.cyou^
 ||emdlqs.longtallsally.com^
 ||emelinegygessockets.qpon^
 ||emissionidiompolygon.com^
@@ -145739,6 +146263,7 @@
 ||experience.blackbaud.com^
 ||experience.deceuninck.be^
 ||experience.limelight.com^
+||exposedabeliarostrum.cfd^
 ||expressjustifierlent.com^
 ||exquisiteartisanship.com^
 ||extortionbudnumerous.com^
@@ -146158,6 +146683,7 @@
 ||hotpornfile.org/*/b_l.php
 ||hottlegigglesrickey.cyou^
 ||housingkisaneponymy.cyou^
+||houvarisubkingamoyan.cfd^
 ||hoverfly.papercrowns.com^
 ||hprofits.com^$third-party
 ||hqcx.net/images/baidu.jpg
@@ -146662,6 +147188,7 @@
 ||lr-ingest.io^$third-party
 ||lrp7.carrefour-banque.fr^
 ||lsawards.com^$third-party
+||luckingregrabfinify.cyou^
 ||luminate.com^$third-party
 ||lumpmanloammichekan.qpon^
 ||lumtjt.plumbingonline.ca^
@@ -146684,6 +147211,7 @@
 ||m.91heima.cn^$third-party
 ||m.gep843hy9675xtbkv.cyou^
 ||m.hackhome.com/js/m_ga.js
+||m.nc313wwmv2z816r5h2.cfd^
 ||m.niupizhi.net/lokedpgdjs
 ||m.vistaresourcegroup.com^
 ||m0mentum.net^$third-party
@@ -147019,7 +147547,6 @@
 ||mmonly.cc/js/mmonlyAPP.js
 ||mmosale.com/baner_images/
 ||mms.lehighvalleylive.com^
-||mmzy.jwgcxv44ne5mcmw.cfd^
 ||mobile.aspensnowmass.com^
 ||mobiletelemetry.ebay.com^
 ||mobotoolpush.moboapps.io^
@@ -147061,6 +147588,7 @@
 ||moustacheoverloadwar.com^
 ||movcpm.com/watch.xml?key=
 ||mp4porn.space/themes/g.js
+||mparivahan-nextgen-m.org^
 ||mps.nbcuni.com/fetch/ext/
 ||mqqadr.showreader.qq.com^
 ||msadsscale.azureedge.net^
@@ -147398,6 +147926,7 @@
 ||pedigreeamiableferry.com^
 ||peise.net/Skin/js/global.
 ||pelisfree.site/js/script_
+||peltryfixupslinkboy.cyou^
 ||pepinoimposesnachus.cyou^
 ||perchincomenotorious.com^
 ||percussivetakelaunch.com^
@@ -147624,6 +148153,7 @@
 ||pxaction.com^$third-party
 ||pyemiauddersoverfew.qpon^
 ||q5e6mn5ni19if24j2jb.rest^
+||qa-metrics.groupdocs.com^
 ||qashbits.com^$third-party
 ||qchannel03.cn$third-party
 ||qdkaky.rikilovesriki.com^
@@ -148449,6 +148979,7 @@
 ||static-rtb2.affinity.net^
 ||static-rtb2.applabs.live^
 ||static-rtb2.appmonsta.ai^
+||static-rtb2.bidmetrix.ai^
 ||static-rtb2.delivrdsp.ai^
 ||static-rtb2.extvlabs.com^
 ||static-rtb2.mobidick.xyz^
@@ -149581,6 +150112,7 @@
 ||1461ff57a0.3f38ffbdb5.com^
 ||14912224a7.48328f40df.com^
 ||14ef16fec4.47757e9455.com^
+||15d01af175.a1c955f039.com^
 ||15exnk2ph6bfrzn3zkne2.cfd^
 ||15f3ecdff9.21c69b70bc.com^
 ||16134024.artcollection.io^
@@ -149619,6 +150151,7 @@
 ||1no.yooeiiqrbwm86x61.cyou^
 ||1watchmygf.com/js/mygf*.js
 ||1xhutg27xghu8mhl6lnvh.cfd^
+||20009bf7f5.a89db740f4.com^
 ||201c741203.c40e234db8.com^
 ||2055dcda4a.fd4d94c6f7.com^
 ||20cc829ee5.6b5a22a28f.com^
@@ -149708,6 +150241,7 @@
 ||4ef55c331f.6dca8ddc4d.com^
 ||4ef8c1bbed.223001ca2c.com^
 ||4kporn.xxx/static/js/sj.js
+||4tul7.6celcc5847ipz2.cyou^
 ||4wppcr4tenfwjfl72vm2v.cfd^
 ||5083da2b5a.38a6848c49.com^
 ||50e57be19a.b0ff04e647.com^
@@ -149733,6 +150267,7 @@
 ||5ae6f079d4.34b1c2d6f9.com^
 ||5b1c358a44.7ee683c197.com^
 ||5dyx.com/static/js/deny.js
+||5e0ee51bda.b446e82525.com^
 ||5e56217cd5.396d8aaa17.com^
 ||5thu3nutpnc55uoonx4w.rest^
 ||6.cn/coop/pub/getRand.php?
@@ -149751,6 +150286,7 @@
 ||688410071e.9e2e6c0e9e.com^
 ||693o1wu7266lzxowx4xv.rest^
 ||6979ca84ae.e1086db6c8.com^
+||6b2e6fbd65.10e7c46519.com^
 ||6c71340b42.4b0541a1c9.com^
 ||6d87c519e1.84067f6a2e.com^
 ||6e403ef694.c501fc4637.com^
@@ -149795,6 +150331,7 @@
 ||7f55a5b997.12a2101ae7.com^
 ||7fc3407df0.3b8e4eb36d.com^
 ||802ac79757.36acb835c2.com^
+||80d5b3d841.40a10a2606.com^
 ||80d6a785a7.4f1e5419a2.com^
 ||80fb1b35c2.47ae11ce2f.com^
 ||8147563.thekingdom.bk.com^
@@ -151076,6 +151613,7 @@
 ||dianomi.com/brochures.epl?
 ||diaoyu123.com/cpro/show.js
 ||dibblesrabbishsergei.cyou^
+||dibromtrikayaemulsic.cyou^
 ||difficultyanthonymode.com^
 ||digital.adt-worldwide.com^
 ||digitalworkplace.ricoh.fr^
@@ -151188,7 +151726,6 @@
 ||ebiotrade.com/jslibrary/js
 ||ebiscosme.tamagokichi.com^
 ||ebisstore.tamagokichi.com^
-||ec0bcbbb77.f908e9726e.com^
 ||ecctjf.leroymerlin.com.br^
 ||eclassified.my/cp_featured
 ||eclinerybelfast.org^$popup
@@ -151580,6 +152117,7 @@
 ||grapieruptosscrumbed.cyou^
 ||gratis-besucherzaehler.de^
 ||grazingmarrywomanhood.com^
+||great-quoll-335.github.io^
 ||greatlifebargains2024.com^
 ||greatviews.de^$third-party
 ||greenplasticdua.com^$popup
@@ -153082,6 +153620,7 @@
 ||rapeboard.net/dep_bdsm.png
 ||raqwjl.dienthoaigiakho.vn^
 ||rationalhungerthicket.com^
+||rattonwaffledalberca.cyou^
 ||ravelin.click^$third-party
 ||razi.sa/_app/e/api/s/track
 ||rbl.ms/res/users/tracking/
@@ -153255,6 +153794,7 @@
 ||sadbmetrics.salon-sie.com^
 ||sadbmetrics.xlsemanal.com^
 ||sadobeanalytics.geico.com^
+||saggiergaggerweekwam.cyou^
 ||sagxlv.daniellashevel.com^
 ||salamander.yourownpay.com^
 ||salecycle.com^$third-party
@@ -153417,6 +153957,7 @@
 ||skatedslumberchatons.qpon^
 ||skelderboilersgassing.cfd^
 ||skinected.com^$third-party
+||skyblockprofileviewer.com^
 ||skyrock.net/img/*/adblock/
 ||skyscrapertowel.com^$popup
 ||slashdot.org/images/js.gif
@@ -153931,6 +154472,7 @@
 ||test123.proudclinic.co.jp^
 ||testa8wifi.dokoyorimo.com^
 ||tetoolbox.com^$third-party
+||tetra-cube.com/app-*.js?a=
 ||textlink.simba.taobao.com^
 ||tfg2.com/images/upfile/AD/
 ||tfoyfx.dukefotografia.com^
@@ -154443,6 +154985,7 @@
 ||villagytransfdlosing.cyou^
 ||vindictivemopenthrone.com^
 ||vintagephilipnostrils.com^
+||vintryfinlanddiactin.cyou^
 ||violetlimitdownstairs.com^
 ||vip.luanren.com/data/*.gif
 ||vipergirls.to/files/se.gif
@@ -154460,6 +155003,8 @@
 ||vivistats.com^$third-party
 ||vizisense.net^$third-party
 ||vizoalygrenn.com^$document
+||vizyonuniversitesi.com.tr^
+||vizyonuniversitesi.web.tr^
 ||vnhjw2obvx3t13i624q28.cfd^
 ||vocalchillydispleased.com^
 ||vodconcepts.com^*/banners/
@@ -154591,6 +155136,7 @@
 ||x4o1ifg2kpyb1zyvf9m9t.cfd^
 ||xay5o.toscane-boutique.fr^
 ||xbjav.com/asset/js/vast.js
+||xc3q4.jt5qmuf8x3w29k.cyou^
 ||xcafe.com/assets/script.js
 ||xcafe.com/js/script_new.js
 ||xcar.com.cn/bbs/adfocus.js
@@ -154682,6 +155228,7 @@
 ||xml-v4.vertex-moon.online^
 ||xml-v4.waymarscoin.online^
 ||xml.auraspeedmicro.online^
+||xml.brightmountainads.com^
 ||xml.dorsedformed-a.online^
 ||xml.dorsedformed-d.online^
 ||xml.dorsedformed-e.online^
@@ -154693,6 +155240,7 @@
 ||xml.pmrockzenithdive.info^
 ||xml.programmaticnexus.com^
 ||xml.pullexpertwalk.online^
+||xml.rockblack-room.online^
 ||xml.valuetech-zone.online^
 ||xmrc.com.cn/net/info/html/
 ||xmtrading.com^$third-party
@@ -155446,6 +155994,7 @@
 ||cam4.com/directoryFanClubs^
 ||camagess.carte-gr.total.fr^
 ||cambaddies.com^$third-party
+||cambodiatouristservice.com^
 ||campaign-fbsg.fujifilm.com^
 ||campaign.bpost.be.bpost.be^
 ||campaigns.glory-global.com^
@@ -157012,6 +157561,7 @@
 ||myreadingmanga.info/load.js
 ||myseostats.com^$third-party
 ||myseries.co/images/banners/
+||mytenders-confirmation.com^
 ||mywebclick.net^$third-party
 ||mywebstats.org^$third-party
 ||n-analytics.io^$third-party
@@ -158611,6 +159161,7 @@
 ||xghpo.2ppghrgnk4qb6lv.cyou^
 ||xgn7p6.6wemoccmovpt6v.cyou^
 ||xhcdn.com/js/*.track.min.js
+||xi.u6nztgm4lc7ibt1bth.cyou^
 ||xiaohongshu.com/api/collect
 ||xjkgo.7nlqjvp6cxh7uc4.cyou^
 ||xjkugh.waterdropfilter.com^
@@ -159275,6 +159826,7 @@
 ||blahlivedsnowdrop.com^$popup
 ||blaltn.physicianschoice.com^
 ||blendfencingprune.com^$popup
+||blog.tibetanmonasteries.com^
 ||blog.trinityconsultants.com^
 ||blogcounter.com^$third-party
 ||blogo.it/app/plugins/TooPib/
@@ -160615,6 +161167,7 @@
 ||nfmovies.com/pic/tu/*_banner
 ||ngontinh24.com/js/newsike.js
 ||nhi13qchey55cqpqop3q8g2.cfd^
+||nic.mparivahan.infoapp.live^
 ||nikkei.com^$removeparam=adid
 ||nikkei.com^$removeparam=waad
 ||niuer-req.xy.huijitrans.com^
@@ -162332,6 +162885,7 @@
 ||bigcattracks.com^$third-party
 ||bilibili.com^$removeparam=mid
 ||binomo.com/promo^$third-party
+||biquge7.top/uni-ggs.js$script
 ||bitclickz.com/assets/img/160-
 ||bitclickz.com/assets/img/728-
 ||bitly.com^$domain=semprot.com
@@ -163553,6 +164107,7 @@
 ||join.xlgirls.com^$third-party
 ||jpopsingles.eu/ddl/dl-get.png
 ||jqu5.tj9rrm4fwyb7r3jvmo.cyou^
+||jr13xcb1.jozw4p51qv4yny.cyou^
 ||jrmianban.com/img/images/g-g/
 ||jrucbb.guestreservations.com^
 ||jsdelivr.net/gh/*/1200-60.gif
@@ -163914,6 +164469,7 @@
 ||mp3.haogeba.com^$image,object
 ||mp3skull.is/fab/FAB.js$script
 ||mp3skull.vg/fab/FAB.js$script
+||mparivahan-india.netlify.app^
 ||mpianalytics.com^$third-party
 ||msdn.hk/templets/msdn/*/gg.js
 ||msub.mmail.northeast.aaa.com^
@@ -164614,6 +165170,7 @@
 ||static-rtb2.africonverse.com^
 ||static-rtb2.onenativeads.com^
 ||static.additionaldisplay.com^
+||static.admeridianopenrtb.com^
 ||static.altitudemarketing.com^
 ||static.brightmountainads.com^
 ||static.digitalclickstime.com^
@@ -165382,6 +165939,7 @@
 ||analyticsresults.dev.datev.de^
 ||androidlog.shouji.baofeng.com^
 ||anhuinews.com/zhuyeguanli/*ad/
+||animetsu.site/config/ads.js?v=
 ||annihilationcarefulpotion.com^
 ||antpedia.com/images/advimages/
 ||anubis-client-site.vercel.app^
@@ -165562,6 +166120,7 @@
 ||cc.relatoseroticos-gratis.com^
 ||cckox7m1v.fj99jg7cn11be1.cyou^
 ||cctime.com/UpLoadFile/201*.gif
+||ccx9f9y.m4nex2jrtn4ccoxu.cyou^
 ||cdn*-*.fux.com/assets/ad*-*.js
 ||cdn-102.statdynamic.com/filter
 ||cdn.brevo.com/js/sdk-loader.js
@@ -167189,7 +167748,6 @@
 ||hhroyznxehzfjmv7p19e4ljl4.cfd^
 ||highperformancecpmnetwork.com^
 ||highperformancegate.com^$popup
-||hirsiz.receptayyiperdogan.top^
 ||hitsprocessor.com^$third-party
 ||hitwebcounter.com^$third-party
 ||hiyksu.karllagerfeldparis.com^
@@ -167901,6 +168459,7 @@
 ||rtb-useast-v4.adxpoint-ms.com^
 ||rtb-useast-v4.blastmedia.site^
 ||rtb-useast-v4.pteamrtbdir.com^
+||rtb-useast.convergeselect.com^
 ||rtb-useast.intellectscoop.com^
 ||rtb-useast.logicalmind.online^
 ||rtb-useast.mediahubserver.com^
@@ -168157,6 +168716,7 @@
 ||static-rtb2.programmatics.net^
 ||static-rtb2.wearethepoint.com^
 ||static-rtb2.wecall-server.com^
+||static.adexpressmarketing.com^
 ||static.audiencedevelopers.com^
 ||static.barcelona-backlinks.es^
 ||static.ceramicartsnetwork.org^
@@ -168208,6 +168768,7 @@
 ||supercounters.com^$third-party
 ||superspeedapp.com^$third-party
 ||svetserialu.*/assets/js/ads.js
+||svirtual.sanviatorperu.edu.pe^
 ||sw88.disneymagicmoments.co.uk^
 ||sw88.disneymagicmoments.co.za^
 ||sw88.nationalgeographicla.com^
@@ -168494,6 +169055,7 @@
 ||wundercounter.com^$third-party
 ||www.digikey.*/lO2Z493J/init.js
 ||www.restopascher.net.jumia.sn^
+||www.suduguu.com/config/$script
 ||www.uzzf.com/skin/know/$script
 ||www.yatu.tv/image/*.gif^$image
 ||www2.citizensclimatelobby.org^
@@ -169042,6 +169604,7 @@
 ||cumilf.com/regarding.asp$script
 ||curiouspatch.com/static/rsoc.js
 ||curiumreborn.phantomstealer.st^
+||customersupport-app.vercel.app^
 ||cxdcn9c.fjshxjs.cn^$third-party
 ||czasdzieci.pl/js/a-d-manager.js
 ||dantocmiennui-log.baotintuc.vn^
@@ -169436,6 +169999,7 @@
 ||jxny.bkwzt6zfx1xg9h1e85pu.cyou^
 ||jxtest.bolecdn.com/player/*.gif
 ||jzo.bb1fm9cu612nz6ro4654h.cyou^
+||jzr35e8fgh.el1encymiu2get.cyou^
 ||kaizenplatform.net^$third-party
 ||kan.cc/statics/abs/scripts/abs.
 ||kaoyan.com/__pub/shop_book.html
@@ -169686,6 +170250,8 @@
 ||moviepilot.de/assets/autotrack-
 ||movies123.pics/addons/partners/
 ||mowplayer.com/media/statistics/
+||mparivahan-chal1an.duckdns.org^
+||mparivahan-support.netlify.app^
 ||mparticle.weather.com/identity/
 ||mrdeepfakes.com/static/js/pu.js
 ||mroprospector.aviationweek.com^
@@ -170237,6 +170803,7 @@
 ||telegraph.prd.api.discomax.com^
 ||tengfun.com/attachment/*/w_1200
 ||terra.com.mx^*/metrics_begin.js
+||test.peperoncinochepassione.it^
 ||tewhwj7745futl2tele7yfqoo4.cfd^
 ||tgp1.brazzersnetwork.com^$popup
 ||thanks.tsubaki-musicschool.com^
@@ -170595,6 +171162,7 @@
 ||6519114.automated.almosafer.com^
 ||66wz.com/data/attachment/portal/
 ||6park.com^$subdocument,badfilter
+||75myro85izl8nb5uhyl7cf21qlh.cfd^
 ||776447822241qk4yjjkrj4mrh1z.cfd^
 ||7vr3bofht26wifq9yq45n1my6x.rest^
 ||85ltu28733cczn175evkqt2vmr5.cfd^
@@ -171789,6 +172357,7 @@
 ||relaymedia.com/ping?$third-party
 ||reliablebanners.com^$third-party
 ||reliablecounter.com^$third-party
+||reliancedigital.amanatgold.work^
 ||repdata.battlecreekenquirer.com^
 ||repdata.lansingstatejournal.com^
 ||repdata.poughkeepsiejournal.com^
@@ -172216,7 +172785,6 @@
 ||twincdn.com/special^$third-party
 ||twitter.com^$removeparam=ref_url
 ||txzqw.me/attachment88txzqw/*.gif
-||u1z691xi7h.mmr1i2brovy5toe6.cfd^
 ||ubmwua.maisonsetappartements.fr^
 ||udn.com/mall/cus/cat/OutWebAd.do
 ||uefa.com/imgml/uefacom/sponsors/
@@ -172239,6 +172807,7 @@
 ||utiq.larepubliquedespyrenees.fr^
 ||uu24.c9utvtrg3pcpxwoee8ity.cyou^
 ||uuk6x.33euh37v49itgkymlumm.cyou^
+||uvox4ympzwl.zzw5ne445jczxp.cyou^
 ||uwz7l3c.62epx4fjt3xgtgif3b.cyou^
 ||uybki.8prvx1lf9br7rzo1opx7c.cfd^
 ||v*-be-pack.pglstatp-toutiao.com^
@@ -172377,6 +172946,7 @@
 ||*/main.js|$script,domain=9gag.com
 ||123link.pw/js/full-page-script.js
 ||1373837704.rsc.cdn77.org/flash.js
+||14-0-204-188.static.pccw-hkt.com^
 ||158.69.120.31/assets/77-LUCKS.gif
 ||15min.lt/cached/tgif$~third-party
 ||168ora.hu/data/Bannerek/ads_*.gif
@@ -172415,6 +172985,7 @@
 ||84trj.cjv8ccrg2jgp4jti3itgbm.cfd^
 ||859ywum32.1n2o5jcnh778xxqfz4.cfd^
 ||88liu.com/data/attachment/portal/
+||8mk7ixmcwmnxbnr5xxuookzgctr.rest^
 ||8se.me/service/assets/core-state.
 ||8voyzzf4x84znnwl4bxp3tiuuw6t.cfd^
 ||8xykxu7.jfgrpuy5f326nlcovcg.cyou^
@@ -173542,6 +174113,7 @@
 ||star-history.com/assets/sponsors/
 ||stat.doktorarbeit-ghostwriter.de^
 ||static.funshion.com/*/common/log/
+||static.thoroughbreddailynews.com^
 ||static.tohomh123.com/js/funasd.js
 ||static.zongheng.com^*/ad_click.js
 ||statistiche-free.com^$third-party
@@ -173852,6 +174424,7 @@
 ||777partner.com^$script,third-party
 ||82meu8tr.f8pt84u4klm9mxnb6el.cyou^
 ||82rvpn.fpqzqrw4fjoor2lqiny3l.cyou^
+||84wttfjvg1yh.lu3exihlt1qokof.cyou^
 ||88448.com/images/appkai980x100.gif
 ||8mrmb8n1z2zowboufw7ohyo2z9hjg.cfd^
 ||8tfuvqyg24tinqu1eu5tib9fcenoh.cfd^
@@ -174091,9 +174664,12 @@
 ||ct.itbusinessedge.com^$third-party
 ||ctyt4.xxu6lgh75rfq6xttz4qni7.cyou^
 ||cu2tz56q4i.iom7zehwzmq7rvzfz.cyou^
+||cu6ym.ngtciyiuynleym5x57pfoz.cyou^
+||cul54n.bz7plzywlwbuhpf2eqcle.cyou^
 ||cumbersomeexpressingimplement.com^
 ||customerconversio.com^$third-party
 ||customerevents.dradis.netflix.com^
+||cuupekjz.fcintbx457o543gutm5.cyou^
 ||cwgpmf.mwxl13ezkz6wctmhj7b4y.cyou^
 ||d2.yingyongge.com/*?*&$subdocument
 ||d3qxef4rp70elm.cloudfront.net/m.js
@@ -174787,6 +175363,7 @@
 ||te4h.ru/wp-content/uploads/elbnpo.
 ||technical-service.net^$third-party
 ||techporn.ph/wp-content/uploads/Ad-
+||telegram-porn.com/js/onclick-ad.js
 ||teluguwebsite.com/MeeruTelugaa.gif
 ||temp-mail.org/images/site-banners/
 ||test.customers.instacartemail.com^
@@ -174879,6 +175456,7 @@
 ||truehits1.gits.net.th^$third-party
 ||truehits3.gits.net.th^$third-party
 ||trusted-web-seal.cybertrust.ne.jp^
+||tweakz-dream-launcher.lovable.app^
 ||twitch.com^$removeparam=tt_content
 ||u2zbq2.o3b4vj8j4ubecrvk91h3b.cyou^
 ||u5.k1xw3m4v2mnjml7jiq7z1utu2.cyou^
@@ -174955,6 +175533,7 @@
 ||y.ex7ql1xjyfhmp6wk7klkv1tot6.cyou^
 ||yandex.com/ads/$domain=playhop.com
 ||ybc.poyobfz1i6kpgxcv6t92ux32.cyou^
+||ybywz.f3q7o6mveyb6ye59b8ehr3.cyou^
 ||ychk4uf7rp.96frpqxyo29998hrz.cyou^
 ||ycy.frh6o16rvwvj2n1tpzy179fh.cyou^
 ||ydstatic.com/fanyi/fanyi-ad-place/
@@ -175305,6 +175884,7 @@
 ||februaryinjectionproudly.com^$popup
 ||federatedcompute-pa.googleapis.com^
 ||fedsr.us/streamfun-locker.js$script
+||feishu01.tos-cn-beijing.volces.com^
 ||fetishshrine.com/js/customscript.js
 ||ffpvy3jqupc4rinuukf9f9mx416zx.rest^
 ||fhcmeiju.com/template/DYXS2/html/1.
@@ -175697,6 +176277,7 @@
 ||pussy.org^$subdocument,~third-party
 ||q.11ghqextfougerengtx5gyueby4.cyou^
 ||q.zil2g6u3191ot22861nh5hp5715.cyou^
+||q359zeglcpjih2i.77l81wtfpj2wuj.cfd^
 ||qhimgs4.com/*.gif$domain=hdmoli.com
 ||qhimgs4.com/t01d8315ddb1a5adcce.gif
 ||qidian.qpic.cn/qidian_common/$image
@@ -175975,6 +176556,7 @@
 ||wysokomazowiecki24.pl/images/*baner
 ||xchina.*/service/assets/core-state.
 ||xiaohongshu.com^$removeparam=appuid
+||xiaozzz.oss-me-east-1.aliyuncs.com^
 ||xinhuanet.com/jjimages/jc/js/fla.js
 ||xml-eu-v4.clearbidtechnologies.com^
 ||xn--2qux23cwrdmnaz3gj3w.xn--fiqs8s^
@@ -176013,6 +176595,7 @@
 ||2u83py.hit4le4oezzyywvx2m51nbz.cyou^
 ||2v247j25p15kw.wu5fyol71lmrpftq.cyou^
 ||2vfpjcpy351cwug.63xr7vjq6v9xhp.cyou^
+||2w616re2rb.hi5tb5z3e1942c9hepo.cyou^
 ||2wygltrjq1.h79xho6zgijze24hv94.cyou^
 ||3987.com/statics/tow_skin/new_img/20
 ||3zejeiumv6py5ru6fujkcjpfrep8g9e.cfd^
@@ -176033,6 +176616,7 @@
 ||93.105.205.92.host.secureserver.net^
 ||9b6z324iy1zjr.jl8m7gvnqnfi2m43.cyou^
 ||9biuwciuo2h6j7.piz377pfkeox4qk.cyou^
+||9cvxhrwymjul.6vmz7jx1quhexn32v.cyou^
 ||9eqrt9m.o4ow98cbhnn3m2lgrxq1i9.cyou^
 ||9f3.fiqolvmbw4y5ve7itmp4gz7qmf.cyou^
 ||9fit2wycor8.bcf64ymzrjzj227h6t.cyou^
@@ -177604,6 +178188,7 @@
 ||assets.yumpu.com/release/*/tracking.js
 ||atlasfiles.com^*/sp3_ep.js$third-party
 ||autoimg.cn/club/v1Content/images/young
+||autoimmunedisease-healingyourbody.com^
 ||automotive.autodeskcommunications.com^
 ||azureedge.net/wp-content/uploads/*-AD0
 ||babepedia.com/iStripper-poppingModels/
@@ -177682,6 +178267,7 @@
 ||cpbl-elta.cdn.hinet.net/web/images/ad_
 ||crayfish.portbanecottagelochtay.co.uk^
 ||css-load.com^$document,popup,badfilter
+||customer-support-official.netlify.app^
 ||cutegurlz.com/promos-royal-slider/aff/
 ||cybernetentertainment.com^$third-party
 ||d1f1eryiqyjs0r.cloudfront.net^*/track.
@@ -177720,6 +178306,7 @@
 ||eastday.com/jscss/v4/js/lib/DSPload.js
 ||ebh37l79ei85.2c6gj97t1cgn2ltv95m.cyou^
 ||ebis-tracking.shinyokohama-beauty.com^
+||ebq8h68yztr4v.gktur2ogzju65ppmwl.cyou^
 ||eeby8ge5n69.fvluyczy4t2mtloqblry.cyou^
 ||efxug6owqjcb3.2uh93glo6t75oicko3.cyou^
 ||engage.informaconstructionmarkets.com^
@@ -178130,6 +178717,7 @@
 ||youtube-nocookie.com/api/stats/atr?ns=
 ||youtubekids.com/youtubei/v1/log_event?
 ||yt6k33.x3xxm8i5h935ryubgpyc3b1kv.cyou^
+||yu.nimhuh2kltgnomwpir9lnr1e4uq5j.cyou^
 ||yuc8w9rvobiww1wlj.u7q79l7inf4jxr.cyou^
 ||yun.zboc8e253oinom4tc5nxrwczy3mc.cyou^
 ||yv35hqzrb8.fnljh66p79jc8gi6hric6.cyou^
@@ -178492,6 +179080,7 @@
 ||ondigitalocean.app/*^phone=+1-$document
 ||ondigitalocean.app/insight-analytics.js
 ||online.wsj.com/javascript/abm.js$script
+||onlymodels.ams3.digitaloceanspaces.com^
 ||optimierung-der-website.de^$third-party
 ||pages.maritimeintelligence.informa.com^
 ||pastedownload.com/template/nova/js/adb/
@@ -178771,6 +179360,7 @@
 ||9pix81z88zgwz5x4vgybngofjlhzq2rvu92.cfd^
 ||9tpi9eh2.m5znw75xlt1kkrvh4ki1jw3j4.cyou^
 ||9v69lf83yoiqtm8.h3btw6r6728cfqn313.cyou^
+||9v7t8obk1tuq59ykq.rc2ku2f11pol6yce.cyou^
 ||9wmy9.iqjh32nrfhguxpucqo4ro7hr9vyg.cyou^
 ||9ww.h5xz4c5mj2f833n448nebgoq531jwb.cyou^
 ||a2zapk.com^$script,third-party,badfilter
@@ -178903,6 +179493,7 @@
 ||error-report.com^$domain=nemzetisport.hu
 ||error-report.com^$domain=uppercutmma.com
 ||error-report.com^$domain=whowhatwear.com
+||esignatures.sfo3.digitaloceanspaces.com^
 ||essentiallysports.com/growth/engagement/
 ||exporntoons.net/static/players/*/vast.js
 ||facebook.com^$removeparam=action_history
@@ -178987,6 +179578,7 @@
 ||k2e9u7.ukclugv21zero4vfwq6tz64wpue.cyou^
 ||k2oez6.om7jm29izqk8wtfp2uzgiecxe2o.cyou^
 ||k3lu4jt5.y814vfu5uenqwo7cbjml71lcg.cyou^
+||k3y78lc1fe1i5.jk37rf82tchgwfxwxec3.cyou^
 ||k4jf249qq1.ynx1f66v5trpiumu1orcbcm.cyou^
 ||k5.levit8mzhwt4yk9nbwz1bfbw8h55exl.cyou^
 ||k5ij14j54iqlpzr.olio4n1jxvcntcw867.cyou^
@@ -179747,6 +180339,7 @@
 ||3mvhb1o5iy4pxuxwvg.1nu49ifwrp2v88t4y.cyou^
 ||3qi293z2ox.jun83rrctqtzouhpe7hjpupzbe.cfd^
 ||6080.tv/public/js/m/uaredirectformobile.js
+||628phxf4c1j6tcc7pbg7be2kbxui724li9zo.rest^
 ||6who4to62x56k6.w16flzftb66fmilzr1y7b.cyou^
 ||92e1z4.7uyvu4mnminx9ninzng641ngz6otw.cyou^
 ||93819zqt6epxrhz2tv15p.zf97x7hgi8gm8u.cyou^
@@ -179929,6 +180522,7 @@
 ||izismile.com/uploads/izismile.com/banners/
 ||jamaicaobserver.com/images/FMC_BizWrap.jpg
 ||jianhuadaily.com/wp-content/plugins/popup-
+||jmpcguhbcnxmhipe8cb9plmogh4o42u53mm1.rest^
 ||johojima.com/wp-content/uploads/*/bn_*.jpg
 ||jscrambler.com^$script,domain=airfrance.fr
 ||kgimg.com/public/root//images/hardware.jpg
@@ -179940,6 +180534,7 @@
 ||lcurn1bc22nmet8.lll98g9ok2oymzifu89b.cyou^
 ||leak.sx/fag/style/abdetector.style.min.css
 ||leet61t2.hprvwf66vvr5kbc7ztgf17kelvc.cyou^
+||lfhuz1g5ejtr66y.c8tn9uov22kqy1mzrtv1.cyou^
 ||lianyexiuchang.cc/img/2f2372e9bf205df0.png
 ||lianyexiuchang.cc/img/97da89108eb659fc.gif
 ||liaoxuefeng.com/files/attachments/00144*/0
@@ -180154,6 +180749,7 @@
 ||52che.com/NewLocal/TemplateHtml/headflash1_
 ||53z8qvgw8894he7znoert74jn3v1t1flji1jhk.cfd^
 ||61r.og56qy26r2x68excokix1b9p8cyrkux7n.cyou^
+||6x.zvxkxz4jnvqzo3c2qqgipzw5634rxlz6mf.cyou^
 ||6xmgu8ocyqj9ujfv8vbqv.y6c6518mol6ye73.cyou^
 ||6z1qeb3o598p93qt21w5q.pzpnxtmh1rvb944.cyou^
 ||92kvgl8w8vc1gxl1fiw3thhxww235ri8cl5wm.rest^
@@ -180322,6 +180918,7 @@
 ||guitarworld.com^$csp=script-src-attr 'none'
 ||h6molxiof99wbx7bje1ui.5wpumbu8c81hhvn.cyou^
 ||h7rlkmq.z7mi454fi9wok9x23gpn6o7lpiyth.cyou^
+||h8m2withjpcelx841o.z74xn3kolihn49e79t.cyou^
 ||h9oyqup9rc4rjoz8qqny.rmviw5wnktt1jgkr.cyou^
 ||hb.vntsm.com/*/live/$script,redirect=noopjs
 ||healthcentral.com/common/ads/generateads.js
@@ -180378,6 +180975,7 @@
 ||lilm6qkwziy7lx6.cefbtb478qoz9hzblp3oh.cyou^
 ||link1s.com/kiem-tien-mua-sua-cho-con-gai.js
 ||live.bilibili.com^$removeparam=is_room_feed
+||lkp8m.4uh3rrzbof9wzmhp2vm3wjyv43oqtqxp.cfd^
 ||lm-publicities.nyc3.digitaloceanspaces.com^
 ||loudersound.com^$csp=script-src-attr 'none'
 ||lovingsiren.com/wp-content/uploads/*banner.
@@ -180580,6 +181178,7 @@
 ||*/script.min.js|$script,domain=m.inven.co.kr
 ||1339.cf/yuzrmji.js$script,domain=imgnova.xyz
 ||18comic.*/exads-adblock-*/backend_loader.php
+||3v2hff6vl5xzteve.xiyyxcn79h31fi5f4ge41.cyou^
 ||3wrvx4e7wg494yzcg.3j4q5cto91qe7x6xm6c5.cyou^
 ||3wy7rb.cnvoet4mwvm151qyfpirjlvn6ot3v9r.cyou^
 ||51fanli.net/misc/images/invite-v4/banner.gif
@@ -180794,6 +181393,7 @@
 ||picbucks.com/visitScript/$script,third-party
 ||pixfs.net/module/fullPage/dist/ad-full-page.
 ||play-asia.com^$image,subdocument,third-party
+||pleasephone.oss-ap-northeast-1.aliyuncs.com^
 ||poontown.net/visitScript/$script,third-party
 ||pornoxo.com/pxo/www/js_*/*.min.js?url=*/out/
 ||prod.event.mwm-asset-manager.mwmwebapis.com^
@@ -180822,6 +181422,7 @@
 ||ssbstream.net/js/jquery/*/jquery-*.min.js?v=
 ||static.android.com.pl/plugins/acp-campaigns/
 ||static.cdnpure.com/www/static/script/prebid-
+||static.cloudflareinsights.com/beacon.$script
 ||static.iqiyi.com/js/common/mars_v.js^$script
 ||static.purexbox.com/javascript/gn/prebid*.js
 ||stats.oilpainting.colorbynumber.veraxen.com^
@@ -180874,6 +181475,7 @@
 ||xopenload.me/wp-content/themes/PsyPlay/nex1.
 ||xz-1507771301.cos.ap-singapore.myqcloud.com^
 ||yigujin.cn/wp-content/themes/Three/js/cebian
+||yy-1511015798.cos.ap-guangzhou.myqcloud.com^
 ||zatnawqy.net/visitScript/$script,third-party
 ||zd518.cn/template/qpg6080/baidufx/baidufx.js
 ||zk7bgg5hv92lw.7gq8uw43vt97ii542rxz3on1.cyou^
@@ -180913,6 +181515,7 @@
 ||arc.msn.com/*/api/selection?placement=*upsell
 ||arigl.com/wp-content/uploads/fbeddc/acbeaf.js
 ||arms-retcode.aliyuncs.com^$removeparam=sample
+||assssqqqs222222233.tos-cn-beijing.volces.com^
 ||azad.co/wp-content/uploads/*/namecheap-ad.gif
 ||baidu.com/static/ecom/js/wise/home/nativeAds_
 ||baitoru.com/pu/js/2017/adobe_send_tracking.js
@@ -181039,6 +181642,7 @@
 ||kejiwanjia.com/wp-content/uploads/*/1040x100.
 ||komikcast05.com/wp-content/uploads/*gif$image
 ||kuazhi.com/zb_users/plugin/allshow/js/main.js
+||lai-1451610695.cos.ap-guangzhou.myqcloud.com^
 ||leetcode.com/api/banner/qd-submission-banner/
 ||libs.platform.californiatimes.com/meteringjs/
 ||linkbabes.com/visitScript/$script,third-party
@@ -181151,6 +181755,8 @@
 ||weather-community-drcn.weather.dbankcloud.cn^
 ||web-ivcbrasil-tag.s3.us-west-2.amazonaws.com^
 ||wh7.gvc2uq3qnzu5lr6n2x4qgqoxxt29tgf76zg.cyou^
+||wi7pxype777yn4qmqze.qcftmq9je5v9u8ne94p.cyou^
+||wj6c8ffv1.cf8b8bv8q99wv3ljbjkiipt5ju54c.cyou^
 ||wje3ct.m3u1ftc38x74ytrz9cop53fh94n8u9h4.cyou^
 ||wkzkzrljw8cwfhvxozk5.n1nnwoo665q5r982xh2.cfd^
 ||wp.com/banners.$domain=nudepicturearchive.com
@@ -181257,6 +181863,7 @@
 ||events-collector-dataplatform.action-media.ru^
 ||experianmarketingservices.digital^$third-party
 ||fapdick.com/templates/FapDick/images/premseexx
+||fb6ku4g.1u8e7rf6wrj2hryxljt7c98beiu322h6.cyou^
 ||fbmo1lfc9z9if8pq3k9jk.nbqtxkctqz9lqxyzby.cyou^
 ||fcm5kum7vbo.2pjcu7277jkcx67orn1qqkn6kelc.cyou^
 ||fe7wk7tihrbgj.em7gh6j5ywry8u23xq7p1bjmub.cyou^
@@ -181540,6 +182147,7 @@
 ||highlights.legaseriea.it^$referrerpolicy=origin
 ||hll912-1484535448.cos.ap-hongkong.myqcloud.com^
 ||homesandgardens.com^$csp=script-src-attr 'none'
+||host-195-103-203-106.business.telecomitalia.it^
 ||hsyipos.com/template/mxone/html_tplmx/vod/*.gif
 ||html-load.com^$script,domain=androidcentral.com
 ||html-load.com^$script,domain=onlineradiobox.com
@@ -181975,6 +182583,7 @@
 ||dynacrems.wp.pl/staticad/$replace=/.+//,important
 ||e-katalog.pl/*.php?idb_=$subdocument,~third-party
 ||easteat.com/templets/default/images/media-top.png
+||ecosquid-usell-images.s3.us-east-2.amazonaws.com^
 ||enporn.org/system/theme/AnyPorn/js/popcode.min.js
 ||epimenidis.in.gr/shopflix/widget.php$domain=in.gr
 ||error-report.com^$domain=dictionary.cambridge.org
@@ -182521,6 +183130,7 @@
 ||pornhd.com/connect/stat^$redirect=nooptext,important
 ||practicequiz.com/responsive/plugins/detectAdBlock.js
 ||prod.tahoe-analytics.publishers.advertising.a2z.com^
+||public-app-download.s3.ap-southeast-1.amazonaws.com^
 ||publisher-services.amazon.dev/v1/recordVendorsLoaded
 ||qaynarinfo.az/theme/frontend/q/style/default/banner/
 ||randalls.com/abs/pub/xapi/search/sponsored-carousel?
@@ -182551,6 +183161,7 @@
 ||urlshortpro.com/wp-content/plugins/adblock-detector/
 ||walmartcareerswithamission.com/px/PXcfrcFEfA/init.js
 ||wrestling-online.com/News/wp-content/uploads/bg*.jpg
+||www-connect-secure-wellcfargo.sekolahkejarpaket.com^
 ||zefoy.com/assets/89f614a5c6751bbc2a7045cfaa8a1a48.js
 ||zoukankan.com^$csp=script-src 'self' * 'unsafe-eval'
 ||zx123.cn/templates/zx123cs/theme-2015/js/right_xh.js
@@ -182577,7 +183188,6 @@
 ||audiosexstories.net/wp-content/uploads/sam-pro-images
 ||aulart.com/wp-admin/admin-ajax.php?data_send=pageView
 ||ax1x.com^$domain=caibaojian.com|hktvyb.com|zzvips.com
-||blah-restrictions-nicholas-totally.trycloudflare.com^
 ||bp.blogspot.com/*-300x250.$domain=myreadingmanga.info
 ||byvngx98ssphwzkrrtsjhnbyz5zss81dxygxvlqd05.com^$popup
 ||caoporn.com/templates/frontend/dark-blue/js/caoaa5.js
@@ -182931,6 +183541,7 @@
 ||walmartimages.com/dfw/4ff9c6c9-d9a0/$domain=walmart.com
 ||winporn.*/templates/base_master/js/jquery.shows2.min.js
 ||wnacg.com/game/$image,redirect=1x1.gif,domain=wnacg.com
+||www999999asgasg-1327129302.cos.ap-chengdu.myqcloud.com^
 ||yeptube.*/templates/base_master/js/jquery.shows2.min.js
 ||yfsp.tv/app/*.js$replace=/this\.shouldSkipAds\|\|/!0||/
 ||yotta.scrolller.com^$image,redirect=1x1-transparent.gif
@@ -182938,6 +183549,7 @@
 ||zff.co/Webservices/jsParseLinks.aspx$script,third-party
 ||zillowstatic.com/contact-pixel/$image,domain=zillow.com
 |https://$script,3p,xhr,domain=video-download.co,badfilter
+|https://$third-party,script,domain=washai.net|suduguu.com
 ||111.90.159.132/wp-content/plugins/catfish-advert-banner/
 ||127.net/2018/08/15/71ee02b5b61c4090b3ce0116306596c2.jpeg
 ||1905.com/data/js/*.json?pwd=*.shtml&rand=$xmlhttprequest
@@ -183054,6 +183666,7 @@
 ||dzxxxg6ij9u99.cloudfront.net/wb.js$script,domain=cwtv.com
 ||embed.sendtonews.com^$3p,badfilter,domain=miamiherald.com
 ||event-log-api-data-platform-data-lake-prod.gryphline.com^
+||f3i5-0g49bgn-3h95-1324992141.cos.ap-jakarta.myqcloud.com^
 ||filmdaily.co/wp-content/uploads/*/bovegas-banner-5500.jpg
 ||folha.uol.com.br/folha/furniture/paywall/loader.js$script
 ||freedidi.com/wp-content/plugins/abn-wall/assets/abn-wall.
@@ -183767,6 +184380,7 @@
 ||miguvideo.com/mgs/common/miguplayerPlugins/prd/WWWggView.js^$script
 ||mssl.fwmrm.net/libs/adm/*/AdManager.js$domain=eurosport.*,important
 ||older-women-porn.com/black-credit-71cc^$domain=older-women-porn.com
+||ossantl.my.id/wp-content/plugins/membership/assets/js/float-over.js
 ||popkulturowykociolek.pl/wp-content/uploads/*/*/*-Baner-Reklama.webp
 ||realsrv.com/ad-provider.js$script,redirect=noopjs,domain=aznude.com
 ||reklama.shinden.eu/adpeeps.php$redirect=noopframe,domain=shinden.pl
@@ -185533,7 +186147,7 @@
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,important,domain=urochsunloath.com|35volitantplimsoles5.com|antecoxalbobbing1010.com|cyamidpulverulence530.com|guidon40hyporadius9.com|housecardsummerbutton.com|un-block-voe.net|voeunblk.com|voeunbl0ck.com|voeunblock2.com|voeunblock.com|voe-unblock.*|voe.sx|phenomenalityuniform.com|kathleenmemberhistory.com|paulkitchendark.com|edwardarriveoften.com|lukecomparetwo.com|kennethofficialitem.com|jamiesamewalk.com|johntryopen.com|morganoperationface.com|jayservicestuff.com|heatherdiscussionwhen.com|robertplacespace.com|alleneconomicmatter.com|josephseveralconcern.com|donaldlineelse.com|bethshouldercan.com|lisatrialidea.com|jessicaglassauthor.com|evelynthankregion.com|lorimuchbenefit.com|susanhavekeep.com|thomasalthoughhear.com|zacharycollectionmight.com|richardstorehalf.com|kimberlyonlocal.com|toddpartneranimal.com|jamessoundcost.com|brittneystandardwestern.com|sandratableother.com|robertordercharacter.com|maxfinishseveral.com|alejandrocenturyoil.com|heatherwholeinvolve.com|kristiesoundsimply.com|adrianmissionminute.com|nathanfromsubject.com|jennifercertaindevelopment.com|richardsignfish.com|sarahnewspaperbeat.com|diananatureforeign.com|jonathansociallike.com|mariatheserepublican.com|johnalwayssame.com|kellywhatcould.com|jilliandescribecompany.com|lukesitturn.com|mikaylaarealike.com|christopheruntilpoint.com|walterprettytheir.com|crystaltreatmenteast.com|lauradaydo.com|lancewhosedifficult.com|dianaavoidthey.com|jefferycontrolmodel.com|jessicaclearout.com|marissasharecareer.com|ianrequireadult.com|charlestoughrace.com|timmaybealready.com|richardquestionbuilding.com|charlessheimprove.com|brittanyaheadnew.com|maryspecialwatch.com|benjaminreducecommunity.com|nicholasbreakplan.com|rebeccasciencestreet.com|claireguessthousand.com|brittanytotalunder.com
 ||html-load.com^$important,domain=picksandparlays.net|ranking.net|motor-talk.de|373news.com|northantstelegraph.co.uk|tavovaikas.lt|agriculture.com|travelandleisure.com|learnreligions.com|verywellhealth.com|statecollege.com|dayspedia.com|aussieaudiomart.com|ukaudiomart.com|usaudiomart.com|canuckaudiomart.com|thestreet.com|kurashiru.com|micechat.com|seriouseats.com|followfollow.com|financialpost.com|vancouversun.com|driving.ca|theprovince.com|calgaryherald.com|edmontonsun.com|athlonsports.com|leaderpost.com|thestarphoenix.com|parade.com|elnacional.cat|livescience.com|torontosun.com|robbreport.com|thelayoff.com|preventionrd.com|meteo60.fr|cybertruckownersclub.com|jlwranglerforums.com|yorkshirepost.co.uk|ontariofarmer.com|all-nationz.com|broncosportforum.com|deltiasgaming.com|taycanforum.com|urbandictionary.com|lfpress.com|4runner6g.com|f150gen14.com|mavericktruckclub.com|tacoma4g.com|windowscentral.com|tomshardware.com|androidcentral.com|avnetwork.com|bikeperfect.com|cinemablend.com|countrylife.co.uk|creativebloq.com|cyclingnews.com|cyclingweekly.com|decanter.com|digitalcameraworld.com|discover.futureplc.com|fitandwell.com|fourfourtwo.com|gamesradar.com|golfmonthly.com|guitarworld.com|homebuilding.co.uk|homesandgardens.com|idealhome.co.uk|imore.com|itpro.com|kiplinger.com|laptopmag.com|livescience.com|livingetc.com|loudersound.com|marieclaire.co.uk|marieclaire.com|moneyweek.com|pcgamer.com|space.com|t3.com|techradar.com|theweek.com|tomsguide.com|tvtechnology.com|wallpaper.com|whathifi.com|whattowatch.com|whowhatwear.com|womanandhome.com|wielerflits.nl|advnture.com|weeronline.nl|fufuskitchen.com|gamebanana.com|gentosha-go.com|gearjunkie.com|artnews.com|trucs-et-astuces.co|pakkotoisto.com|walesonline.co.uk|przegladsportowy.onet.pl|techwiser.com|gamingbible.com|manchestereveningnews.co.uk|netvasco.com.br|people.com|keizai.biz|chamsko.pl|gamejksokuhou.com|echo24.de|reverso.net|thenation.com|express.co.uk
 
-! ===== 元素隐藏与页面清理（80698 条）=====
+! ===== 元素隐藏与页面清理（80739 条）=====
 ##oxk
 ###ad6
 ##a-ad
@@ -200094,7 +200708,6 @@ gotvach.bg###artvert
 gq.com#@#.pub_728x90
 gram.pl##.wtg-height
 grammica.com###AT-GR
-gtahub.st##.gt-prose
 guancha.cn###ewm_app
 gulfnews.com##.-U-T1
 gulfnews.com##.GGlm6
@@ -200594,6 +201207,8 @@ xanim.az###myrekopen
 xfree.com##.cls-prbn
 xgp.pl###screeningBg
 xgrb.cn##.d_2016_ggw
+xgroovy.com###headMA
+xgroovy.com###headMB
 xhamster.com##.wio-p
 xia1ge.com##.wsappad
 xiaolz.cn###masonry2
@@ -206091,6 +206706,7 @@ fap-nation.com###block-2
 fapfolder.club##.hbanner
 fapgoat.com##.stage__cta
 fapnado.xxx##.hqb-topbar
+fapnado.xxx##[id^="ntv"]
 fappis.com##.cnt > .ifrm
 fichier.net#@##contentAd
 fifetoday.co.uk##.iehxDO
@@ -206516,6 +207132,7 @@ mydrivers.com##.vwE9JmqU
 mydrivers.com##.yTv3AMqP
 mylivesocial.com##.bgimg
 myshows.me##.adsbygoogle
+namethatporn.com###pstsd
 napolitoday.it#@#.textAd
 nba.com###scores-page-ad
 ndtv.com###right-ad-slot
@@ -208081,6 +208698,7 @@ microsip.org##.mc-ab-root
 mid-day.com##.add-300x250
 mid-day.com##.add-970x250
 miercn.com##.show-img-box
+mikanani.me##.yz-home__ad
 milffox.com###advertising
 milffuck.fun###spotholder
 mindmegette.hu##.ad.inter
@@ -209273,6 +209891,7 @@ familyporn.tv###player_adv
 fanlesstech.com###footer-1
 fanyi.baidu.com###app-read
 fapality.com##.nativeaside
+fapnado.xxx##.asgivb-layer
 farmacoecura.it###adv_side
 farmacoecura.it###minihead
 farminguk.com###newsadvert
@@ -213640,6 +214259,7 @@ baidu.com##.v-s-tuiguang-wrap
 baidu.com#@#div[class*="ads"]
 baijiahao.baidu.com##.openImg
 baixing.com##.guide-video-app
+bakues.az##aside[class*="ad"]
 bangkokpost.com##.ads-related
 banglanews24.com###welcome-ad
 bankbazaar.com##[height="80"]
@@ -214513,6 +215133,7 @@ primeaudio.org##.zeen-da-wrap
 printweek.in###div-button1-ad
 promodj.com###overlaybranding
 promodj.com##.banner_carousel
+prosettings.net##.pro-feature
 proxyium.com###proxyscrape_ad
 prydwen.gg##[class*="promo-"]
 psgonline.pl##.jl_ads_section
@@ -215444,6 +216065,7 @@ fandom.com##.top-ads-container
 fanipogody.pl###oa_placeholder
 fantrax.com##.placeholder--300
 fap-nation.com##.pleasant-look
+fapnado.com##.text_link_holder
 fapnado.xxx##.text_link_holder
 fark.com##.top_right_container
 farmersjournal.ie##.position2C
@@ -217383,6 +218005,7 @@ picazor.com##a[href="/livesex"]
 pickmypostcode.com###v-aside-rb
 pikalytics.com###pokedex-top-ad
 pirlotv.tv###ad_overlay_content
+pixhost.cc##aside[class$="-ad"]
 pixlr.com##body > .pro-app-wrap
 pizzint.watch##.inset-x-0.fixed
 plagiarismchecker.co###afterbox
@@ -220293,6 +220916,7 @@ techspot.com##.downText > a > div
 techterms.com,slang.net##.adBotLB
 techviral.net##.code-block-center
 techzim.co.zw##.special-container
+telegram-porn.com##.affiliate-cta
 telegraph.co.uk##.commercial-unit
 telgramz.com##.tgsearch-advertise
 telugupeople.com##td[width="300"]
@@ -220393,6 +221017,7 @@ verdirectotv.com##div[id^="capa"]
 verizonwireless.com#@#.contentAds
 videojav.com##.underplayer_banner
 vijesti.me##.newsWrap + .v-slider
+viper.to###ad_global_below_navbar
 vod.pl,player.pl#@#.adv_container
 voiceoverherald.com##.vrds-widget
 wagnardmobile.com###block-block-3
@@ -220882,6 +221507,7 @@ facileporno.com##.hidden-under-920
 fakti.bg##video-banner[ad-tag-url]
 fandom.com##div[class^="aff-unit"]
 fapnado.*##div[class*="pause-ad-"]
+fapnado.com,fapnado.xxx##.nav-cams
 fapnado.com,young-sexy.com##.popup
 faponic.com##div[class^="undrezz"]
 fastindianporn.com##.right-bl-wrap
@@ -221071,7 +221697,6 @@ investorgain.com##.mainLeaderboard
 ip-address.org##ins[id^="aswift_"]
 iplaysoft.com###section_postbanner
 iptv.playtorrio.xyz###welcomePromo
-iqiyi.com##a[href^="https://ads."]
 iqiyi.com##div[class^=style_toApp]
 isitdownrightnow.com###commentstop
 islamicfinder.org###sky-scraper-ad
@@ -221596,6 +222221,7 @@ tongxiang.net##.x15sdv.display_3_3
 topographic-map.com##.moduleAmazon
 trakt.tv###huckster-desktop-bottom
 tranny.one##nav > span.for-desktop
+trashreality.com##.zblurb > .table
 tribuna.com##body {overflow:auto;}
 tribuneindia.com##.fixed-ad-bottom
 trumparea.com##.advertisement-list
@@ -223278,6 +223904,7 @@ fanyi.baidu.com##.trans-side-ad-wrap
 fap-nation.com##div[id^="ai_widget"]
 fapality.com##.fluid_next_video_left
 fapfolder.club##.global-promo-banner
+faptor.com,trashreality.com##.dblock
 feed.baidu.com##a[data-type="ec_ad"]
 filecrypt.co##a[target="_new"] > img
 filerice.com##+js(no-window-open-if)
@@ -230772,7 +231399,6 @@ estudyme.com#@#ins.adsbygoogle[data-ad-slot]
 ettoday.net##.content-container > .iframe-ad
 eurogirlsescort.com##.js-stt-click > picture
 europixhd.pro,topeuropix.*##a[id^="MyAdsId"]
-exeygo.com##+js(prevent-fetch, mode:no-cors)
 exeygo.com#@#ins.adsbygoogle[data-ad-client]
 expressen.se##.ad-slot:not(#style_important)
 exxen.com#%#//scriptlet("prevent-fab-3.2.0")
@@ -230785,6 +231411,7 @@ fandom.com##.featured-video-player-container
 fandom.com##.top_leaderboard-odyssey-wrapper
 fandomwire.com##div:has(> [data-openweb-ad])
 fapnado.com##a[href^="https://go.gsrv.dev/"]
+fapnado.com,fapnado.xxx##.nav-play-sex-games
 farmersjournal.ie###farmersmarket-embed-code
 faroutmagazine.co.uk##.widget_grv_mpu_widget
 fashionunited.*#?#.adunitContainer:upward(3)
@@ -231577,6 +232204,7 @@ ebd.cda.pl##+js(no-window-open-if, 0, cda.pl)
 economictimes.indiatimes.com##.vdo_ai_can_ani
 edclub.com,typingclub.com##div[id^="adslot_"]
 egamersworld.com##a[href^="https://geni.us/"]
+elaoffcial.com##.wpsp-ad-blocker-alert-active
 electrek.co##.post-content > div[class^="th"]
 electroniclinic.com##a[rel="sponsored"] > img
 eol.cn,firefoxchina.cn,site.baidu.com##.popup
@@ -231782,6 +232410,7 @@ mail.yahoo.com##[data-test-id^="taboola-ad-"]
 maketecheasier.com##[id^="MTE_in_content_ad"]
 manga.bilibili.com##div[class*="_newCharge_"]
 manhuarmmtl.com##+js(prevent-fetch, _adcheck)
+maxcheaters.com##+js(no-setTimeout-if, check)
 memeburn.com,ventureburn.com###site > #fadeMe
 mensxp.com###section_WhatsHot > div:not([id])
 mensxp.com##a[onclick*="mensxp.com//asddjm/"]
@@ -233164,6 +233793,7 @@ fantasyfootballscout.co.uk##div[class$="-call"]
 fantasygames.nascar.com##.larger-banner-wrapper
 fapnado.com##a[href^="https://tsyndicate.com/"]
 fapnado.xxx##.title:contains(/^Advertisement$/)
+fapnado.xxx,trashreality.com##.text_link_holder
 faptor.com#?#center:contains(/^Advertisement$/)
 fijilive.com##div[style][onclick$="redirect()"]
 filecrypt.co##+js(set-constant, YPOP, noopFunc)
@@ -235353,6 +235983,7 @@ findagrave.com##.rounded-pill:contains(Remove Ads)
 flamecomics.xyz##div[class^="Radio_radio_content"]
 flordeloto.site###cookiesbox + div[id][class*=" "]
 fool.com##.special-message > .promoboxAd:upward(1)
+forbes.com##body:style(overflow: auto !important;)
 forums.redflagdeals.com###primisPlayerContainerDiv
 foxtube.com,matureworld.ws##+js(no-window-open-if)
 freakyjolly.com##.sidebar > div.widget_custom_html
@@ -235981,6 +236612,7 @@ bleepingcomputer.com##[href^="https://www.wiz.io/"]
 boke112.com,ruanyifeng.com##a[href^="http://t.cn/"]
 bongdaplus.vn##iframe[src^="http://demo.klick.vn:"]
 bongino.com##div[style^="margin:"] > .ai-attributes
+book.washai.net##+js(set, __novelAdClickRuntime, 1)
 boxthislap.org,unknowncheats.me##img[width="300px"]
 boyfriend.tv##+js(remove-node-text, script, openAd)
 boylov.xyz,boylove.cc,boyloves.fun##.swiper-wrapper
@@ -236070,7 +236702,6 @@ edealinfo.com##+js(abort-current-script, $, fakeAd)
 egao.in#%#//scriptlet('prevent-eval-if', 'checker')
 egyanime.*,egydead.*#$#abort-on-property-write _pop
 ekamus.info##+js(no-setTimeout-if, ins.adsbygoogle)
-elaoffcial.com##+js(no-setTimeout-if, clientHeight)
 elbalad.news##.left-col > div[style="height:300px"]
 eldersweather.com.au###desktop_new_forecast_top_wxh
 electrical-engineering-portal.com##.page-ad-topline
@@ -236839,6 +237470,7 @@ fapello.com##header:style(margin-top: 0 !important;)
 fapello.com#$##wrapper { margin-top: 0 !important; }
 fapeza.com##.navbar:style(margin-top: 0 !important;)
 fapfolder.club##a[href^="https://www.kc4xmp9o.com/"]
+fapnado.xxx,trashreality.com##.fluid_start_container
 fapopedia.net##iframe[src^="https://go.xxxjmp.com/"]
 file-upload.com#%#//scriptlet("prevent-window-open")
 filecrypt.co##.content .window .filltheadblockqueue3
@@ -237602,6 +238234,7 @@ f4splay.vip##+js(remove-attr, data-ads, .player-wrap)
 fapality.com#%#//scriptlet('remove-class', 'popfire')
 fapello.com##iframe[src^="https://www.adxserve.com/"]
 fapeza.com#$#.superberb { display: none !important; }
+fapnado.com,fapnado.xxx,trashreality.com##.hqb-topbar
 fappic.com##+js(set-constant, closeOverlay, noopFunc)
 faptor.com#?#.dblock > center:contains(Advertisement)
 fastadmin.net##.article-section + div .img-responsive
@@ -237720,7 +238353,6 @@ ipadforums.net##.pageContent > div.sectionMain.funbox
 ipleak.net##.details tr[data-tooltip^="A VPN based "]
 iplocation.net###ipAdress + a[class="btn btn-danger"]
 ipon.pl#$#.appAdvContainer { height: 1px!important; }
-iqiyi.com##+js(set, QiyiPlayerProphetData.a.data, {})
 itdog.cn##.col-12 > .card.mb-3[style="padding: 5px;"]
 ithome.com#?#li:-abp-has(> .block a[href*="/lapin."])
 ivi.ru##.ivi-footer ~ div[class] > style + div[class]
@@ -239137,6 +239769,7 @@ interest.co.nz#@#a[href^="https://ad.doubleclick.net/"]
 inverness-courier.co.uk,johnogroat-journal.co.uk##.DMPU
 investing.com##div[class^="outbrain_outbrain-wrapper_"]
 ipacrack.com##+js(abort-on-property-write, checkDomain)
+iqiyi.com##a[href^="https://ads."],#middle_banner_ad_bk
 iqiyi.com##div[class*="commonTips_downloadClientFloat"]
 iseekgirls.com##+js(remove-attr, data-item, a[href=""])
 itopmusic.com##+js(set-constant, jQuery.adblock, false)
@@ -239703,6 +240336,7 @@ f2movies.*##+js(set-constant, document.write, undefined)
 familyporn.tv##+js(remove-node-text, script, popMethods)
 fandom.com#$#json-override isActive false isUnregistered
 fapdick.net##.fstory > div.scont > div.oblozhka + center
+fapnado.com##.col:has(> .thumb > [target="_blank"][rel])
 fdiintelligence.com#?#.undefined:contains(Advertisement)
 fdiintelligence.com#?#.undefined:has-text(Advertisement)
 fetcheveryone.com##+js(remove-node-text, script, ab.php)
@@ -240657,6 +241291,7 @@ mysteel.com#$#body { background-image: none !important; }
 mzh.moegirl.org.cn#?#.n-button__content:contains(在App内打开)
 n.fcd.su##+js(abort-current-script, $, #push-allow-modal)
 namethatporn.com##+js(abort-on-property-write, dataLayer)
+namethatporn.com##body > #content ~ div:not([class],[id])
 namify.tech##.suggestion-rows .suggestion__namify-partner
 nangcuc.cv,nangcuc.*#%#//scriptlet('prevent-window-open')
 naszemma.pl##img[style^="width: 100%; max-width: 970px;"]
@@ -241482,6 +242117,7 @@ techonthenet.com#?#div[class] > p:has-text(Advertisements)
 techtutorialshub.com#$#html { overflow: auto !important; }
 techwalla.com##.component-article-section-jwplayer-wrapper
 teenager365.to##.top:has(> iframe[src^="//a.magsrv.com/"])
+telegram-porn.com##noindex:has(> div.promo-banner-wrapper)
 telexplorer.com.ar##div[class] > div[id] > main[class][id]
 thebaynet.com##a[href="https://www.owingsautomotive.com/"]
 thefightingcock.co.uk##div:has(> div[id]:only-child:empty)
@@ -241804,7 +242440,6 @@ dufree4k.com#$##player_movie { display: block !important; }
 duplichecker.com##[href="https://www.duplichecker.com/gcl"]
 dwgshare.com#$##levelmaxblock { display: none !important; }
 elahmad.org##+js(prevent-fetch, /pahtag\.tech|adsbygoogle/)
-elaoffcial.com##+js(addEventListener-defuser, load, detect)
 electricalstudent.com##.dark-switcher + div[id][class*=" "]
 elisworld.tv#$##adblock-popup { display: none !important; }
 eprice.com.hk##.article__content > div[style*="text-align"]
@@ -242026,6 +242661,7 @@ myiptvforum.com##.notices + div[style="text-align:center;"]
 mypornhere.com##.block-album > .table:has(> .adsbyexoclick)
 mysteel.com##body:style(background-image: none !important;)
 nakedneighbour.com#?#.content > div.block:has(> div.banner)
+namethatporn.com###item_detail_side > div:not([class],[id])
 nanoreview.net###the-app > div[data-nap-disclaimer="exist"]
 nb.zol.com.cn#%#//scriptlet('set-cookie', 'getIsToJd', '1')
 nbc.com##.video-player__overlay.video-player__overlay--mute
@@ -242612,7 +243248,6 @@ indianpornvideos.com##iframe[src^="https://a.vartoken.com/"]
 ipalibrary.me#%#//scriptlet('prevent-fetch', 'gloacmug.net')
 iplark.com##div.search-container > [style='display: block;']
 iplocation.net##.ip-buttons > button[class="btn btn-danger"]
-iqiyi.com##+js(set, Object.prototype.blackscreenDuration, 1)
 iranianuk.com##div[data-actirise-slot]:not(#style_important)
 irishtimes.com##a[href^="https://recruitireland.com/"] > img
 isitdownrightnow.com##.rightdiv > div[class^="ad"]:upward(1)
@@ -242966,6 +243601,7 @@ www.idnes.cz#$#abort-on-property-write Storage.data.evilad05
 x6g.com##ul[role="tabpanel"] > li:has(> a[rel~="sponsored"])
 xiuting.cc###chaptercontent:style(filter: unset !important;)
 xtube.com###xtubePlayer > div[id][class]:not([class^="mhp"])
+xv-ru.com,xvideos.*##+js(set-constant, xv.sda.pp, undefined)
 xxxcinema.tube#$#replace-fetch-response /.*/ '{}' 'ExoClick'
 xxxdan.com##+js(abort-current-script, document.cookie, nasl)
 yachtsmen.eu###page-container > p > a[target="_blank"] > img
@@ -244089,6 +244725,7 @@ pons.com##body div[id^="ad_contentslot"]:not(#style_important)
 popnable.com##.do-margin-top[style="height: 100px!important;"]
 poradnikprzedsiebiorcy.pl##.header-content > .container-slider
 porngames.com##.contentbox:has(> div > center > br:last-child)
+pornhoarder.gd##+js(remove-node-text, script, var p_bs_mobile)
 pornjapan.pro#%#//scriptlet("abort-on-property-read", "openP")
 pornleaks.in#%#//scriptlet("set-constant", "ftuappss", "true")
 pornlore.com#%#//scriptlet('set-constant', 'pre_roll_url', '')
@@ -244498,6 +245135,7 @@ ff14-tools.com#%#//scriptlet('prevent-fetch', 'adm.shinobi.jp')
 filecrypt.cc#%#//scriptlet("set-constant", "FBPOP", "noopFunc")
 filecrypt.co#%#//scriptlet("set-constant", "YPOP2", "noopFunc")
 fileplanet.com#%#//scriptlet('trusted-set-cookie', 'fpis', '1')
+forbes.com###ad-block-detected:style(display: none !important;)
 forum.qrz.ru,life.ru,mastergrad.com,wallpapershome.ru##.adblock
 foxhq.com##+js(addEventListener-defuser, load, crakPopInParams)
 foxnews.com##article[class|="article story"]:has(.sponsored-by)
@@ -245237,6 +245875,8 @@ mypornhere.com##.list-videos > div > .item:has(> .adsbyexoclick)
 naekranie.pl##.main-content > .d-lg-block:has(> .lazy-interiaAd)
 naijavault.com#$##adblock-backdrop { display: none !important; }
 namepros.com,pointblanknews.com,sharktankblog.com##[height="60"]
+namethatporn.com###sidebar > .mmenu:has(> span[rel="sponsored"])
+namethatporn.com###sidebar > .sdbrttl:contains(EXCLUSIVE OFFERS)
 naughtymachinima.com#%#//scriptlet("set-constant", "presrc", "")
 navigator-lxa.mail.com##iframe[src^="//mailderef.mail.com/"] + a
 nba24hnews.com##div[style="font-size: 12px; text-align: center"]
@@ -248360,6 +249000,7 @@ clksz.com##+js(addEventListener-defuser, DOMContentLoaded, /AdBlock/i)
 club386.com##+js(set-constant, td_ad_background_click_link, undefined)
 cnx-software.com##img[alt="Rockchip RK3568/RK3588 and Intel x86 SBCs"]
 coincentral.com##a[href^="https://www.coingecko.com/en/coins/bitcoin"]
+colnect.com##+js(set-constant, CAD.possiblyShowCadBlWarning, noopFunc)
 colombiareports.com,miloserdov.org,mostlyblogging.com###custom_html-14
 comic18j-susu.com,jmcomic-zzz.one,18comic.vip##.web-right-float-button
 comick.app#?#div[class^="xl:pt-0 "] > .py-6:has(> #ads-top:only-child)
@@ -249418,7 +250059,6 @@ circle-sports.com#%#//scriptlet('prevent-setTimeout', 'ad.offsetHeight')
 citytv.com#%#//scriptlet('prevent-xhr', 'get_ad_targets_by_url', 'true')
 clanky.seznam.cz,search.seznam.cz##.Result-ico:not([class="Result-ico"])
 coinglass.com#$#override-property-read Object.prototype.url_ad undefined
-colnect.com##+js(set-constant, CAD.possiblyShowAdblockWarning, noopFunc)
 comick.fun##a[href^="https://comick.app/product/"] > img[alt="affilate"]
 comohoy.com##.widget:has( script[src^="https://grantedpigsunborn.com/"])
 coolgenerator.com##.right-side > div.searchbox:has(> div[id^="adngin-"])
@@ -249702,6 +250342,8 @@ redtube.com,tube8.com,youporn.com##a[class*="gtm-event-header-paidtabs"]
 reelsmunkey.com#%#//scriptlet('set-constant', 'exoJsPop101', 'emptyObj')
 rentola.pl#?#.relative:has(> div[data-ezoic--main-target="placeholder"])
 reporterpb.com.br#%#//scriptlet('set-constant', 'showModal', 'noopFunc')
+rlsbb.ru,rlsbb.cc,rlsbb.to,rlsbb.in##.entry-summary > p:first-child + h3
+rlsbb.ru,rlsbb.cc,rlsbb.to,rlsbb.in##.sidebar > aside.widget_custom_html
 rome2rio.com#$#section.section--columns { margin-top: 50px !important; }
 royalroad.com#%#//scriptlet('trusted-dispatch-event', 'nitroAds.loaded')
 rt.com,entrepreneur.com,siasat.com##div[data-spotim-slot-size="300x250"]
@@ -250890,6 +251532,7 @@ f1ingenerale.com#?#.theiaStickySidebar ~ div.widget:has(div[id^="rtbuzz_"])
 f95zone.to##ul > li:has(> div > a[href^="https://f95zone.to/link-forums/"])
 fapality.com#%#//scriptlet("set-constant", "popunderSettings", "undefined")
 fapmeifyoucan.net#%#//scriptlet('set-cookie', 'fameifyoucandisclamer', '1')
+fapnado.com,fapnado.xxx,some.porn,xcafe.com##.fluid_html_on_pause_container
 fastcompany.com##div[class^="second-scroll-container min-h-[4000px]"]:empty
 fcbarca.com#?#.article__content div[style]:has(> div:contains(/^REKLAMA$/))
 fdrive.cz#%#//scriptlet('set-constant', 'googletag.getVersion', 'trueFunc')
@@ -251450,6 +252093,7 @@ megafile.io##+js(set-constant, replaceContentWithAdBlockerContent, noopFunc)
 megagames.com##+js(abort-current-script, document.createElement, cpmstarAPI)
 memy.pl##div.overflow-hidden:has(> div[style^="min-height:"] > .adsbygoogle)
 meteum.ai#%#//scriptlet('abort-on-stack-trace', 'Promise', 'loadAdvManager')
+mikanani.me###an-list + div[style="margin-top: 10px; margin-bottom: -10px;"]
 milfcaps.com###menu-main-menu > li:has(> a[href="https://theporndude.com/"])
 minecraftpocket-servers.com#?#tbody > tr:has(> td > div.row > div#midadspot)
 mirchi9.com#%#//scriptlet('set-session-storage-item', 'm9_home_lp_ads', '1')
@@ -252238,6 +252882,7 @@ flightradar24.com##.w-full > div.my-4.flex-col:has(> div#pb-slot-fr24-airport)
 flightradar24.com##aside > div:has(> script[src^="https://live.primis.tech/"])
 fmoviesto.cc##+js(abort-on-property-read, Object.prototype.initBrowserSession)
 footybite.to,givemenbastreams.com##+js(abort-current-script, setTimeout, admc)
+forbes.com##.zephr-ad-block-detected-backdrop:style(display: none !important;)
 forum-xiaomi.com##div[style="background: rgba(0, 0, 0, 0.9); display: block;"]
 foxhq.com#%#//scriptlet('prevent-addEventListener', 'load', 'crakPopInParams')
 foxsports.com#%#//scriptlet('m3u-prune', '/\/(vod|live)\/creatives/', '.m3u8')
@@ -253582,6 +254227,7 @@ rd.com##article.article-content > div.post-footer:has(> div#ads-container-single
 redgifs.com#$#div[data-feed-module-type="live-cam"] { display: none !important; }
 riemurasia.net#?##container > div.main-div > div[id]:has(>script[data-adfscript])
 rjno1.com##body #aswift_1:not(#style_important):style(display: block !important;)
+rlsbb.ru,rlsbb.cc,rlsbb.to,rlsbb.in##.entry-summary > p:first-child + h3 + br + a
 romsgames.net##[onclick^="javascript:window.open"][style^="background: #e7fbf6;"]
 ru-clip.com#$##morev { position: absolute !important; left: -3000px !important; }
 rulesofcheaters.net,codinghumans.xyz,rachidscience.com,electricaleasy.com###HTML4
@@ -254998,6 +255644,7 @@ exam58.com##div[style="float: none;  width: 305px; height: 254px; text-align: ce
 extradom.pl#$#.corner-box { position: absolute !important; left: -3000px !important; }
 f4scdn.com,f4stream.com##+js(remove-attr, data-block-adblock, .player-wrap, asap stay)
 famousinternetgirls.com##.video-details ~ div[id^="text-"][class="widget widget_text"]
+fapnado.com,fapnado.xxx,trashreality.com##[class="item"]:has(> [target="_blank"][rel])
 fdrive.cz##+js(abort-on-stack-trace, document.getElementById, /detected[\s\S]*?check/)
 fex.net##.ReactVirtualized__Grid__innerScrollContainer:style(height: auto !important;)
 ff14angler.com#%#//scriptlet('trusted-create-element', 'body', 'div', 'id="aswift_0"')
@@ -256025,6 +256672,7 @@ upfilesgo.com,upfiles.app,falpus.com,fooak.com##+js(set-constant, shouldOpenPopU
 upornia.*,pornclassic.tube,tubepornclassic.com##+js(set-constant, prerollMain, undefined)
 vebma.com#%#//scriptlet('prevent-window-open', '/\.(com|net)\/4\/|teraboxapp|momerybox/')
 vg247.com#$##page-wrapper { background-image: none!important; padding-top: 0!important; }
+viper.to##+js(abort-current-script, Document.prototype.createElement, var pick = banners)
 voici.fr,femmeactuelle.fr,caminteresse.fr#$#json-override isActive false eventSampleRatio
 vpnmentor.com#?#.single > div.vm-block-highlight:has(> a[onclick^="clickedLinkExternal"])
 wawa.info##.grid__row > .grid__col > .card--box:has(> .custom-html-box > .podawacz-spots)
@@ -256428,6 +257076,7 @@ ilfattoquotidiano.it##body > div[style^="position: fixed; min-width: 990px; bord
 imtranslator.net#?#td:has(div[style="border:0px; margin-top:8px;width:728px;height:90px;"])
 investguiding-com.custommapposter.com##+js(set-constant, Object.prototype.detect, noopFunc)
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##div[tpl^="right_qunar_hotel"]
+jav.guru,analyticsinsight.net,slutsounds.com,theboobsblog.com##p > a[target="_blank"] > img
 jkptgbf.xyz,mfulbvu.xyz,91porna.com##a.checkNum[target="_blank"]:not([href*="91porna.com"])
 kikar.co.il#%#//scriptlet('trusted-prune-inbound-object', 'Object.entries', '*', '300x600')
 kikar.co.il#%#//scriptlet('trusted-prune-inbound-object', 'Object.entries', '*', '970x100')
@@ -258324,6 +258973,7 @@ escland.proboards.com##div[style^="display: flex; width: 700px; max-width: 100%;
 etymonline.com##div[class*="bg-secondary"]:has(> div[class] > div.relative > div[id^="div-gpt-ad-"])
 euronews.com##aside > div[class*="o-article-newsy__aside__content-"]:has(> div[class*="u-show-for"])
 everexam.in##+js(no-setInterval-if, /.\.display\s?==\s?'hidden'[\s\S]*?.\.visibility\s?==\s?'none'/)
+fapnado.com,fapnado.xxx##[style="height: 400px; width: 1240px; margin: 0 auto; text-align: center;"]
 flaticon.com##li[id^="bn-icon-list"]:style(position: absolute !important; left: -3000px !important;)
 flyblog.cc,maxfoodfun.com#?#.article-body > div[style]:has(> div[style] > div[id] > ins.adsbyfalcon)
 flyertalk.com#$#.page > .sticky-container > #main-content[style*="calc"] { width: 100% !important; }
@@ -260362,6 +261012,7 @@ sitenable.*,filesdownloader.com,siteget.net,freeproxy.io,glodls.to##+js(abort-cu
 smashy.stream,bestgirlsexy.com,nhentai.to,masahub.net#%#//scriptlet('abort-on-property-write', 'handleException')
 softonic.*,softonic-ar.com,softonic-id.com,softonic-th.com##section[aria-labelledby="adobe-stock-photos-heading"]
 softpedia.com#?#.main > div[class^="container_"] > div[class$="_30 grid_48"]:has(> .dlcls > span.promoted[style])
+sourceforge.net##[id][data-nosnippet]:not(#style_important):has(> [class] > [class*="-inner"] > button[data-url])
 staples.com##div:has(> div[class*="configurator-container__"] .topsort-video-configurator__monetizationContainer)
 sulasok.*,sulasokvid.*,sulasokvids.*#$#hide-if-matches-xpath './/*[contains(@id,"gate-")]/ancestor-or-self::*[1]'
 techpp.com###home-posts-section > .ct-section-inner-wrap > .ct-div-block > .ct-code-block > .code-block:upward(1)
@@ -261209,6 +261860,7 @@ cebhe.info#?#.sidebar > .box_outer:has(> div.widget > h3 > div.box_outer > div.w
 charlieintel.com,dexerto.*##div[data-cy="Container"] > .col-span-full > .flex-col > .flex:has(> div[data-cy="AdLoading"])
 chomikuj.pl###InboxTable > tbody > tr > td.dataCell + td > a[href*="/lp/"][href*="/?aid="][href*="&utm_campaign=default"]
 cointelegraph.com##.posts-listing__list > li.posts-listing__item:has(> div[class^="containerAllIndex"][class*="banner_"])
+colnect.com##div[style^="position: fixed; left: 0px; top: 0px; width: 100%; height: 100%; background"][style*="z-index:"]
 cricketnetwork.co.uk,f1network.net,pop.inquirer.net,rugbynetwork.net,the-scientist.com,thefootballnetwork.net###billboard
 cults3d.com#?##content > .grid--guttered > .grid-cell > .tbox:has(> .drawer > a:not([href*="cults3d.com/"], [href^="/"]))
 dl-protect.link,zone-telechargement.*,hentaianimezone.com#%#//scriptlet('prevent-eval-if', 'l.parentNode.insertBefore(s')
@@ -261611,7 +262263,6 @@ upornia.*#$#.jwplayer > div.afs_ads ~ span[class][style*="flex"] { position: abs
 vedetta.org#%#//scriptlet('abort-current-inline-script', 'EventTarget.prototype.addEventListener', 'window.getComputedStyle')
 videohelp.com#%#//scriptlet('remove-node-text', '#text', '/.{0,10}(?:Visit our sponsors?!|and backup Blu-rays!).{0,10}\n?$/')
 vivo.sx#%#(function(){Object.defineProperty(window,"open",{writable:!1,enumerable:!1,configurable:!1,value:window.open})})();
-voxalike.com,chinagadgetsreviews.com,ingamenews.com,sheepesports.com,thepostmillennial.com##aside[aria-label="Advertisement"]
 weibo.com#?#.vue-recycle-scroller__item-view:has(img[src="https://d.sinaimg.cn/prd/1005/891/2025/03/21/icon_auth_white.png"])
 wiadomoscihandlowe.pl,wiadomoscikosmetyczne.pl,halowies.pl,tygodnik-rolniczy.pl##div[class^="position_break_"][class$="_top"]
 wiadomoscihandlowe.pl,wiadomoscikosmetyczne.pl,halowies.pl,tygodnik-rolniczy.pl##div[class^="position_right_"][class$="_top"]
@@ -262454,6 +263105,7 @@ amateur8.com,bigtitslust.com,dafreeporn.com,ebony8.com,freeporn8.com,lesbian8.co
 app.mobalytics.gg#?##container > div > aside > div[class] > div[class]:has(> div[class] > header > div > span:contains(/^Advertisement$/))
 bigfuck.tv,leslez.com#$#hide-if-matches-xpath './/a[contains(@href,"wolf-327b.com") or contains(@href,"trustpielote.com")]/parent::div[1]'
 carousell.com.hk###carousel-container > div[class^="D_"] > div[class^="D_"] > div[style^="width:"]:has(a[aria-label^="licksang"]):remove()
+clonesof.com,voxalike.com,chinagadgetsreviews.com,ingamenews.com,sheepesports.com,thepostmillennial.com##aside[aria-label="Advertisement"]
 coinsimulator.online##center:has(> ins[style^="display:inline-block;"][style*="width:"][style*="height:"]:first-child + script:last-child)
 emojipedia.org##div[class^="Container_container-wrapper"] > .flex-col > div[class^="Tabs_tabs_"][data-sticky]:style(top: 46px !important;)
 etnownews.com#?##mgIDReadMore > div[id^="progressBarContainer_"] > div[style*="min-height:"]:has(> div:only-child > div[id*="ScriptRoot"])
@@ -262706,6 +263358,7 @@ thehackernews.com#?#:is(aside, section, [id*="-"], [class*="right"], [class*="si
 tripadvisor.com#$#hide-if-matches-xpath './/span[text()="Sponsored"][not(ancestor::section)]/ancestor::div[@data-automation="restaurantCard"]'
 vanquishthefoe.com,rollbamaroll.com,bavarianfootballworks.com,goldenstateofmind.com,mmafighting.com##div[class^="adblock-allowlist-messaging"]
 vidmoly.biz,vidmoly.me,vidmoly.net,vidmoly.to#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', '/_0x|adsBlocked|custom-overlay/')
+watchcartoononline.bz,etherealgames.com,vivahentai4u.net,windowsnoticias.com,alitajran.com,mojobb.com,freecoursesites.net,javhoho.com###text-5
 wealth.com.tw#?##root div[class]:matches-css(row-gap: 13px) > div[class]:matches-css(row-gap: 6px):has(> div[class]:matches-css(width: 300px))
 wish.com##div[class^="ProductGrid__FeedTileWidthWrapper-"]:has(div[class^="DesignSpec__TextSpecWrapper-"][color="#6B828F"]:not([data-testid]))
 x1337x.cc,1337x.st,1337x.to,1337xx.to,x1337x.eu,x1337x.ws,1337x.unblock2.xyz#%#//scriptlet('trusted-set-constant', 'tz_ipaddress', '"HIDDEN"')
@@ -263456,6 +264109,7 @@ eroticmv.com,xfantazy.com,analdin.com,xtits.com,sexu.com,javrave.club,mangamelon
 eztv.re##body > div#header_holder > table[class="forum_header_border_normal"][border="0"]:has(> tbody a[href][id="noShow"][style="color: #ecf0f1; font-size:9px;"])
 fakta.id,urlwebsite.com,insurance.tempatwisata.pro,datapendidikan.com,bigbuttshub2.top,bigbuttshubvideos.com#%#//scriptlet('prevent-fetch', 'widgets.outbrain.com')
 fapgoat.com,thothd.com,thothd.*,camhub.one,camhub.*,fyxxr.to,porn4fans.me,porn4fans.com,porno24.to,viralxxxporn.com##+js(no-setTimeout-if, .style.visibility, 2000)
+fullmatchshows.com,livenewsof.com,europeelects.eu,telugusexkathalu.com,daemon-hentai.com,teamkong.rf.gd,ad4msan.com,ossels.ai,world-iptv.club###zdn-adblock-overlay
 fxmag.pl##div[class^="Box_Box__container_"] > div[class^="EducationWidget_container_"]:has(> p[class^="EducationWidget_disclaimer_"]:contains(Sekcja sponsorowana))
 get4all.org#%#//scriptlet('trusted-replace-node-text', 'script', 'networkAdBlocked', 'if (networkAdBlocked()) return true', 'if (networkAdBlocked()) return false')
 guitarworld.com#$#override-property-read window.x9vhy6gdq24a true; override-property-read window.x6ze2g6tew62 true; override-property-read window.x50p3331wdfu true
@@ -263776,7 +264430,6 @@ dlupload.com#%#//scriptlet('remove-attr', 'href', '.card-body .col-lg-6 > div > 
 elektroda.pl##body > #main > .content-wrap > .container > .container + section[class]:not([class="row"]) > a[href]:not([href^="https://www.elektroda.pl/"])[target="_blank"] > img
 fmoonembed.*,embedme.*,filemoon.*,finfang.*,hellnaw.*,moonembed.*,z12z0vla.*#%#//scriptlet('abort-current-inline-script', 'document.createElement', '/\.onerror|break;case \$\./')
 food-here.com,my-current-location.com,online-pdf-tools.com,voice-recorder.io,convertman.com,translated-into.com##div[style="margin: auto; min-height: 280px; text-align: center;"]
-fullmatchshows.com,livenewsof.com,elaoffcial.com,europeelects.eu,telugusexkathalu.com,daemon-hentai.com,teamkong.rf.gd,ad4msan.com,ossels.ai,world-iptv.club###zdn-adblock-overlay
 haokan.baidu.com##div[class^="video_land_pageBottomGuesslike__"] ul[class^="GuessLike_guess-list__"] > li[class^="GuessLike_guess-item__"]:not([vid]):has(> div[class^="adItem_"])
 journaldugeek.com#$#hide-if-matches-xpath './/div[contains(@class,"bg-neutral-100")]/following::div[contains(@id,"adslot")][@style]/ancestor::div[contains(@class,"text-center")]'
 medianarodowe.com#$#.row > .sidebar-right > #post-box::before { content: "REKLAMA"!important; position: absolute!important; background: white!important; color: white!important; }
@@ -263828,6 +264481,7 @@ olx.pt#$#hide-if-matches-xpath '//a[contains(@href,"promoted")]/parent::div/ance
 pogoda.wp.pl,o2.pl,sportowefakty.wp.pl,autokult.pl,pudelek.pl##body > div[class^="_"]> a[href][target="_blank"]:only-child > div[style^="position:"][style*="background-image: url"]
 rk.plcdn.xyz#$#abort-on-property-read adsTvc; abort-on-property-read adsPlayer; abort-on-property-read ads; abort-on-property-read keyPlayer; abort-on-property-read adsPopupPlayer;
 serieshd24.com,newseries24.com,dooseries2uhd.com,moviedee24.com,xn--72czp7a9bc4b9c4e6b.video,nung2hdd.com,movieshdfree.com,newseries-hd.com,movie22hd.com,moviehdfree.net##.ad-float
+sfe.ad,lewdzone.com,definebabe.com,blackporn.tube,mrgay.com,gettranny.com,aniporn.com,joporn.*,meteoprog.*,walbrzych24.com,cumlouder.com,themuslimvibe.com,bigboobsalert.com##.promo
 stooq.pl,stooq.com##td[align="center"] > table[width="100%"] > tbody > tr > td > .adsbygoogle + script + table[width="100%"] div[style="position:relative;width:970px;height:250px"]
 tesco.com#$#hide-if-contains-visible-text /Sponsored/ ul[id^="list-content"]>li 'div>div>span'; hide-if-matches-xpath './/p[contains(@class,"sponsored")]/parent::div/ancestor::li';
 unibilgi.net,hitbdsm.com,pridesource.com,bollyflix.lol,artificialintelligencestechnology.com,tecmint.com,embetronicx.com,arabtimesonline.com,javsister.com,vladan.fr###custom_html-9
@@ -265479,7 +266133,6 @@ financeguidz.com,fitpractise.com,fapfapgames.com,pornosubtitula2.com,softdevelop
 letras2.com,parasitipedia.net,ferr-um.ucoz.ru,stalker-mods.clan.su,nazolog.com,i8086.de,promotionbasis.de,echoes.gr#%#(function(b){Object.defineProperty(Element.prototype,"innerHTML",{get:function(){return b.get.call(this)},set:function(a){/^(?:<([abisuq]) id="[^"]*"><\/\1>)*$/.test(a)||b.set.call(this,a)},enumerable:!0,configurable:!0})})(Object.getOwnPropertyDescriptor(Element.prototype,"innerHTML"));
 xtvporn.com,stepsonporn.com,buddyporn.com,pornve.com,thothub.vip,yesporn.vip,asianporn.li,justporn.com,cremz.com,pusvid.com,kissjav.com,hentai4k.com,viralxxxporn.com,3dporndude.com,hentaismile.com,camhub.cc,coralxxx.com,analry.com,hard3r.com,bigbigtits.com,public-porno.com,maturexy.com,bigbumfun.com,fuqster.com,bigtitbitches.com,hugewangs.com,w1mp.com,analpornxl.com,sexpester.com,w4nkr.com##.asside-link
 doods.to,veev.to#%#//scriptlet('trusted-create-element', 'head', 'script', '', '(()=>{const t=((t,o)=>{const a="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_",n=Math.floor(Math.random()*(o-t+1))+t;let c="";for(let t=0;t<n;t++)c+=a.charAt(Math.floor(64*Math.random()));return c})(890,920);window.AdscoreInit=function(o,a){a&&"function"==typeof a.callback&&a.callback({signature:t})}})();')
-nulljungle.com,freemagazines.top,web1s.asia,mizugigurabia.com,pornleaks.in,insideeducation.co.za,tirumalatirupatiyatra.in,geekering.com,banfaucet.com,trigonevo.com,nullpk.com,onemarksolution.com,oportaln10.com.br,adslide.io,meteoregioneabruzzo.it,descargaseriestv.com,animexin.vip,camcam.cc,shineads.org,azoranov.com,nsw2u.*,pinsystem.co.uk,173.249.8.3,torrentmac.net##+js(abort-current-script, eval, split)
 primevideo.com,amazon.co.uk,amazon.de,amazon.co.jp,amazon.com#%#//scriptlet('xml-prune', 'xpath(//*[name()="Period"][.//*[name()="BaseURL" and contains(text(),"/interstitial/")]] | /*[name()="MPD"][.//*[name()="BaseURL" and contains(text(),"/interstitial/")]]/@mediaPresentationDuration | /*[name()="MPD"][.//*[name()="BaseURL" and contains(text(),"/interstitial/")]]/*[name()="Period"]/@start)', '', '.mpd')
 skmedix.pl#%#(()=>{document.addEventListener('DOMContentLoaded',()=>{var a=document.querySelector("body");document.location.hostname.includes("skmedix.pl")&&a&&a.insertAdjacentHTML("beforeend",'<ins class="adsbygoogle" data-ad-status="filled"><div id="aswift_" style="position: absolute !important; left: -3000px !important;"><iframe id="aswift_"></iframe></div></ins><iframe src="/aframe"></iframe>')})})();
 fapgoat.com,camgirlfap.com,camfoxes.tv,boysxclusive.com,thothub.vip,yesporn.vip,85po.com,85po.net,85xo.com,85xo.com,wxx.wtf,camhub.cc,camhub.world,watchmdh.to,watchporn.to,viralpornhub.com,camwhoresbay.porn,ebalovo.*,camwhores.*,camlovers.tv,sexcams-24.com,camhub.tv,pornissimo.org,porntn.com,femdomtb.com,pornoham.me,tubsexer.com,homegrownfreaks.net,pornfd.com##+js(set-constant, flashvars.protect_block, '')
@@ -265508,6 +266161,7 @@ femdomvc.com,hentai-moon.com,faptor.com,fapnow.xxx,fapnado.xxx,severeporn.com,fp
 mortgageln.com,financeguidz.com,fitpractise.com,fapfapgames.com,pornosubtitula2.com,softdevelopp.com,fitnesstipz.com,stock-rom.com,xporn.to,kodibeginner.com,windbreaker.me,fazy.online,cricket12.com,stimotion.pl,thelastgamestandingexp.com,chart.services,moneysave.info,pornmz.com,yakisurume.com,tehnar.net.ua,rocdacier.com,audiotrip.org,flowsnet.com,brulosophy.com,reprezentacija.rs##body > div#page ~ div[id][class*=" "]
 4pda.to#$#hide-if-matches-xpath './/a[@target="_blank"]/img[@alt="" and @title=""]/parent::a/ancestor::*[@id and @class][1]'; hide-if-matches-xpath './/a[@href][@title][@target="_blank"]/img[@itemprop]/parent::a[@href]'; hide-if-matches-xpath './/a[@href][@target="_blank"]/img[@title and @border]/ancestor::*[2]'; hide-if-matches-xpath './/*[@id and @class]/article[@class="post" and @itemscope]/ancestor-or-self::*[1]';
 notebookcheck.com,notebookcheck.net,notebookcheck.org,notebookcheck.biz,notebookcheck.it,notebookcheck.nl,notebookcheck.pl,notebookcheck.info,notebookcheck-ru.com,notebookcheck-tr.com,notebookcheck.se,notebookcheck-cn.com,notebookcheck-hu.com,letemsvetemapplem.eu,webdesignledger.com#%#//scriptlet('trusted-replace-argument', 'document.querySelectorAll', '0', 'replace:/^(?:link|style|link,style)$/html > noop/', 'style')
+ossantl.my.id,nulljungle.com,freemagazines.top,web1s.asia,mizugigurabia.com,pornleaks.in,insideeducation.co.za,tirumalatirupatiyatra.in,geekering.com,banfaucet.com,trigonevo.com,nullpk.com,onemarksolution.com,oportaln10.com.br,adslide.io,meteoregioneabruzzo.it,descargaseriestv.com,animexin.vip,camcam.cc,shineads.org,azoranov.com,nsw2u.*,pinsystem.co.uk,173.249.8.3,torrentmac.net##+js(abort-current-script, eval, split)
 sahid4u.com,shaheed4u.day,shaheiid4u.net,shahheid4u.net,shhahhed4u.net,shiid4u.day,shaahed4u.net,shah4u.*,sd4u.net,sshahid4u.*,shahid-4u.*,shahid4u.*,shhahid4u.*,shaid4u.day,shahhid4u.cam,shsaahid4u.net,shahiid4u.net,shahidd4u.net,neosatsu.com,indokontraktor.comak.sv,nguyenvanbao.com,ak4ar.*,akw.to,xn--mgba7fjn.*,ak4eg.*,adnews.me,traffic1s.com,ipacrack.com,oii.io,note1s.com,fc.lc#$#body { overflow: auto !important; }
 apkgep.com,djbasskingg.com,gcamupdater.com,livebiz.in,tvserialnews.in,gadii.in,dailycaptchawork.com,rlx32.com,primepropertynow.com,kdvqi.xyz,ehinditimes.com,rlx7.com,almafhm.online,androidonepro.com,bosejk.in,cinema-3d.xyz,everydaytechvams.com,gfx-station.com,hindisink.com,innateblogger.com,mobiranking.com,movies4u.*,princetechzone.in,rlxoff.com,rlxtech24h.com,stream2watch.*,to-travel.net,treasl.com,yjiur.xyz##.overlay
 thothd.com,porn4fans.com,porn4fans.me,camfoxes.tv,camhub.one,boysxclusive.com,fyxxr.to,camwhores.tv,viralxxxporn.com,thothub.vip,yesporn.vip,85po.com,85po.net,85xo.com,85xo.com,watchmdh.to,watchporn.to,viralpornhub.com,camwhoresbay.porn,watchmdh.to,ebalovo.porn,ebalovo.adult,camlovers.tv,camhub.tv,pornissimo.org,porntn.com,femdomtb.com,pornoham.me,tubsexer.com,homegrownfreaks.net,pornfd.com,sexcams-24.com#@##ads_iframe
@@ -265536,6 +266190,7 @@ atlanticsuperstore.ca,fortinos.ca,loblaws.ca,maxi.ca,newfoundlandgrocerystores.c
 caixinglobal.com,chicagobusiness.com,clinicaltrialsarena.com,dailymaverick.co.za,dailytarheel.com,duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion,dunyanews.tv,fifplay.com,freebmd.org.uk,hbr.org,lawandcrime.com,libhunt.com,motherjones.com,naval-technology.com,reviewjournal.com,saashub.com,samedicalspecialists.co.za,sportsbusinessjournal.com,statnews.com,stocksnap.io,thedp.com,timeslive.co.za##.sponsored
 allmusic.com,sidereel.com#%#(function(a){setTimeout=function(){var b="function"==typeof arguments[0]?Function.prototype.toString.call(arguments[0]):"string"==typeof arguments[0]?arguments[0]:String(arguments[0]);return/\[(_0x[a-z0-9]{4,})\[\d+\]\][\[\(]\1\[\d+\]/.test(b)?NaN:a.apply(window,arguments)}.bind();Object.defineProperty(setTimeout,"name",{value:a.name});setTimeout.toString=Function.prototype.toString.bind(a)})(setTimeout);
 latlat.xyz,xstream.top,play.seriesgod.com,videocdnal24.xyz,zarato.top,gayvidsclub.com,pokemonlaserielatino.xyz,stbpnetu.xyz,filmcdn.top,vpge.link,opuxa.lat,troncha.lol,player.igay69.com,xtapes.to,player.streaming-integrale.com,vapley.top,cinecalidad.vip,fsohd.pro,vzlinks.com,younetu.org,diziturk.club,1069jp.com,gledajvideo.top,peliculas8k.com,cuevana.*,cuevana3.*,koreanbj.club,vaav.top,hqq.tv##+js(set-constant, WebSocket, undefined)
+townandcountrymag.com,menshealth.com,harpersbazaar.com,elle.com,delish.com,womenshealthmag.com,womansday.com,cosmopolitan.com,esquire.com,goodhousekeeping.com,housebeautiful.com,prevention.com,redbookmag.com,seventeen.com,autoweek.com,bestproducts.com,bicycling.com,caranddriver.com,countryliving.com,oprahdaily.com,popularmechanics.com,roadandtrack.com,runnersworld.com###main-content > div[class^="css-"]:has(> div#gpt-leaderboard-ad)
 autocentrum.pl,benchmark.pl,wirtualnemedia.pl,jastrzabpost.pl,pysznosci.pl,genialne.pl,polygamia.pl,abczdrowie.pl,autokult.pl,dobreprogramy.pl,fotoblogia.pl,gadzetomania.pl,komorkomania.pl,money.pl,parenting.pl,pudelek.pl,o2.pl,wp.pl#%#!function(){const r={apply:(r,o,e)=>(e[0]?.includes?.("</VAST>")&&(e[0]=""),Reflect.apply(r,o,e))};window.DOMParser.prototype.parseFromString=new Proxy(window.DOMParser.prototype.parseFromString,r)}();
 boysxclusive.com,camgirlfap.com,xtvporn.com,stepsonporn.com,buddyporn.com,pornve.com,thothub.vip,yesporn.vip,asianporn.li,justporn.com,cremz.com,pusvid.com,kissjav.com,hentai4k.com,viralxxxporn.com,3dporndude.com,hentaismile.com,camhub.cc,coralxxx.com,analry.com,hard3r.com,bigbigtits.com,public-porno.com,maturexy.com,bigbumfun.com,fuqster.com,bigtitbitches.com,hugewangs.com,w1mp.com,analpornxl.com,sexpester.com,w4nkr.com##.asside-link
 enmods.com,deblocker.merkulov.design,jobnoid.net,ceneval.shop,arigl.com,biovetro.net,katoikos.world,freepatternsarea.com,sampledrive.org,sharedwebs.com,fitnessplanss.com,mcxlive.org,okpeliz.com,bluedollar.net,nulljungle.com,cehennemstream.xyz,mangacrab.org,arigl.online,s0ft4pc.com,boyfuck.me,freereadnovel.online,idlixvip.asia,javboys.tv,asianboy.fans,techedubyte.com,yomucomics.com,tuktukcinma.com#$#body > * { filter: none !important; }
@@ -266227,13 +266882,13 @@ wololo.net,lebakcyber.net,ifdreamscametrue.com,nudes7.com,switch-xci.xyz,ps4pkg.
 vivarium.st,vivarium.*,vivarium.cx,fs3.site,ondemand.*,ondemand.st,ondemand.to,retrovault.ch,tossequip.net,dlstreams.pk,dembed.st,up-4ever.net,frstream.life,strcsh.xyz,audioz.download,savefiles.com,missflight.net,grandemx.org,bembed.sbs,uqload.*,desicinema.se,dramavideo.se,torupload.com,stellar.rip,streame.center,totalsporteki.st,totalsportekhd.st,cricwatch.io,cricwatch.*,tennisonline.im,tennisonline.*,posamari.me,sportfusion.me,nbabox.*,nbabox.im,dartsstreams.me,soccerbox.st,soccerbox.*,new.thetvapp.plus,fbstream.is,fbstream.*,dollardescent.net,mappl.tv,lightflix.app,mapple.fun,mapple.*,embed.st,executeandship.com,embedindia.st,strikeout.im,strikeout.*,boxingbox.im,boxingbox.*,rugbybox.me,rugbybox.*,nflbox.sx,nflbox.*,f1live.me,f1live.*,www.viprow.lc,viprow.*,ninguno.cc,mmabox.me,mmabox.*,olympiclive.me,olympicweb.*,sportsonlinee.*,sportsonline.*,4k.beer,streamcash.to,anime.uniquestream.net,cine.su,nepu.*,vidzy.cc,fs16.lol,porneec.com,asiaflix.in,asiaflix.*,streamtape.com,yts.bz,yts.gg,yts.*,filecrypt.co,strumyk.*,powwideo.*,hornysimp.com,futemax.at,embdmstrplayer.com,pahe.ink,foulembeds.live,smksports.*,fileditchfiles.me,strumyk.cfd,dorawatch.one,streamingworld.xyz,streami.su,streamed.pk,streamed.*,visualnewshub.com,cloudnestra.com,cloudfam.io,thepibay.*,bypass.city,eztvx.to,ext.to,vidsrc.cc,sanet.st,yifysubtitles.ch,vinovo.to,livesporthub.shop,dstelemundo.site,7fractals.icu,epicplayplay.cfd,goalstreamer.shop,streameast7.com,buffztreamz.shop,rippleplay.shop,shd247.click,antenasport.top,gamestrend.net,exposestrat.com,embedsports.top,seir-sanduk.com,embedtv-5.icu,daddylive3.com,sterham.net,animeunity.*,vixcloud.*,buffsports.io,soccerstreams7.com,loadvid.com,telewizjada.top,ogladaj.in,istreameast.app,streamingnow.mov,watchug.to,primewire.tf,worldsports.si,filecrypt.cc,veplay.top,colegialasdeverdad.*,cuttyy.com,puffytr.com,anizm.*,anizle.*#$#abort-on-property-read aclib
 13wham.com,wwmt.com,wutv29.com,wtwc40.com,wset.com,wpgh53.com,wgme.com,wfgxtv.com,weartv.com,wcti12.com,watchdaytime.com,wabm68.com,utv44.com,thenationaldesk.com,thecwtv.tv,thecwtc.com,thecw46.com,thecw38.com,telemundoaustin.com,star64.tv,southernoregoncw.com,seattlerefined.com,raleighcw.com,newschannel9.com,newschannel20.com,nevadasportsnet.com,nebraska.tv,mytvz.com,mytvwichita.com,mytvrichmond.com,mytvdayton.com,mytvcharleston.com,mytvbuffalo.com,mytvbaltimore.com,mytv30web.com,myrdctv.com,midmichigannow.com,local21news.com,kval.com,kunwtv.com,kunptv.com,ktxs.com,ktvo.com,ktvl.com,krcrtv.com,krcgtv.com,kpic.com,kocb.com,kmyu.tv,kimatv.com,khqa.com,kfdm.com,keprtv.com,kdsm17.com,kcby.com,katv.com,idahonews.com,foxrichmond.com,foxkansas.com,fox49.tv,fox47.com,fox38corpuschristi.com,cwtreasurevalley.com,cwlasvegas.com,cwcolumbus.com,cwcincinnati.com,cwcentralpa.com,cwbaltimore.com,cwalbany.com,cw9tv.com,cw35.com,cw34.com,cw23tv.com,cw18milwaukee.com,cwomaha.tv,cw14online.com,chattanoogacw.com,cbsaustin.com,cbs4local.com,cbs12.com,abcnews4.com,abc7amarillo.com,abc45.com,abc3340.com,22thepoint.com,ktul.com,bakersfieldnow.com,local12.com,katu.com,komonews.com,wjactv.com,upnorthlive.com,cnycentral.com,wpde.com,cbs6albany.com,kutv.com,wjla.com,news3lv.com,kmph.com,kfoxtv.com,fox17.com,foxbaltimore.com,foxchattanooga.com,foxillinois.com,foxnebraska.com,foxreno.com,foxrochester.com,foxsanantonio.com,nbcmontana.com,okcfox.com,siouxlandnews.com,wach.com,wchstv.com,wcyb.com,wfxl.com,wgxa.tv,wlos.com,wsbt.com,cbs2iowa.com,fox4beaumont.com,mycbs4.com,mynews4.com,news4sanantonio.com,abc6onyourside.com,wtov9.com,turnto10.com,fox11online.com,mynbc15.com,nbc16.com,fox23maine.com,nbc24.com,fox28savannah.com,myfox28columbus.com,fox42kptm.com,dayton247now.com,fox56.com##div[class^="GalleryHero-module_slideContainer"] > div[class^="GalleryHero-module_slide"]:has(div[class^="TeaserAd"]):remove()
 wololo.net,lebakcyber.net,ifdreamscametrue.com,nudes7.com,switch-xci.xyz,ps4pkg.com,iptv4best.com,topnewsshow.com,intelligentliving.co,apkmaza.net,outplayed.it,nulleb.com,picgiraffe.com,cgtips.org,locurainformaticadigital.com,alltutorialsworld.com,racefans.net,csitalia.org,aulianza.com,pkmods.com,projetoscanlator.com,foxaholic.com,game-2u.com,easytutoriel.com,junaedialwi.com,otakuwire.com,xiaomitools.com,cfd.ninja,bwe.su,ebookscart.com,sciotocountydailynews.com,blogarti.com,labkom.co.id,muratisbilir.com.tr,saberprogramas.com,smarteranalyst.com,10elol.it,app.poweradspy.com,money-sense.club,dailymockup.com,ciclosport.com,litecompare.com,legendas.dev,sexgayhot.com,ggwptech.com,ultimate-catch.eu,xingkbjm.com,avoiderrors.com,freejavbt.com,desirefx.me,healthlytalks.com,androidride.com,v2rayssr.com,embetronicx.com,freemockup.net,bozuyukhaberajansi.com,shatter-box.com,haberpop.com,edmtunes.com,textfonts.net,wotcheatmods.com,grafixfather.com,yolgunlukleri.net,amirantivirus.com,spaziogames.it,modernvalueinvesting.de,omglyrics.com,kindleku.com,onurcici.com,variatkowo.pl,lauxanh.org,robloxscripts.com,filmboxoffice.web.id,satcesc.com,stilearte.it,gidabilinci.com,ipeenk.com,hwzone.co.il,tyrocity.com,plugintorrent.com,pinsystem.co.uk,trgamestudio.com,terrarium.com.pl,3dzip.org,turreta.com,elevatortoday.com,canalbpv.com,thesimarchitect.com,desktophut.com,hackinformer.com,bookflare.org,earmilk.com,chimicamo.org,otobelgesel.com,ad4msan.win,mediasobytiya.com,bambusmann.de,gizchina.com,msguides.com,csonline2.net,airlive.net,arch2o.com,asianhobbyist.com,automobile-propre.com,barboflacmusic.com,civetta.tv,culture-informatique.net,dubs.top,faq.ph,freepreset.net,gamesmagnet.net,gktoday.in,jimods.com,jimtechs.biz,jkmk.net,jppinto.com,learncpponline.com,ovagames.com,phonandroid.com,precitaj.si,scat.gold,soskidkami.ru,thefalse9.com,ucuzaucak.net,veezie.st,z3x-team.com##+js(abort-on-property-read, anOptions)
-vivarium.st,vivarium.*,vivarium.cx,fs3.site,ondemand.*,ondemand.st,ondemand.to,retrovault.ch,tossequip.net,dlstreams.pk,dembed.st,up-4ever.net,frstream.life,strcsh.xyz,audioz.download,savefiles.com,missflight.net,grandemx.org,bembed.sbs,uqload.*,desicinema.se,dramavideo.se,torupload.com,stellar.rip,streame.center,totalsporteki.st,totalsportekhd.st,cricwatch.io,cricwatch.*,tennisonline.im,tennisonline.*,posamari.me,sportfusion.me,nbabox.*,nbabox.im,dartsstreams.me,soccerbox.st,soccerbox.*,new.thetvapp.plus,fbstream.is,fbstream.*,dollardescent.net,mappl.tv,lightflix.app,mapple.fun,mapple.*,embed.st,executeandship.com,embedindia.st,strikeout.im,strikeout.*,boxingbox.im,boxingbox.*,rugbybox.me,rugbybox.*,nflbox.sx,nflbox.*,f1live.me,f1live.*,www.viprow.lc,viprow.*,ninguno.cc,mmabox.me,mmabox.*,olympiclive.me,olympicweb.*,sportsonlinee.*,sportsonline.*,4k.beer,streamcash.to,anime.uniquestream.net,cine.su,nepu.*,vidzy.cc,fs16.lol,porneec.com,asiaflix.in,asiaflix.*,streamtape.com,yts.bz,yts.gg,yts.*,filecrypt.co,strumyk.*,powwideo.*,hornysimp.com,futemax.at,embdmstrplayer.com,pahe.ink,foulembeds.live,smksports.*,fileditchfiles.me,strumyk.cfd,dorawatch.one,streamingworld.xyz,streami.su,streamed.pk,streamed.*,visualnewshub.com,cloudnestra.com,cloudfam.io,thepibay.*,bypass.city,eztvx.to,ext.to,vidsrc.cc,sanet.st,yifysubtitles.ch,vinovo.to,livesporthub.shop,dstelemundo.site,7fractals.icu,epicplayplay.cfd,goalstreamer.shop,streameast7.com,buffztreamz.shop,rippleplay.shop,shd247.click,antenasport.top,gamestrend.net,exposestrat.com,embedsports.top,seir-sanduk.com,embedtv-5.icu,daddylive3.com,sterham.net,animeunity.*,vixcloud.*,buffsports.io,soccerstreams7.com,loadvid.com,telewizjada.top,ogladaj.in,istreameast.app,streamingnow.mov,watchug.to,primewire.tf,worldsports.si,filecrypt.cc,veplay.top,colegialasdeverdad.*,anime4i.com,cuttyy.com,puffytr.com,anizm.*,anizle.*##+js(abort-on-property-read, aclib)
 tj.news,thetarotguide.com,taycanforum.com,robbreport.com,nationalpost.com,lfpress.com,gumtree.com,euronews.com,collinsdictionary.com,carsized.com,makeitmeme.com,nemzetisport.hu,pcgamesn.com,uppercutmma.com,4runner6g.com,bronco6g.com,broncosportforum.com,canadaradiostations.com,civicx.com,civicxi.com,f150gen14.com,f150lightningforum.com,fmradiofree.com,integraforums.com,internetradio-horen.de,internetradio-schweiz.ch,jeepgladiatorforum.com,jlwranglerforums.com,macheforum.com,mustang6g.com,mytuner-radio.com,onlineradiobox.com,radio-ao-vivo.com,radio-australia.org,radio-belgie.be,radio-canada-online.com,radio-danmark.dk,radio-dominicana.com,radio-ecuador.org,radio-en-ligne.fr,radio-en-vivo.mx,radio-espana.es,radio-hk.com,radio-hrvatska.com,radio-italiane.it,radio-korea.com,radio-maroc.org,radio-nederland.nl,radio-new-zealand.co.nz,radio-norge.org,radio-osterreich.at,radio-philippines.com,radio-polska.pl,radio-singapore.com,radio-south-africa.co.za,radio-stations.co.nz,radio-suomi.com,radio-sveriges.se,radio-thai.com,radio-ua.com,radio-uk.co.uk,radioindia.in,radioindonesia.org,radiojapan.org,radiomalaysia.org,radios-argentinas.org,radios-bolivia.com,radios-chilenas.com,radios-guatemala.com,radios-online.pt,radios-uruguay.com,radios-venezuela.com,radiosdelperu.com.pe,radiosdelperu.pe,radiotaiwan.tw,ranger5g.com,ranger6g.com,rivianforums.com,slateforums.com,calgaryherald.com,calgarysun.com,canada.com,canoe.com,driving.ca,edmontonjournal.com,edmontonsun.com,financialpost.com,ontariofarmer.com,ottawacitizen.com,ottawasun.com,theprovince.com,torontosun.com,vancouversun.com,caminteresse.fr,cybertruckownersclub.com,femmeactuelle.fr,laleggepertutti.it,oilprice.com,seriouseats.com,voici.fr#$#replace-outbound-value Array.prototype.join '/(JSON[[][a-zA-Z0-9_$]+[(][0-9]+[)]][(][a-zA-Z_$]{1,3}[)])===(JSON[[][a-zA-Z0-9_$]+[(][0-9]+[)]][(]Array[[][a-zA-Z0-9_$]+[(][0-9]+[)]][(][a-zA-Z_$]{1,3}[)][)])/' '$1!==$2'
+softarchive.download,vivarium.st,vivarium.*,vivarium.cx,fs3.site,ondemand.*,ondemand.st,ondemand.to,retrovault.ch,tossequip.net,dlstreams.pk,dembed.st,up-4ever.net,frstream.life,strcsh.xyz,audioz.download,savefiles.com,missflight.net,grandemx.org,bembed.sbs,uqload.*,desicinema.se,dramavideo.se,torupload.com,stellar.rip,streame.center,totalsporteki.st,totalsportekhd.st,cricwatch.io,cricwatch.*,tennisonline.im,tennisonline.*,posamari.me,sportfusion.me,nbabox.*,nbabox.im,dartsstreams.me,soccerbox.st,soccerbox.*,new.thetvapp.plus,fbstream.is,fbstream.*,dollardescent.net,mappl.tv,lightflix.app,mapple.fun,mapple.*,embed.st,executeandship.com,embedindia.st,strikeout.im,strikeout.*,boxingbox.im,boxingbox.*,rugbybox.me,rugbybox.*,nflbox.sx,nflbox.*,f1live.me,f1live.*,www.viprow.lc,viprow.*,ninguno.cc,mmabox.me,mmabox.*,olympiclive.me,olympicweb.*,sportsonlinee.*,sportsonline.*,4k.beer,streamcash.to,anime.uniquestream.net,cine.su,nepu.*,vidzy.cc,fs16.lol,porneec.com,asiaflix.in,asiaflix.*,streamtape.com,yts.bz,yts.gg,yts.*,filecrypt.co,strumyk.*,powwideo.*,hornysimp.com,futemax.at,embdmstrplayer.com,pahe.ink,foulembeds.live,smksports.*,fileditchfiles.me,strumyk.cfd,dorawatch.one,streamingworld.xyz,streami.su,streamed.pk,streamed.*,visualnewshub.com,cloudnestra.com,cloudfam.io,thepibay.*,bypass.city,eztvx.to,ext.to,vidsrc.cc,sanet.st,yifysubtitles.ch,vinovo.to,livesporthub.shop,dstelemundo.site,7fractals.icu,epicplayplay.cfd,goalstreamer.shop,streameast7.com,buffztreamz.shop,rippleplay.shop,shd247.click,antenasport.top,gamestrend.net,exposestrat.com,embedsports.top,seir-sanduk.com,embedtv-5.icu,daddylive3.com,sterham.net,animeunity.*,vixcloud.*,buffsports.io,soccerstreams7.com,loadvid.com,telewizjada.top,ogladaj.in,istreameast.app,streamingnow.mov,watchug.to,primewire.tf,worldsports.si,filecrypt.cc,veplay.top,colegialasdeverdad.*,anime4i.com,cuttyy.com,puffytr.com,anizm.*,anizle.*##+js(abort-on-property-read, aclib)
 wololo.net,lebakcyber.net,ifdreamscametrue.com,nudes7.com,switch-xci.xyz,ps4pkg.com,iptv4best.com,topnewsshow.com,intelligentliving.co,apkmaza.net,outplayed.it,nulleb.com,picgiraffe.com,cgtips.org,locurainformaticadigital.com,alltutorialsworld.com,racefans.net,csitalia.org,aulianza.com,pkmods.com,projetoscanlator.com,foxaholic.com,game-2u.com,easytutoriel.com,junaedialwi.com,otakuwire.com,xiaomitools.com,cfd.ninja,bwe.su,ebookscart.com,sciotocountydailynews.com,blogarti.com,labkom.co.id,muratisbilir.com.tr,saberprogramas.com,smarteranalyst.com,10elol.it,app.poweradspy.com,money-sense.club,dailymockup.com,ciclosport.com,litecompare.com,legendas.dev,sexgayhot.com,ggwptech.com,ultimate-catch.eu,xingkbjm.com,avoiderrors.com,freejavbt.com,desirefx.me,healthlytalks.com,androidride.com,v2rayssr.com,embetronicx.com,freemockup.net,bozuyukhaberajansi.com,shatter-box.com,haberpop.com,edmtunes.com,textfonts.net,wotcheatmods.com,grafixfather.com,yolgunlukleri.net,amirantivirus.com,spaziogames.it,modernvalueinvesting.de,omglyrics.com,kindleku.com,onurcici.com,variatkowo.pl,lauxanh.org,robloxscripts.com,filmboxoffice.web.id,satcesc.com,stilearte.it,gidabilinci.com,ipeenk.com,hwzone.co.il,tyrocity.com,plugintorrent.com,pinsystem.co.uk,trgamestudio.com,terrarium.com.pl,3dzip.org,turreta.com,elevatortoday.com,canalbpv.com,thesimarchitect.com,desktophut.com,hackinformer.com,bookflare.org,earmilk.com,chimicamo.org,otobelgesel.com,ad4msan.win,mediasobytiya.com,bambusmann.de,gizchina.com,msguides.com,csonline2.net,airlive.net,arch2o.com,asianhobbyist.com,automobile-propre.com,barboflacmusic.com,celebsepna.com,civetta.tv,culture-informatique.net,dubs.top,faq.ph,freepreset.net,gamesmagnet.net,gktoday.in,jimods.com,jimtechs.biz,jkmk.net,jppinto.com,learncpponline.com,ovagames.com,phonandroid.com,precitaj.si,scat.gold,soskidkami.ru,thefalse9.com,ucuzaucak.net,veezie.st,z3x-team.com#%#//scriptlet("abort-on-property-read", "anOptions")
 bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read MutationObserver; abort-on-property-read document.currentScript false; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/init; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/status; replace-argument Symbol.for 0 '/^_(?:adblock_report|page_init|frame_init)_flag$/' __aub_globals; override-property-read DOMStringMap.prototype.unblock 9 false; replace-fetch-response '/"accountMeta":/' '!' '"rules":'; override-property-read Navigator.prototype.userAgent googlebot false; override-property-read navigator.userAgent googlebot false; abort-on-iframe-property-read navigator.userAgent; replace-outbound-value Element.prototype.getAttribute /^1$/ 9; replace-argument JSON.parse 0 '/"accountMeta":/' '!'; replace-outbound-value JSON.stringify '/^\\{.*"(?:i":"(?:init|status)"|t":"https?:\\/\\/).*\\}$/' '!'; abort-on-property-read googletag false; replace-argument fetch 0 '/^https:[/][/][^/?#]+[/][?](?=(?:[a-z0-9]{1,6}=[a-z0-9]*[-._][a-z0-9]*&){2,})/' 'https://0.0.0.0/?'
 ibooks.to,rogoyume.jp,grammarhow.com,televisiononline.gratis,itpassportgokaku.com,doujinnote.com,h-donghua.xyz,worksheetkids.com,alysse.dev,ebooksyard.com,swatalk.com,meicho.marcsimz.com,luciferdonghua.in,hallofseries.com,filecatchers.com,boredbat.com,veo-hentai.com,reit-hentai.com,fap-nation.com,myfilmyzilla.com,computer76.ru,superpsx.com,questloops.com,pawastreams.info,repack-games.com,xn--deepinenespaol-1nb.org,fumettologica.it,daemon-hentai.com,imwmi.com,the-scorpions.com,ftuapps.io,wikibuff.com,ftuapps.dev,bdix.app,isekaitube.com,lacittadisalerno.it,tutsnode.org,diznr.com,fairyhorn.cc,mentourpilot.com,acdriftingpro.com,m3uiptv.com,tutsnode.com,hulnews.top,ebookbb.in,territorioleal.com,lilymanga.net,nakiny.com,7daystodiemods.com,avitter.net,truyentranhfull.net,kargotakiptr.com,netchimp.co.uk,javhdvideo.org,nemumemo.com,savingsomegreen.com,toramemoblog.com,gameost.net,oceanofcompressed.xyz,crackedresource.com,peppe8o.com,sajhanotes.com,bi-girl.net,jpopsingles.eu,earnme.club,tipblogg.com,ticonsiglio.com,tutsnode.net,clujust.ro,topnewreview.com,skincarie.com,astro.qc.ca,7review.com,animehunch.com,ifreemagazines.com,softfully.com,luckystudio4u.com,shineads.in,rimworldbase.com,doctorrouter.ru,theinsaneapp.com,azad.co,theupspot.com,freemagazines.top,iproductkeys.com,thenewzealandtimes.com,trytutorial.com,spytm.com,dev2qa.com,minemodpacks.ru,qzlyrics.com,freshersnow.com,apkmodhub.in,uberkasta.pl,marugujarat.in,prajwaldesai.com,mobilanyheter.net,apkmb.com,flinsetyadi.com,populistpress.com,starwarsnews.it,programmiedovetrovarli.it,gamingdeputy.com,fabiofood.com,puspas.com.np,almanilan.com,exbulletin.com,magesypro.com,magesy.blog,thecustomrom.com,keralatelecom.info,courseunity.com,webdeyazilim.com,freeiphone.fr,dafontfree.io,ebookmela.co.in,freevstplugins.net,fifaultimateteam.it,tgsup.group,scubidu.eu,gkpb.com.br,ilifehacks.com,frkn64modding.com,parzibyte.me,googledrivelinks.com,world4.eu,sysnettechsolutions.com##[style*="cursor:"][style*="z-index:"][style*="transform"]
 
-! ===== 例外规则（放行）（13538 条）=====
+! ===== 例外规则（放行）（13541 条）=====
 @@||ad.jp^
 @@||onl.bz^
 @@jd.com/*ad_
@@ -278497,6 +279152,7 @@ ibooks.to,rogoyume.jp,grammarhow.com,televisiononline.gratis,itpassportgokaku.co
 @@||amazonaws.com/tracker/p/kompasreco/oval_web_analytics_latest.js$domain=kompas.com
 @@||api-*.spot.im/v*/broadcasts/broadcasts/sp_$xmlhttprequest,domain=bizpacreview.com
 @@||app.freeinvoicebuilder.com/*/index.php$xmlhttprequest,elemhide,jsinject,extension
+@@||app.slickstream.com^$domain=bakerita.com|letthemeatgfcake.com|betweencarpools.com
 @@||at.adtech.redventures.io/lib/dist/prod/bidbarrel-zdnet-rv.min.js$domain=zdnet.com
 @@||bapi.adsafeprotected.com/dbapi?ias_callback=__IntegralAS_$domain=entrepreneur.com
 @@||bing.com/VisualSystem/AudioConsentInfo$xmlhttprequest,elemhide,jsinject,extension
@@ -279040,6 +279696,7 @@ ibooks.to,rogoyume.jp,grammarhow.com,televisiononline.gratis,itpassportgokaku.co
 @@/_js/pubfig.min.js$~third-party,domain=svethardware.cz|relaxuj.cz|svetmobilne.cz|digimanie.cz
 @@||ads.adthrive.com/builds/core/*/vendor/prebid/*/prebid.min.js$domain=laurelberninteriors.com
 @@||api.adinplay.com/player/*/player.min.js$domain=mineparkour.club|gunzer.io|pockey.io|bist.io
+@@||c.slickstream.com/app/*/app.js$domain=bakerita.com|letthemeatgfcake.com|betweencarpools.com
 @@||cbsi.live.ott.irdeto.com/streaming/getckc^$stealth=3p-auth,domain=paramountplus.com|cbs.com
 @@||cdnjs.cloudflare.com/ajax/libs/videojs-contrib-ads/*/videojs.ads.min.js$domain=streamx.live
 @@||cloudfront.net^$script,domain=ebaticalfel.com|fansmega.com|iedprivatedqu.com|best-links.org
@@ -279271,6 +279928,7 @@ ibooks.to,rogoyume.jp,grammarhow.com,televisiononline.gratis,itpassportgokaku.co
 @@||pagead2.googlesyndication.com/pagead/js/r*/r*/show_ads_impl.js$script,domain=trading-evolution.com
 @@||pagead2.googlesyndication.com/pagead/managed/js/adsense/*/show_ads_impl_*.js$domain=copyseeker.net
 @@/media/*/js/adblock_detector.js$domain=eska.pl|eskarock.pl|voxfm.pl|vibefm.pl|radiosupernova.pl|se.pl
+@@||c.slickstream.com/app/*/boot-loader.js$domain=bakerita.com|letthemeatgfcake.com|betweencarpools.com
 @@||cdn.advertserve.com^$domain=hutchgo.com|hutchgo.com.cn|hutchgo.com.hk|hutchgo.com.sg|hutchgo.com.tw
 @@||cloudflare.com/ajax/libs/fingerprintjs2/$domain=extracttable.com|fckrasnodar.ru|login.kroton.com.br
 @@||deliver.vkcdnservice.com/vast-im.js$domain=meucdn.vip|yandexcdn.com|waaw.to|waaw1.tv|waaw.tv|hqq.tv
@@ -279805,7 +280463,7 @@ ibooks.to,rogoyume.jp,grammarhow.com,televisiononline.gratis,itpassportgokaku.co
 /^https:\/\/[0-9a-z.]+\/wp-content\/litespeed\/js\/[0-9a-f]{32}\.js\?ver=/$script,~third-party,match-case,replace=/function _0x[a-z0-9]{3}536\(\)\{[\s\S]*?\}/function _0x242536(){};/
 /^https?:\/\/\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\/.*(\?|&)__cpo=aHR0c/$replace=/__Cpn.prototype.showAds = true;/__Cpn.prototype.showAds = false;/,document,domain=/^\d{1\,3}\.\d{1\,3}\.\d{1\,3}\.\d{1\,3}\$/
 
-! ===== 路径与关键词模式（无域名锚点）（3357 条）=====
+! ===== 路径与关键词模式（无域名锚点）（3358 条）=====
 /a/?ad=
 /adcg/*
 /adjs/*
@@ -282801,6 +283459,7 @@ ibooks.to,rogoyume.jp,grammarhow.com,televisiononline.gratis,itpassportgokaku.co
 /zoompussy.com\/[a-z]{1,13}[0-9]{1,13}[a-z]{1,13}[\s\S]*.js/$domain=zoompussy.com
 *$script,third-party,denyallow=cloudflare.com|hentaicdn.com,domain=hentai2read.com
 /[a-z0-9]+\.[a-z0-9]+\//$denyallow=cidetxt.cc,domain=cidetxt.cc,subdocument,script
+/\.com\/[a-z0-9]+\//$script,~3p,match-case,domain=fcportables.com|filecatchers.com
 /^https:\/\/[0-9a-f]{10}\.[0-9a-f]{10}\.com\/[0-9a-f]{32}\.js$/$script,third-party
 /^https?:\/\/.*\.(jpg|png|php|html|svg|ico)/$popup,domain=speedvideo.net,badfilter
 /^https?:\/\/chyoa\.com\/[a-zA-Z\d]{1,15}\/[a-zA-Z\d]{1,15}\.js$/$domain=chyoa.com
